@@ -1,0 +1,58 @@
+{
+  "api_probe_samples": [],
+  "artifact_index": {
+    "api_probe_samples": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/artifacts/api_probe_samples.json",
+    "basic_test_results": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/artifacts/basic_test_results.json",
+    "sandbox_manifest": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/artifacts/sandbox_manifest.json",
+    "stderr_log": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/artifacts/stderr.log",
+    "stdout_log": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/artifacts/stdout.log",
+    "syntax_check_results": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/artifacts/syntax_check_results.json"
+  },
+  "attempt_no": 7,
+  "basic_test_results": {
+    "combined_stderr": "",
+    "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 0 items\n\n============================ no tests ran in 0.98s =============================\n",
+    "commands": [
+      {
+        "command": "pytest tests/",
+        "duration_ms": 2146,
+        "exit_code": 5,
+        "timed_out": false
+      }
+    ],
+    "passed": false,
+    "timed_out": false
+  },
+  "cache_hit": false,
+  "cold_start_ms": 22,
+  "evidence_summary": {
+    "error_fingerprints": {},
+    "exception_types": [],
+    "exit_codes": [
+      0
+    ],
+    "key_error_contexts": [
+      "RAW_HEAD:============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 0 items\n\n============================ no tests ran in 0.98s =============================\n",
+      "RAW_TAIL:============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 0 items\n\n============================ no tests ran in 0.98s =============================\n"
+    ],
+    "probe_failures": [],
+    "sha256": "6c8a225e978c5471e4a0a68b72273a981047bd1a298d64997dce6a624e944acb",
+    "stack_traces": [],
+    "startup_failures": []
+  },
+  "generated_at": "2026-04-04T13:30:59.374410+00:00",
+  "health_check_pass": false,
+  "sha256": "ba21f5a85aea2df48e6cb83c3a6d26fde776e030a02e59bae740311051faac27",
+  "startup_success": true,
+  "stderr_summary": "",
+  "stdout_summary": "RAW_HEAD:\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 0 items\n\n============================ no tests ran in 0.98s =============================\n\n\nRAW_TAIL:",
+  "syntax_check_results": {
+    "checked_files": [
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/__init__.py",
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py",
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/tests/test_generated_app.py"
+    ],
+    "failures": [],
+    "passed": true
+  }
+}

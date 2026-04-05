@@ -1,0 +1,94 @@
+{
+  "detail": "expected an object, received int",
+  "failure_fingerprint": "cb3fbfe338e006be",
+  "missing_fields": [
+    "patches"
+  ],
+  "normalization_applied": false,
+  "normalization_notes": [],
+  "normalized_payload": {
+    "": "n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u7c7b\u3002\"\"\"\n\n    def __init__(self",
+    "None": "n        \"\"\"\u5de6\u79fb\u65b9\u5757\u3002\"\"\"\n        if not self.check_collision(self.current_piece.x - 1",
+    "enumerate(row)": "n                if cell:\n                    grid_x = self.current_piece.x + col_idx\n                    grid_y = self.current_piece.y + row_idx\n                    if grid_y >= 0:\n                        self.grid[grid_y][grid_x] = self.current_piece.color\n        self.clear_lines()\n        self.spawn_piece()\n\n    def clear_lines(self) -> None:\n        \"\"\"\u6d88\u9664\u586b\u6ee1\u7684\u884c\u3002\"\"\"\n        lines_to_clear = []\n        for row_idx in range(GRID_HEIGHT):\n            if all(cell != BLACK for cell in self.grid[row_idx]):\n                lines_to_clear.append(row_idx)\n        \n        for row_idx in lines_to_clear:\n            del self.grid[row_idx]\n            self.grid.insert(0",
+    "enumerate(self.current_piece.shape)": "n            for col_idx",
+    "enumerate(shape)": "n            for col_idx",
+    "final_assertions": [
+      "Keep implementation minimal and aligned with the approved contract.",
+      "Only import third-party runtime packages declared in dependency_requirements."
+    ],
+    "list": "n        \"\"\"\u83b7\u53d6\u5f53\u524d\u65cb\u8f6c\u72b6\u6001\u7684\u5f62\u72b6\u3002\"\"\"\n        return self.shape\n\n    def rotate(self) -> list:\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\u3002\"\"\"\n        rows = len(self.shape)\n        cols = len(self.shape[0])\n        rotated = [[self.shape[rows - 1 - j][i] for j in range(rows)] for i in range(cols)]\n        return rotated\n\n\nclass TetrisGame:\n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7c7b\u3002\"\"\"\n\n    def __init__(self):\n        self.grid = [[BLACK for _ in range(GRID_WIDTH)] for _ in range(GRID_HEIGHT)]\n        self.current_piece = None\n        self.game_over = False\n        self.spawn_piece()\n\n    def spawn_piece(self) -> None:\n        \"\"\"\u751f\u6210\u65b0\u65b9\u5757\u3002\"\"\"\n        self.current_piece = Tetromino(GRID_WIDTH // 2 - 1",
+    "operation": "add",
+    "patches": [
+      {
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5b9e\u73b0\u6a21\u5757\u3002\n\n\u5b9e\u73b0\u4e86\u6e38\u620f\u7a97\u53e3\u521d\u59cb\u5316\u3001\u65b9\u5757\u4e0b\u843d\u903b\u8f91\u3001\u73a9\u5bb6\u8f93\u5165\u5904\u7406\u3001\n\u884c\u6d88\u9664\u68c0\u6d4b\u548c\u6e38\u620f\u7ed3\u675f\u5224\u5b9a\u3002\n\"\"\"\n\nimport random\nimport pygame\n\n# \u6e38\u620f\u5e38\u91cf\nSCREEN_WIDTH = 300\nSCREEN_HEIGHT = 600\nGRID_SIZE = 30\nGRID_WIDTH = SCREEN_WIDTH // GRID_SIZE\nGRID_HEIGHT = SCREEN_HEIGHT // GRID_SIZE\n\n# \u989c\u8272\u5b9a\u4e49\nBLACK = (0",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "rationale": "Patch protocol normalized `src/tetris_game.py` using `replace_entire` to satisfy `Implementation entrypoint or supporting source module.` without broadening the approved implementation scope.",
+        "replace_all": false,
+        "target_snippet": ""
+      },
+      1,
+      1,
+      1,
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/tetris_game.py",
+    "purpose": "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91\uff0c\u5305\u62ec\u6e38\u620f\u7a97\u53e3\u521d\u59cb\u5316\u3001\u65b9\u5757\u4e0b\u843d\u3001\u73a9\u5bb6\u8f93\u5165\u5904\u7406\u3001\u884c\u6d88\u9664\u548c\u6e38\u620f\u7ed3\u675f\u68c0\u6d4b\u3002",
+    "rotated)": "n            self.current_piece.shape = rotated\n\n    def drop(self) -> None:\n        \"\"\"\u65b9\u5757\u4e0b\u843d\u3002\"\"\"\n        if not self.move_down():\n            self.lock_piece()\n\n\ndef main() -> str:\n    \"\"\"\u6e38\u620f\u4e3b\u5165\u53e3\u51fd\u6570\u3002\"\"\"\n    pygame.init()\n    screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))\n    pygame.display.set_caption('\u4fc4\u7f57\u65af\u65b9\u5757')\n    clock = pygame.time.Clock()\n    \n    game = TetrisGame()\n    fall_time = 0\n    fall_speed = 500",
+    "self.current_piece.shape)": "n            self.current_piece.y += 1\n            return True\n        return False\n\n    def rotate_piece(self) -> None:\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\u3002\"\"\"\n        rotated = self.current_piece.rotate()\n        if not self.check_collision(self.current_piece.x",
+    "shape": "list) -> bool:\n        \"\"\"\u68c0\u6d4b\u78b0\u649e\u3002\"\"\"\n        for row_idx",
+    "x": "int",
+    "y": "int"
+  },
+  "patch_index": 1,
+  "path": "src/tetris_game.py",
+  "raw_payload": {
+    "": "n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u7c7b\u3002\"\"\"\n\n    def __init__(self",
+    "None": "n        \"\"\"\u5de6\u79fb\u65b9\u5757\u3002\"\"\"\n        if not self.check_collision(self.current_piece.x - 1",
+    "enumerate(row)": "n                if cell:\n                    grid_x = self.current_piece.x + col_idx\n                    grid_y = self.current_piece.y + row_idx\n                    if grid_y >= 0:\n                        self.grid[grid_y][grid_x] = self.current_piece.color\n        self.clear_lines()\n        self.spawn_piece()\n\n    def clear_lines(self) -> None:\n        \"\"\"\u6d88\u9664\u586b\u6ee1\u7684\u884c\u3002\"\"\"\n        lines_to_clear = []\n        for row_idx in range(GRID_HEIGHT):\n            if all(cell != BLACK for cell in self.grid[row_idx]):\n                lines_to_clear.append(row_idx)\n        \n        for row_idx in lines_to_clear:\n            del self.grid[row_idx]\n            self.grid.insert(0",
+    "enumerate(self.current_piece.shape)": "n            for col_idx",
+    "enumerate(shape)": "n            for col_idx",
+    "list": "n        \"\"\"\u83b7\u53d6\u5f53\u524d\u65cb\u8f6c\u72b6\u6001\u7684\u5f62\u72b6\u3002\"\"\"\n        return self.shape\n\n    def rotate(self) -> list:\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\u3002\"\"\"\n        rows = len(self.shape)\n        cols = len(self.shape[0])\n        rotated = [[self.shape[rows - 1 - j][i] for j in range(rows)] for i in range(cols)]\n        return rotated\n\n\nclass TetrisGame:\n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7c7b\u3002\"\"\"\n\n    def __init__(self):\n        self.grid = [[BLACK for _ in range(GRID_WIDTH)] for _ in range(GRID_HEIGHT)]\n        self.current_piece = None\n        self.game_over = False\n        self.spawn_piece()\n\n    def spawn_piece(self) -> None:\n        \"\"\"\u751f\u6210\u65b0\u65b9\u5757\u3002\"\"\"\n        self.current_piece = Tetromino(GRID_WIDTH // 2 - 1",
+    "operation": "add",
+    "patches": [
+      {
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5b9e\u73b0\u6a21\u5757\u3002\n\n\u5b9e\u73b0\u4e86\u6e38\u620f\u7a97\u53e3\u521d\u59cb\u5316\u3001\u65b9\u5757\u4e0b\u843d\u903b\u8f91\u3001\u73a9\u5bb6\u8f93\u5165\u5904\u7406\u3001\n\u884c\u6d88\u9664\u68c0\u6d4b\u548c\u6e38\u620f\u7ed3\u675f\u5224\u5b9a\u3002\n\"\"\"\n\nimport random\nimport pygame\n\n# \u6e38\u620f\u5e38\u91cf\nSCREEN_WIDTH = 300\nSCREEN_HEIGHT = 600\nGRID_SIZE = 30\nGRID_WIDTH = SCREEN_WIDTH // GRID_SIZE\nGRID_HEIGHT = SCREEN_HEIGHT // GRID_SIZE\n\n# \u989c\u8272\u5b9a\u4e49\nBLACK = (0",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "target_snippet": ""
+      },
+      1,
+      1,
+      1,
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/tetris_game.py",
+    "purpose": "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91\uff0c\u5305\u62ec\u6e38\u620f\u7a97\u53e3\u521d\u59cb\u5316\u3001\u65b9\u5757\u4e0b\u843d\u3001\u73a9\u5bb6\u8f93\u5165\u5904\u7406\u3001\u884c\u6d88\u9664\u548c\u6e38\u620f\u7ed3\u675f\u68c0\u6d4b\u3002",
+    "rotated)": "n            self.current_piece.shape = rotated\n\n    def drop(self) -> None:\n        \"\"\"\u65b9\u5757\u4e0b\u843d\u3002\"\"\"\n        if not self.move_down():\n            self.lock_piece()\n\n\ndef main() -> str:\n    \"\"\"\u6e38\u620f\u4e3b\u5165\u53e3\u51fd\u6570\u3002\"\"\"\n    pygame.init()\n    screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))\n    pygame.display.set_caption('\u4fc4\u7f57\u65af\u65b9\u5757')\n    clock = pygame.time.Clock()\n    \n    game = TetrisGame()\n    fall_time = 0\n    fall_speed = 500",
+    "self.current_piece.shape)": "n            self.current_piece.y += 1\n            return True\n        return False\n\n    def rotate_piece(self) -> None:\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\u3002\"\"\"\n        rotated = self.current_piece.rotate()\n        if not self.check_collision(self.current_piece.x",
+    "shape": "list) -> bool:\n        \"\"\"\u68c0\u6d4b\u78b0\u649e\u3002\"\"\"\n        for row_idx",
+    "x": "int",
+    "y": "int"
+  },
+  "shape_failure_repeat": false
+}

@@ -1,0 +1,9 @@
+{
+  "failures": [],
+  "generated_at": "2026-03-20T13:46:11.872515+00:00",
+  "passed": true,
+  "sha256": "17909dfcddd2a2775d81a85d987057f12a8b7705c31321130f22eb76eacbcc9f",
+  "warnings": [
+    "no declared external interactions; harness will deny all outbound traffic"
+  ]
+}

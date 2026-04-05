@@ -1,0 +1,31 @@
+{
+  "attempt_no": 2,
+  "combination_strategy": "Prefer top scored skills, diversify by skill_type, exclude retired skills, and cap the bundle at 3 items.",
+  "generated_at": "2026-04-04T08:16:34.015250+00:00",
+  "generated_by": "steward",
+  "retrieved_memories": [
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/3/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/intent.md",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-ebebdfd9-22f8-492e-85da-b13416b764c9-5-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.4833,
+      "sha256": "d3c688168f40e9bf6ffa973e266bc8987c5f2644d9d57e1fa2b34bfa87330c1d",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u8fd4\u5de5\u94fe\u5361\u5728\u6a21\u578b\u4f20\u8f93\u5c42\uff0c\u800c\u4e0d\u662f\u5de5\u4ef6 schema \u6821\u9a8c\u672c\u8eab\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u7ee7\u7eed\u7f29\u5c0f\u5b9e\u73b0\u8303\u56f4\u540e\u91cd\u8bd5 Executor\uff0c\u8fd8\u662f\u5148\u56de\u5230\u67b6\u6784/\u6d4b\u8bd5\u5c42\u7f29\u51cf\u4efb\u52a1\u8303\u56f4\u3002"
+    }
+  ],
+  "run_id": "run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8",
+  "selected_skills": [],
+  "selection_basis": "Steward selected skills using current intent, role-specific relevance, governance scorecards, and long-term memory retrieval.",
+  "sha256": "2af2776454c07e4c0201d892bf73a8447fce03b66313f68f63cf2cf065012a07",
+  "source_phase": "executor",
+  "target_role": "executor"
+}

@@ -1,0 +1,2 @@
+[console_scripts]
+close-claw = close_claw.cli:main

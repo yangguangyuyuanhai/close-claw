@@ -1,0 +1,10 @@
+{
+  "failures": [
+    "src/generated_app.py \u5b58\u5728\u8bed\u6cd5\u9519\u8bef\uff1aexpected an indented block after 'if' statement on line 221 (<unknown>, line 221)",
+    "tests/test_generated_app.py \u5b58\u5728\u8bed\u6cd5\u9519\u8bef\uff1ainvalid syntax (<unknown>, line 136)"
+  ],
+  "generated_at": "2026-04-03T07:47:53.906032+00:00",
+  "passed": false,
+  "sha256": "b9a769aea27c2ea6d8932b46277cb39ff4c7594694a68460f8b66c7f37cd5a87",
+  "warnings": []
+}

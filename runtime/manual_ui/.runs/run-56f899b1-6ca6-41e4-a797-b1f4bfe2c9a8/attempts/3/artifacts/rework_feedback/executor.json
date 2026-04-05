@@ -1,0 +1,21 @@
+{
+  "attempt_no": 3,
+  "change_request": "请重新生成 `executor` 工件，并确保它完整满足持久化 schema。失败详情：ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/2/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/3/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/3/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/3/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/intent.md",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/3/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/3/artifacts/llm_calls/executor_context_failed.json"
+  ],
+  "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+  "generated_at": "2026-04-04T08:17:58.124896+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "executor",
+  "summary": "Steward 回流摘要：`executor` 产出的 `executor` 工件无效。必须重新生成，原因是：ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+  "target_role": "executor",
+  "token_budget_override": null
+}

@@ -1,0 +1,9 @@
+{
+  "failures": [
+    "src/generated_app.py \u5b58\u5728\u8bed\u6cd5\u9519\u8bef\uff1ainvalid syntax (<unknown>, line 1)"
+  ],
+  "generated_at": "2026-04-03T07:44:12.270758+00:00",
+  "passed": false,
+  "sha256": "6ab661b47b0fff7f9fb31e8d37751aff23e59c870a6da616b49a462cac085a69",
+  "warnings": []
+}

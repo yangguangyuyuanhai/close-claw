@@ -1,0 +1,132 @@
+{
+  "actual_token_count": 619,
+  "artifact_refs": [
+    "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/contract_pack.json",
+    "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/test_pack.json",
+    "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+  ],
+  "compression_ratio": 0.8503,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-20T13:46:12.425790+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_pack_summary": {
+      "declared_external_interactions": [],
+      "dependency_requirements": [
+        "pytest"
+      ],
+      "intent_version_id": "v-1",
+      "interface_constraints": {
+        "entry_function": "main",
+        "method": "POST",
+        "path": "/build_payment_service",
+        "service_name": "build_payment_service"
+      },
+      "module_boundaries": {
+        "build_payment_service": {
+          "change_type": "minimal_change",
+          "dependencies": [],
+          "responsibilities": [
+            "Build payment service"
+          ]
+        }
+      },
+      "testing_strategy": {
+        "mock_config": {
+          "network_policy": "deny_by_default"
+        },
+        "mock_strategy": "stub",
+        "sha256": "58552a3df29bc0875ec893db4e6a95703a58f6b71c55e3cebb48e9a9250add06",
+        "test_command": "pytest tests/",
+        "test_dependencies": [
+          "pytest",
+          "hypothesis"
+        ],
+        "test_framework": "pytest"
+      }
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "distributed orchestration"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "python only",
+        "docker validation only"
+      ],
+      "success_criteria": [
+        "tests pass"
+      ],
+      "task_goal": "Build payment service"
+    },
+    "test_pack": {
+      "contract_test_pack": {
+        "expected_coverage": 0.8,
+        "health_check_rules": [],
+        "sha256": "aa1d10fcaeb5ff3c35661be6f72382ccc98c9c06cfd08288b958b0db6dea5d92",
+        "test_commands": [
+          "pytest tests/"
+        ],
+        "test_files": [
+          "tests/test_build_payment_service.py"
+        ]
+      },
+      "generated_at": "2026-03-20T13:46:12.142517+00:00",
+      "intent_judge_pack": {
+        "evidence_collection_requirements": [
+          "stdout",
+          "stderr",
+          "api_probe_samples",
+          "basic_test_results"
+        ],
+        "judge_rubric_checklist": [
+          {
+            "description": "tests pass",
+            "item_id": "blocker-1",
+            "severity": "BLOCKER",
+            "sha256": "28e1cd6d858ad282643e78cbaa1ab9173ffa504e876f1dbbcc37077833aa2c2f",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "distributed orchestration",
+            "item_id": "advisory-1",
+            "severity": "ADVISORY",
+            "sha256": "5ecec31918350384597bb2968435bc35eab28062d77b856c517021ed5ad17956",
+            "validation_method": "inspection"
+          }
+        ],
+        "sha256": "9839da79c50784d565a3fee844266c584be1ea45eeb6636da7c33d436a0e84ae"
+      },
+      "intent_version_id": "v-1",
+      "review_metadata": {
+        "change_necessity_explanation": null,
+        "conflict_with_existing_arch": null,
+        "key_design_decisions": [
+          "Use the contract test command from testing_strategy"
+        ],
+        "main_tradeoffs": [
+          "Bias toward executable tests and explicit rubrics"
+        ],
+        "new_modified_unchanged_markers": {
+          "tests": "new"
+        },
+        "recommended_review_focus": [
+          "coverage threshold",
+          "rubric severities",
+          "probe targets"
+        ],
+        "sha256": "8ef0209fceed72fb47ebf8ae57fb52e0ade3b27d18e7fa44cd173d9f2c8b3f10"
+      },
+      "sha256": "1a328a2740881ef972db15a156af1b6075a97625c0afebeee7b9ee89ee08c5fa"
+    }
+  },
+  "sha256": "92a44fe6f1796dd8e595e5acff89609d761afcd1c7eea53ca30460a1c2bafc29",
+  "summary_blocks": [],
+  "target_agent_role": "executor",
+  "token_budget": 10240,
+  "traceback_refs": {
+    "contract_pack_summary": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/contract_pack.json",
+    "intent_version_summary": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md",
+    "test_pack": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/test_pack.json"
+  }
+}

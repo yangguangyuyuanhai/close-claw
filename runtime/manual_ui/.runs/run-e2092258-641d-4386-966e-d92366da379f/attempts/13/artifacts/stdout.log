@@ -1,0 +1,126 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0
+rootdir: /app
+configfile: pyproject.toml
+plugins: hypothesis-6.151.10
+collected 9 items
+
+tests/test_generated_app.py FFFFFFFFF                                    [100%]
+
+=================================== FAILURES ===================================
+_________________ TestTetrisGameCore.test_game_initialization __________________
+
+self = <test_generated_app.TestTetrisGameCore object at 0x7548ab35b1a0>
+
+    def test_game_initialization(self):
+        """测试游戏初始化状态。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+
+tests/test_generated_app.py:12: ImportError
+___________________ TestTetrisGameCore.test_piece_moves_down ___________________
+
+self = <test_generated_app.TestTetrisGameCore object at 0x7548ab2ab380>
+
+    def test_piece_moves_down(self):
+        """测试方块可以向下移动。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+
+tests/test_generated_app.py:20: ImportError
+________________ TestTetrisGameCore.test_piece_moves_left_right ________________
+
+self = <test_generated_app.TestTetrisGameCore object at 0x7548ab2a99a0>
+
+    def test_piece_moves_left_right(self):
+        """测试方块可以左右移动。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+
+tests/test_generated_app.py:28: ImportError
+______________ TestTetrisGameCore.test_line_clear_when_row_filled ______________
+
+self = <test_generated_app.TestTetrisGameCore object at 0x7548ab2aa810>
+
+    def test_line_clear_when_row_filled(self):
+        """测试当一行填满时消除该行。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+
+tests/test_generated_app.py:38: ImportError
+___________ TestTetrisGameCore.test_game_over_when_piece_reaches_top ___________
+
+self = <test_generated_app.TestTetrisGameCore object at 0x7548ab2cab40>
+
+    def test_game_over_when_piece_reaches_top(self):
+        """测试当方块触顶时游戏结束。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+
+tests/test_generated_app.py:50: ImportError
+_______________________ TestTetrisGameCore.test_rotation _______________________
+
+self = <test_generated_app.TestTetrisGameCore object at 0x7548ab2aa240>
+
+    def test_rotation(self):
+        """测试方块旋转功能。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+
+tests/test_generated_app.py:60: ImportError
+________________ TestTetrisGameCore.test_piece_x_position_valid ________________
+
+self = <test_generated_app.TestTetrisGameCore object at 0x7548ab2a8170>
+
+    @given(st.integers(min_value=0, max_value=9))
+>   def test_piece_x_position_valid(self, x_offset):
+               ^^^^^^^
+
+tests/test_generated_app.py:68: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_generated_app.TestTetrisGameCore object at 0x7548ab2a8170>
+x_offset = 0
+
+    @given(st.integers(min_value=0, max_value=9))
+    def test_piece_x_position_valid(self, x_offset):
+        """使用Hypothesis测试方块X位置始终在有效范围内。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+E       Falsifying example: test_piece_x_position_valid(
+E           self=<test_generated_app.TestTetrisGameCore object at 0x7548ab2a8170>,
+E           x_offset=0,
+E       )
+
+tests/test_generated_app.py:70: ImportError
+________________ TestTetrisGameIntegration.test_full_game_cycle ________________
+
+self = <test_generated_app.TestTetrisGameIntegration object at 0x7548ab2a8200>
+
+    def test_full_game_cycle(self):
+        """测试完整的游戏周期。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+
+tests/test_generated_app.py:82: ImportError
+_________ TestTetrisGameIntegration.test_score_increases_on_line_clear _________
+
+self = <test_generated_app.TestTetrisGameIntegration object at 0x7548ab2a8740>
+
+    def test_score_increases_on_line_clear(self):
+        """测试消除行后分数增加。"""
+>       from src.generated_app import TetrisGame
+E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)
+
+tests/test_generated_app.py:96: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_generated_app.py::TestTetrisGameCore::test_game_initialization
+FAILED tests/test_generated_app.py::TestTetrisGameCore::test_piece_moves_down
+FAILED tests/test_generated_app.py::TestTetrisGameCore::test_piece_moves_left_right
+FAILED tests/test_generated_app.py::TestTetrisGameCore::test_line_clear_when_row_filled
+FAILED tests/test_generated_app.py::TestTetrisGameCore::test_game_over_when_piece_reaches_top
+FAILED tests/test_generated_app.py::TestTetrisGameCore::test_rotation - Impor...
+FAILED tests/test_generated_app.py::TestTetrisGameCore::test_piece_x_position_valid
+FAILED tests/test_generated_app.py::TestTetrisGameIntegration::test_full_game_cycle
+FAILED tests/test_generated_app.py::TestTetrisGameIntegration::test_score_increases_on_line_clear
+============================== 9 failed in 1.75s ===============================

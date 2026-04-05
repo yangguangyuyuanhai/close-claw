@@ -1,0 +1,50 @@
+{
+  "attempt_no": 9,
+  "change_request": "请重生成实现并修复以下运行时失败：",
+  "diagnostics": {
+    "approval_required": true,
+    "auto_scope_reduction_applied": false,
+    "consecutive_transport_failures": 0,
+    "failure_fingerprint": null,
+    "missing_fields": [],
+    "normalization_applied": null,
+    "patch_index": null,
+    "path": null,
+    "repair_stage": true
+  },
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/merge_candidate/manifest.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/execution_report.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/validator_report.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/resolution_decision.json"
+  ],
+  "failure_reason": "implementation_defect",
+  "generated_at": "2026-04-04T13:33:49.303083+00:00",
+  "generated_by": "steward",
+  "selected_skills": [
+    {
+      "match_terms": [
+        "runtime error",
+        "validator",
+        "execution_report"
+      ],
+      "problem_pattern": "沙箱执行或 Validator 证据暴露了实现层面的运行时缺陷。",
+      "resolution_pattern": "仅重生成修复当前运行时缺陷所需的实现切片，同时保持已批准契约和测试不变。",
+      "sha256": "b62f67168c173236038efc45f5d3b371a0897c61c8b7a5c21fd646b5b4588948",
+      "skill_type": "runtime_defect_repair",
+      "success_signals": [
+        "sandbox execution passed",
+        "validator machine gate passed"
+      ],
+      "target_roles": [
+        "executor"
+      ],
+      "title": "根据执行证据修复运行时缺陷"
+    }
+  ],
+  "source_phase": "validator",
+  "summary": "Steward 已记录人工选择的干预方案 `repair_runtime_failure_via_executor`，目标角色为 `executor`。",
+  "target_role": "executor",
+  "token_budget_override": null
+}

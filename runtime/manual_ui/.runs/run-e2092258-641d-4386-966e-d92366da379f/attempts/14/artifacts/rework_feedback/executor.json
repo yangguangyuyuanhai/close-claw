@@ -1,0 +1,59 @@
+{
+  "attempt_no": 14,
+  "change_request": "请只重生成形状不合法的工件 payload 切片，必须补齐所有 schema 必填字段，不要扩大实现范围。",
+  "diagnostics": {
+    "approval_required": true,
+    "auto_scope_reduction_applied": false,
+    "consecutive_transport_failures": 0,
+    "failure_fingerprint": "16c5818fb7f3106d",
+    "missing_fields": [
+      "patches"
+    ],
+    "normalization_applied": false,
+    "patch_index": 1,
+    "path": "src/generated_app.py",
+    "repair_stage": true
+  },
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/artifacts/resolution_decision.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/14/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/14/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/14/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/14/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/14/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/14/artifacts/executor_patch_protocol_failure.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/14/artifacts/resolution_decision.json"
+  ],
+  "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=16c5818fb7f3106d",
+  "generated_at": "2026-04-04T13:40:00.698486+00:00",
+  "generated_by": "steward",
+  "selected_skills": [
+    {
+      "match_terms": [
+        "artifact shape",
+        "schema",
+        "incomplete",
+        "patch plan"
+      ],
+      "problem_pattern": "生成链在进入执行前产出了不合法或不完整的工件 payload。",
+      "resolution_pattern": "仅重生成不合法的 payload 切片，并先完整满足 schema，再继续进入下游。",
+      "sha256": "8876ce99278ca56299777c56a27615b046d3f4f653f3f78ddec737642367f2f1",
+      "skill_type": "artifact_shape_repair",
+      "success_signals": [
+        "shape validation passed",
+        "executor generation succeeded"
+      ],
+      "target_roles": [
+        "executor"
+      ],
+      "title": "在不扩范围的前提下修复不合法的生成 payload"
+    }
+  ],
+  "source_phase": "executor",
+  "summary": "Steward 已记录人工选择的干预方案 `repair_executor_payload_shape`，目标角色为 `executor`。",
+  "target_role": "executor",
+  "token_budget_override": null
+}

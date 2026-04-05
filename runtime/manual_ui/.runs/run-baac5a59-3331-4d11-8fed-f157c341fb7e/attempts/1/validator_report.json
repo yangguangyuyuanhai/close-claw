@@ -1,0 +1,25 @@
+{
+  "advisory_flags": [],
+  "attempt_no": 1,
+  "blocker_failures": [],
+  "checklist_results": [],
+  "conflict_detected": false,
+  "consistency_check_status": "not_checked",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/1/artifacts/stdout.log",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/1/artifacts/stderr.log",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/1/artifacts/api_probe_samples.json",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/1/artifacts/syntax_check_results.json",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/1/artifacts/basic_test_results.json",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/1/artifacts/sandbox_manifest.json"
+  ],
+  "failure_attribution": "implementation_defect",
+  "generated_at": "2026-04-03T02:26:52.048207+00:00",
+  "intent_version_id": "v-1",
+  "judge_abstained": true,
+  "judge_confidence": 0.0,
+  "machine_gate_pass": false,
+  "route_target": "executor",
+  "sha256": "6b1b5035f227d4b9e07086b9833d22bbd8e2cbb2a1eae4fe6e4bb6939b2ab298",
+  "suggested_rework": "implementation defect"
+}

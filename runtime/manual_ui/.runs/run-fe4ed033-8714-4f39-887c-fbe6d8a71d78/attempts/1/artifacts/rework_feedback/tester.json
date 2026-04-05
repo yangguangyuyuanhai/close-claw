@@ -1,0 +1,19 @@
+{
+  "attempt_no": 1,
+  "change_request": "请重新生成 `contract_test_pack.health_check_rules`，且只能输出完整对象。每个 HealthCheckRule 都必须包含 `name`、`check_type`、`target`、`expectation`。如果无法证明需要健康检查，请返回空列表，而不是半截对象。",
+  "diagnostics": {},
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/1/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/intent.md",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/1/artifacts/tester_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/1/artifacts/llm_calls/tester_context_failed.json"
+  ],
+  "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.",
+  "generated_at": "2026-04-04T11:26:09.093874+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "tester",
+  "summary": "Steward 回流摘要：`tester` 产出的 `tester` 工件无效。必须重新生成，原因是：TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.",
+  "target_role": "tester",
+  "token_budget_override": null
+}

@@ -1,0 +1,11 @@
+{
+  "agent_role": "architect",
+  "budget": 8192,
+  "compression_triggered": false,
+  "input_tokens": 1676,
+  "output_tokens": 488,
+  "phase_name": "architect_context",
+  "recorded_at": "2026-04-04T10:14:04.821191+00:00",
+  "total_tokens": 2164,
+  "warning": false
+}

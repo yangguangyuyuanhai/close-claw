@@ -1,0 +1,26 @@
+{
+  "canonical_workspace_id": "canonical-workspace",
+  "created_at": "2026-04-04T10:13:50.408816+00:00",
+  "current_attempt_no": 4,
+  "current_intent_version_id": "v-1",
+  "current_task_status": "human_intervention_required",
+  "last_dead_letter_summary": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "latest_successful_phase": "tester_gate",
+  "retry_budgets": {
+    "architect": 3,
+    "contract_preflight": 3,
+    "executor": 0,
+    "implementation_preflight": 3,
+    "promotion": 3,
+    "tester": 2,
+    "validator": 3
+  },
+  "run_id": "run-29370c84-8f0e-4209-a219-bf19753909dc",
+  "sha256": "2a7f9e4021ba1065523e1523022512aa9ca7745dfbdb43c80476e31ca57e3750",
+  "total_token_consumption": {
+    "architect": 2164,
+    "executor": 16614,
+    "tester": 3842
+  },
+  "updated_at": "2026-04-04T10:17:55.022416+00:00"
+}

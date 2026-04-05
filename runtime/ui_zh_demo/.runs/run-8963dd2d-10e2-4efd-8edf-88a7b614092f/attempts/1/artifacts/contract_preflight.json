@@ -1,0 +1,11 @@
+{
+  "failures": [
+    "missing required field: dependency_requirements"
+  ],
+  "generated_at": "2026-03-30T12:08:05.350555+00:00",
+  "passed": false,
+  "sha256": "ed5d93ea9220e92f6fa6c209442cb8f14fbf7969e5050dc7028df8ef7932f980",
+  "warnings": [
+    "no declared external interactions; harness will deny all outbound traffic"
+  ]
+}

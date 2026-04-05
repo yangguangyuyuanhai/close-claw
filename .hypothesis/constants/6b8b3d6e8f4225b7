@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/llm_backend.py
+# hypothesis_version: 6.151.9
+
+[0.2, 90.0, 400, 404, 4096, 'Authorization', 'BIGMODEL_API_KEY', 'Content-Type', 'GLM-5.1', 'GLMBackend', 'POST', 'ZAI_API_KEY', 'ZHIPUAI_API_KEY', '```', 'agent_role', 'application/json', 'choices', 'completion_tokens', 'content', 'created_at', 'glm-5', 'glm-5.1', 'input_tokens', 'json', 'json_object', 'max_tokens', 'message', 'messages', 'model', 'operation', 'output_tokens', 'parsed_payload', 'prompt_tokens', 'raw_response', 'replace', 'requested_model', 'resolved_model', 'response_content', 'response_format', 'temperature', 'text', 'type', 'usage', 'utf-8', '{', '}', '模型']

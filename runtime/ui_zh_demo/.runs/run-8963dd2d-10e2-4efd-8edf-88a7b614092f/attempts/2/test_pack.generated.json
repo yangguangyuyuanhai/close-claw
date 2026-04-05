@@ -1,0 +1,71 @@
+{
+  "contract_test_pack": {
+    "expected_coverage": 0.8,
+    "health_check_rules": [],
+    "sha256": "09e23f836c501e43f48f8b81599d32412cab8ee9d2e1928059c5369564704281",
+    "test_commands": [
+      "pytest tests/"
+    ],
+    "test_files": [
+      "tests/test_generated_app.py"
+    ]
+  },
+  "generated_at": "2026-03-30T12:08:24.244114+00:00",
+  "intent_judge_pack": {
+    "evidence_collection_requirements": [
+      "stdout",
+      "stderr",
+      "basic_test_results"
+    ],
+    "judge_rubric_checklist": [
+      {
+        "description": "\u6d4b\u8bd5\u901a\u8fc7",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "8e72ee9f74e07107b4720388d6fc56f389354ec0a959e5c5ce4b4814d7897976",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u5165\u53e3\u6253\u5370\u9884\u671f\u6d88\u606f",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "cbf01bb120f7b1e7fcd856371aa5b83d80e96412ff81ea75be9fcca2bf425445",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u9a8c\u8bc1\u65e0\u7f51\u7edc\u96c6\u6210 (Explicit Non-Goal)",
+        "item_id": "advisory-1",
+        "severity": "ADVISORY",
+        "sha256": "2d8f8cd7935dea55678095a330b5013162d80b4c3d953fb8c33bf1271d98a773",
+        "validation_method": "inspection"
+      }
+    ],
+    "sha256": "b13d914950218ab839fff810c10dde5bc1b6bbcfb3ecf53fb1a4021da65ceca2"
+  },
+  "intent_version_id": "v-1",
+  "review_metadata": {
+    "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "Use the contract test command from testing_strategy",
+      "Removed api_probe_samples from evidence requirements due to 'explicit_non_goals: \u7f51\u7edc\u96c6\u6210'",
+      "Updated rubric to verify absence of network integration"
+    ],
+    "main_tradeoffs": [
+      "Bias toward executable tests and explicit rubrics",
+      "Prefer minimal change unless intent conflicts with current architecture"
+    ],
+    "new_modified_unchanged_markers": {
+      "generated_app": "modified",
+      "tests": "new"
+    },
+    "recommended_review_focus": [
+      "entry point execution",
+      "state logic",
+      "coverage threshold",
+      "rubric severities"
+    ],
+    "sha256": "8f3267c43040634de21c41d97251ea44c0e14a32301131c2fe4f9638416bd0be"
+  },
+  "sha256": "b2349d7100f14e4a04325522f4de9892d1ac07c3a18ec4c9892056e2011e1d1e"
+}

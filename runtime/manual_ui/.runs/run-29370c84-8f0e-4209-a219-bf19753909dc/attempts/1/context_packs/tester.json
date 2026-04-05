@@ -1,0 +1,105 @@
+{
+  "actual_token_count": 799,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/1/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/intent.md"
+  ],
+  "compression_ratio": 0.91,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-04T10:15:09.186850+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_pack": {
+      "data_constraints": {
+        "required_inputs": [
+          "Python \u8fd0\u884c\u73af\u5883"
+        ],
+        "success_criteria": [
+          "\u65b9\u5757\u5806\u53e0\u89e6\u9876\u5219\u5224\u65ad\u6e38\u620f\u5931\u8d25",
+          "\u65b9\u5757\u6392\u5217\u586b\u6ee1\u4e00\u6574\u884c\u5219\u6d88\u9664\u8be5\u884c"
+        ]
+      },
+      "declared_external_interactions": [],
+      "dependency_requirements": [
+        "pygame"
+      ],
+      "generated_at": "2026-04-04T10:13:50.874163+00:00",
+      "intent_version_id": "v-1",
+      "interface_constraints": {
+        "entry_function": "main",
+        "method": "CLI",
+        "path": "src/generated_app.py",
+        "service_name": "tetris_game"
+      },
+      "module_boundaries": {
+        "generated_app": {
+          "change_type": "rewrite",
+          "dependencies": [],
+          "responsibilities": [
+            "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91",
+            "\u5904\u7406\u7528\u6237\u8f93\u5165\u63a7\u5236\u65b9\u5757\u79fb\u52a8\u548c\u65cb\u8f6c",
+            "\u7ba1\u7406\u6e38\u620f\u72b6\u6001\uff08\u5f00\u59cb\u3001\u6682\u505c\u3001\u7ed3\u675f\uff09",
+            "\u6e32\u67d3\u6e38\u620f\u753b\u9762"
+          ]
+        }
+      },
+      "review_metadata": {
+        "change_necessity_explanation": "\u6839\u636e\u610f\u56fe\u660e\u786e\u8fd9\u662f\u4e00\u4e2a\u72ec\u7acb\u7684\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5e94\u7528\uff0c\u800c\u975e HTTP \u670d\u52a1\u3002\u9700\u8c03\u6574\u63a5\u53e3\u7ea6\u675f\u4ee5\u9002\u914d\u684c\u9762\u6e38\u620f\u573a\u666f\uff0c\u5e76\u5f15\u5165 pygame \u5e93\u652f\u6301\u56fe\u5f62\u754c\u9762\u3002",
+        "conflict_with_existing_arch": "\u539f\u57fa\u7ebf\u5047\u8bbe\u4e3a HTTP POST \u670d\u52a1\uff0c\u4e0e\u5b9e\u9645\u610f\u56fe\uff08\u684c\u9762\u6e38\u620f\uff09\u51b2\u7a81\u3002",
+        "key_design_decisions": [
+          "\u91c7\u7528 pygame \u5e93\u5b9e\u73b0\u56fe\u5f62\u754c\u9762",
+          "\u91c7\u7528 CLI \u542f\u52a8\u65b9\u5f0f\u800c\u975e HTTP \u670d\u52a1",
+          "\u62d2\u7edd\u4f7f\u7528\u591a\u4f59\u6846\u67b6\uff0c\u4fdd\u6301\u6700\u5c0f\u4f9d\u8d56"
+        ],
+        "main_tradeoffs": [
+          "\u9009\u62e9 pygame \u4ee5\u6ee1\u8db3\u56fe\u5f62\u5316\u9700\u6c42\uff0c\u727a\u7272\u4e86\u65e0\u4f9d\u8d56\u7684\u6781\u7b80\u6027\uff0c\u4f46\u7b26\u5408\u6807\u51c6\u6e38\u620f\u5f00\u53d1\u5b9e\u8df5"
+        ],
+        "new_modified_unchanged_markers": {
+          "generated_app": "modified"
+        },
+        "recommended_review_focus": [
+          "\u6e38\u620f\u5faa\u73af\u903b\u8f91",
+          "\u8fb9\u754c\u78b0\u649e\u68c0\u6d4b",
+          "\u884c\u6d88\u9664\u5224\u5b9a"
+        ],
+        "sha256": "66abff8667f860418826ae4b9ab342d7cbbbbbf1396281325adc97e5ad717007"
+      },
+      "sha256": "ac1f2d6751e473ca40f51469d88d5d705691dbec23d8c10d114b34609bccf1c8",
+      "startup_instructions": "python src/generated_app.py",
+      "testing_strategy": {
+        "mock_config": {
+          "network_policy": "deny_by_default"
+        },
+        "mock_strategy": "fake",
+        "sha256": "68ce9de0e75faa2f2ed44355189e01ff6f57aa81e05e84db14c528a8d2a46154",
+        "test_command": "pytest tests/",
+        "test_dependencies": [
+          "pytest",
+          "pygame"
+        ],
+        "test_framework": "pytest"
+      }
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "\u4e0d\u8981\u4f7f\u7528\u591a\u4f59\u6846\u67b6"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528python"
+      ],
+      "success_criteria": [
+        "\u89e6\u9876\u90e8\u5219\u5224\u65ad\u6e38\u620f\u5931\u8d25\uff0c\u65b9\u5757\u6392\u4e00\u6392\u5219\u6d88\u9664"
+      ],
+      "task_goal": "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+    }
+  },
+  "sha256": "c16d8c869ca709db8003dee6b490e8652b76ce7f458d408417ef419ab6f3041d",
+  "summary_blocks": [],
+  "target_agent_role": "tester",
+  "token_budget": 6144,
+  "traceback_refs": {
+    "contract_pack": "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/1/contract_pack.json",
+    "intent_version_summary": "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/intent.md"
+  }
+}

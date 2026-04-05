@@ -1,0 +1,54 @@
+{
+  "attempt_no": 3,
+  "change_request": "请只重生成形状不合法的工件 payload 切片，必须补齐所有 schema 必填字段，不要扩大实现范围。",
+  "diagnostics": {
+    "approval_required": true,
+    "auto_scope_reduction_applied": false,
+    "consecutive_transport_failures": 0,
+    "failure_fingerprint": null,
+    "missing_fields": [],
+    "normalization_applied": null,
+    "patch_index": null,
+    "path": null,
+    "repair_stage": true
+  },
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/2/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/2/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/2/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/intent.md",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/3/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/3/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/3/artifacts/resolution_decision.json"
+  ],
+  "failure_reason": "ChangedFilePatchProtocol has an invalid `operations` value: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)",
+  "generated_at": "2026-04-05T03:01:39.359181+00:00",
+  "generated_by": "steward",
+  "selected_skills": [
+    {
+      "match_terms": [
+        "artifact shape",
+        "schema",
+        "incomplete",
+        "patch plan"
+      ],
+      "problem_pattern": "生成链在进入执行前产出了不合法或不完整的工件 payload。",
+      "resolution_pattern": "仅重生成不合法的 payload 切片，并先完整满足 schema，再继续进入下游。",
+      "sha256": "8876ce99278ca56299777c56a27615b046d3f4f653f3f78ddec737642367f2f1",
+      "skill_type": "artifact_shape_repair",
+      "success_signals": [
+        "shape validation passed",
+        "executor generation succeeded"
+      ],
+      "target_roles": [
+        "executor"
+      ],
+      "title": "在不扩范围的前提下修复不合法的生成 payload"
+    }
+  ],
+  "source_phase": "executor",
+  "summary": "Steward 已记录人工选择的干预方案 `repair_executor_payload_shape`，目标角色为 `executor`。",
+  "target_role": "executor",
+  "token_budget_override": null
+}

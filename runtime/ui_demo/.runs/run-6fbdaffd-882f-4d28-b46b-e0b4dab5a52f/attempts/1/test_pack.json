@@ -1,0 +1,71 @@
+{
+  "contract_test_pack": {
+    "expected_coverage": 0.8,
+    "health_check_rules": [],
+    "sha256": "e81be8388b92248303340c6a4a1525346b6346e5de8d340ebfa36d0083387168",
+    "test_commands": [
+      "pytest tests/"
+    ],
+    "test_files": [
+      "tests/test_build_hello_status_service.py"
+    ]
+  },
+  "generated_at": "2026-03-30T11:38:37.515227+00:00",
+  "intent_judge_pack": {
+    "evidence_collection_requirements": [
+      "stdout",
+      "stderr",
+      "basic_test_results"
+    ],
+    "judge_rubric_checklist": [
+      {
+        "description": "tests pass",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "28e1cd6d858ad282643e78cbaa1ab9173ffa504e876f1dbbcc37077833aa2c2f",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "entry point prints the expected message",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "af46487f5c5ca129522fb329d241e6a66bc81cefd38ce8c8c900f9ae958d4d4f",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "Verify no network integrations are implemented (explicit non-goal)",
+        "item_id": "advisory-1",
+        "severity": "ADVISORY",
+        "sha256": "bf9e22bb9cc4c164154bd1b254e97a6f4ba11cfe2201d38afe8d8c4faaa9c757",
+        "validation_method": "inspection"
+      }
+    ],
+    "sha256": "693fecc3254d43e0f7d7aa7cf17d0986d9a4b6e3524cb8e6f919b62843f58d46"
+  },
+  "intent_version_id": "v-1",
+  "review_metadata": {
+    "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "Use the contract test command from testing_strategy",
+      "Include test dependencies from ContextPack",
+      "Refine evidence collection to exclude API probes for non-network service"
+    ],
+    "main_tradeoffs": [
+      "Bias toward executable tests and explicit rubrics",
+      "Prefer minimal change unless intent conflicts with current architecture"
+    ],
+    "new_modified_unchanged_markers": {
+      "build_hello_status_service": "modified",
+      "tests": "new"
+    },
+    "recommended_review_focus": [
+      "coverage threshold",
+      "rubric severities",
+      "entry point output",
+      "minimal change scope"
+    ],
+    "sha256": "bc04ab0ab23bf34ed5c68034a8a46b64818f4100baf3df0525e841860e7a6d95"
+  },
+  "sha256": "98b27dcaf35f99b8d853847ff269e8e78eb2cd51444420af5c82a951c91f82e8"
+}

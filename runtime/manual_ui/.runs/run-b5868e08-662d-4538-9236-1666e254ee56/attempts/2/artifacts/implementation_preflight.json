@@ -1,0 +1,10 @@
+{
+  "failures": [
+    "src/generated_app.py \u5b58\u5728\u8bed\u6cd5\u9519\u8bef\uff1ainvalid syntax (<unknown>, line 1)",
+    "tests/test_generated_app.py \u5b58\u5728\u8bed\u6cd5\u9519\u8bef\uff1aunterminated string literal (detected at line 124) (<unknown>, line 124)"
+  ],
+  "generated_at": "2026-04-03T07:42:42.035950+00:00",
+  "passed": false,
+  "sha256": "421a02d4d8ab7cb0d182929658766ec614e8ed4df604479b1d1e6b3e859e5189",
+  "warnings": []
+}

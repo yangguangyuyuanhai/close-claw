@@ -1,0 +1,26 @@
+{
+  "attempt_no": 18,
+  "change_request": "请把契约修订为更小、更清晰的实现切片，以便下游生成稳定满足 schema 约束。",
+  "diagnostics": {},
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/artifacts/resolution_decision.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/18/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/18/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/18/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/18/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/18/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/18/artifacts/executor_patch_protocol_failure.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/18/artifacts/final_recovery_decision.json"
+  ],
+  "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+  "generated_at": "2026-04-04T13:46:52.467812+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "executor",
+  "summary": "最终恢复报告已获批准，系统将沿 `architect` 继续执行。",
+  "target_role": "architect",
+  "token_budget_override": null
+}

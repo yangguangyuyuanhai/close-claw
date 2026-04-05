@@ -1,0 +1,155 @@
+{
+  "attempt_no": 5,
+  "created_at": "2026-04-05T03:04:16.626214+00:00",
+  "current_phase": "executor",
+  "failure_fingerprint": null,
+  "intent_version_id": "v-1",
+  "key_log_summary": "'baseline'",
+  "last_failure_reason": "'baseline'",
+  "loop_trace": [
+    {
+      "attempt_no": 1,
+      "failure_reason": "\u5f53\u524d\u5951\u7ea6\u65b9\u5411\u4e0d\u5bf9\u3002\u4e0d\u8981\u628a\u4fc4\u7f57\u65af\u65b9\u5757\u5efa\u6a21\u4e3a POST /generated_app \u63a5\u53e3\uff0c\u4e0d\u8981\u5f15\u5165 pygame\uff0c\u4e0d\u8981\u4f9d\u8d56\u56fe\u5f62\u754c\u9762\u6216 Docker \u56fe\u5f62\u73af\u5883\u3002\u8bf7\u6539\u6210\u7eaf Python \u7684\u6700\u5c0f\u6e38\u620f\u903b\u8f91\u6a21\u5757\uff0c\u805a\u7126\u53ef\u6d4b\u8bd5\u7684\u6838\u5fc3\u72b6\u6001\u4e0e\u89c4\u5219\uff1a\u68cb\u76d8\u72b6\u6001\u3001\u5f53\u524d\u65b9\u5757\u3001\u5355\u6b65\u4e0b\u843d\u3001\u5de6\u53f3\u79fb\u52a8\u3001\u65cb\u8f6c\u3001\u5355\u884c\u6d88\u9664\u3001\u89e6\u9876\u7ed3\u675f\u3002\u53bb\u6389 generated_app \u65e7\u6a21\u5757\u6b8b\u7559\uff0c\u660e\u786e\u5355\u4e00\u6a21\u5757\u8fb9\u754c\u548c\u53ef\u6267\u884c\u7684\u6570\u636e\u8f93\u5165\u8f93\u51fa\u3002",
+      "phase": "architect_gate",
+      "sha256": "1588cc5d683bb6a91120afc1fc6b0a77561a6f7acc6ce6c7cf305401b7b663e8",
+      "timestamp": "2026-04-05T02:57:07.411666+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "architect gate rejected for regeneration",
+      "phase": "architect_skill_outcome",
+      "sha256": "b4d4802f59d0489408aa0d992a88bb1fed15f77d8e3f23778730b3e167bfac79",
+      "timestamp": "2026-04-05T02:57:07.471901+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "761e3442eed2cb68adeb142df7cc8da31eeeb38f1f0377c4a7f5e9c4c7ea1244",
+      "timestamp": "2026-04-05T03:00:30.124040+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "'baseline'",
+      "phase": "executor_skill_outcome",
+      "sha256": "443bcf20df78a9543d8977b0cecdacc6c42be2579dd8aa4372a97fa9b8250d9a",
+      "timestamp": "2026-04-05T03:00:30.252339+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "'baseline'",
+      "phase": "executor_rework_feedback",
+      "sha256": "8e6ef9955e3497cf806b5eb85bc09c2dd3dd32aac9852f41cbc7b0526e1e0164",
+      "timestamp": "2026-04-05T03:00:30.305477+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "'baseline'",
+      "phase": "executor",
+      "sha256": "babf25cff7fd937abc4df0a15cefdc0f7d96b24c9979b5e92ad5c301cbbd3ab6",
+      "timestamp": "2026-04-05T03:00:30.318762+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchProtocol has an invalid `operations` value: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)",
+      "phase": "executor_skill_outcome",
+      "sha256": "9bf917110fcb9114d3140ded453f6a383d1e98660801d0637c8cc93f21e406a6",
+      "timestamp": "2026-04-05T03:01:38.867463+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchProtocol has an invalid `operations` value: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)",
+      "phase": "executor",
+      "sha256": "7a4f674c61a93bd55615efdf73e43e54aebd52a25fda329587653322a0226a61",
+      "timestamp": "2026-04-05T03:01:38.997057+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchProtocol has an invalid `operations` value: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)",
+      "phase": "executor_intervention_briefing",
+      "sha256": "ddb4d5a3e686a2e1d75ab888b77732db8af98d793ab2b5cce7eafb3dd18bb188",
+      "timestamp": "2026-04-05T03:01:39.065839+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchProtocol has an invalid `operations` value: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)",
+      "phase": "memory_incident_recorded",
+      "sha256": "9607a8f9c97cf5a15419a4f7e552967ea61661134fc197c90132eff59ffd4f8a",
+      "timestamp": "2026-04-05T03:01:39.129663+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchProtocol has an invalid `operations` value: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)",
+      "phase": "executor_rework_feedback",
+      "sha256": "4d44b74bc084733b9576b1ef7775a985de6580afc5b4fa00856dfc0ce99058ab",
+      "timestamp": "2026-04-05T03:01:39.407154+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchProtocol has an invalid `operations` value: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)",
+      "phase": "human_intervention_resolution",
+      "sha256": "6660e34a79b1b48c968d22b367304ce97e87e1d56098b14c58172733f300876d",
+      "timestamp": "2026-04-05T03:01:39.595224+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "23a5fdf0634aad58e126d9708c259306ccb721e911fbc898c4a020c22a87ac1c",
+      "timestamp": "2026-04-05T03:02:41.848119+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "'baseline'",
+      "phase": "executor_skill_outcome",
+      "sha256": "ce150ff5782af109326eb1bd5adc31bacd979f13f51bed80eaced04a3d1c6a6b",
+      "timestamp": "2026-04-05T03:02:41.954299+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "'baseline'",
+      "phase": "executor_rework_feedback",
+      "sha256": "1f2e3956f02a6f3968930c5a0913fac22f619ac417649cac17c7657efa9d8450",
+      "timestamp": "2026-04-05T03:02:42.005298+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "'baseline'",
+      "phase": "executor",
+      "sha256": "198b939db28b63f19a465288ec2cd3211d4d9b05fcd368f6b55d9046c5dcb14c",
+      "timestamp": "2026-04-05T03:02:42.020773+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "4d1b0a558bf0040b6d8c9253db4b00d90adce8bc5ae7bfd57886c2090c25a2f8",
+      "timestamp": "2026-04-05T03:04:16.380792+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "'baseline'",
+      "phase": "executor_skill_outcome",
+      "sha256": "2794d8adfb786727f4912367ad8ac108dfa398759ce73102abf411e02d9faabc",
+      "timestamp": "2026-04-05T03:04:16.470106+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "'baseline'",
+      "phase": "executor_rework_feedback",
+      "sha256": "018cf08ec5cf80a16f8fa20cc355ca85e6d88ebde26e7db287bdce824e785b51",
+      "timestamp": "2026-04-05T03:04:16.518812+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "'baseline'",
+      "phase": "executor",
+      "sha256": "18fa3d07417ecc7cef7bc822090bf4b5d601729cc5df4d3bd60d0004bfbcd1a1",
+      "timestamp": "2026-04-05T03:04:16.531338+00:00"
+    }
+  ],
+  "recommended_intervention_point": "executor",
+  "retry_count": 20,
+  "run_id": "run-7e9043f1-36ec-4104-928f-8f1e3ed093db",
+  "sha256": "70a8dea59a532019c676af7ecaebddf5a67f880ce0a5e96b945dfe06f6b8c326"
+}

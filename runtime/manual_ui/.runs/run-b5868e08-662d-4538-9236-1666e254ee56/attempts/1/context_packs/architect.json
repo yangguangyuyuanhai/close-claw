@@ -1,0 +1,56 @@
+{
+  "actual_token_count": 457,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-b5868e08-662d-4538-9236-1666e254ee56/attempts/1/artifacts/skill_selection_plans/architect.json",
+    "/app/runtime/manual_ui/.runs/run-b5868e08-662d-4538-9236-1666e254ee56/intent.md"
+  ],
+  "compression_ratio": 0.9561,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-03T07:38:13.676608+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "intent_version": {
+      "explicit_non_goals": [
+        "\u6682\u65e0"
+      ],
+      "generated_at": "2026-04-03T07:38:13.288812+00:00",
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528python"
+      ],
+      "sha256": "3423812425511f3bcc4289f938d497e49c43a4eaede52fa1efde4647917e5f02",
+      "success_criteria": [
+        "\u4e00\u6392\u65b9\u5757\u5373\u53ef\u6d88\u9664\uff0c\u5230\u9876\u7ed3\u675f\u6e38\u620f"
+      ],
+      "task_goal": "\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f",
+      "version_source": "human_confirmed"
+    },
+    "relevant_memories": [
+      {
+        "evidence_refs": [
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/3/artifacts/rework_feedback/executor.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/contract_pack.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/test_pack.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/intent.md",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/artifacts/executor_generation_exception.txt",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/dead_letter_snapshot.json"
+        ],
+        "linked_skill_ids": [],
+        "memory_id": "incident-run-ebebdfd9-22f8-492e-85da-b13416b764c9-5-executor",
+        "memory_type": "incident",
+        "relevance_score": 0.5,
+        "sha256": "a97bd0a20be052518dad6200b5c1ae5037fb94b5c0b9944c7251126356f56ca2",
+        "source_phase": "executor",
+        "summary": "\u672c\u6b21\u8fd4\u5de5\u94fe\u5361\u5728\u6a21\u578b\u4f20\u8f93\u5c42\uff0c\u800c\u4e0d\u662f\u5de5\u4ef6 schema \u6821\u9a8c\u672c\u8eab\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u7ee7\u7eed\u7f29\u5c0f\u5b9e\u73b0\u8303\u56f4\u540e\u91cd\u8bd5 Executor\uff0c\u8fd8\u662f\u5148\u56de\u5230\u67b6\u6784/\u6d4b\u8bd5\u5c42\u7f29\u51cf\u4efb\u52a1\u8303\u56f4\u3002"
+      }
+    ]
+  },
+  "sha256": "acaa402bc015d256a9b3bf4d1a3eaf51cf8e5259a0a3ebbac4948583d18da190",
+  "summary_blocks": [],
+  "target_agent_role": "architect",
+  "token_budget": 8192,
+  "traceback_refs": {
+    "intent_version": "/app/runtime/manual_ui/.runs/run-b5868e08-662d-4538-9236-1666e254ee56/intent.md",
+    "relevant_memories": "/app/runtime/manual_ui/.runs/run-b5868e08-662d-4538-9236-1666e254ee56/attempts/1/artifacts/skill_selection_plans/architect.json"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "approved_artifact_ref": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/test_pack.json",
+  "attempt_no": 1,
+  "decided_at": "2026-03-30T11:50:39.906104+00:00",
+  "decision": "approve_as_is",
+  "gate_name": "tester_gate",
+  "input_artifact_ref": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/test_pack.generated.json",
+  "review_notes": "tester approved",
+  "reviewed_by": "human",
+  "route_target": "executor",
+  "sha256": "a8d0ec66eaa354bbd6928ce2970cbd2191b258e8d3a28fdc7d3b1bc1f58bf0bf"
+}

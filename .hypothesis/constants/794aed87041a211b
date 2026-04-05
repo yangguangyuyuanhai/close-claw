@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/terminal_ui.py
+# hypothesis_version: 6.151.9
+
+['en', 'is_full_screen', 'run_pipeline_session', 'shutdown']

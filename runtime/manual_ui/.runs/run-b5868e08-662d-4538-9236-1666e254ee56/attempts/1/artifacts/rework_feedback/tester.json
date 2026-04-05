@@ -1,0 +1,17 @@
+{
+  "attempt_no": 1,
+  "change_request": "请重新生成 `tester` 工件，并确保它完整满足持久化 schema。失败详情：LLMBackendError: GLM backend HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"该模型当前访问量过大，请您稍后再试\"}}",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-b5868e08-662d-4538-9236-1666e254ee56/attempts/1/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-b5868e08-662d-4538-9236-1666e254ee56/intent.md",
+    "/app/runtime/manual_ui/.runs/run-b5868e08-662d-4538-9236-1666e254ee56/attempts/1/artifacts/tester_generation_exception.txt"
+  ],
+  "failure_reason": "LLMBackendError: GLM backend HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"该模型当前访问量过大，请您稍后再试\"}}",
+  "generated_at": "2026-04-03T07:39:19.025883+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "tester",
+  "summary": "Steward 回流摘要：`tester` 产出的 `tester` 工件无效。必须重新生成，原因是：LLMBackendError: GLM backend HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"该模型当前访问量过大，请您稍后再试\"}}",
+  "target_role": "tester",
+  "token_budget_override": null
+}

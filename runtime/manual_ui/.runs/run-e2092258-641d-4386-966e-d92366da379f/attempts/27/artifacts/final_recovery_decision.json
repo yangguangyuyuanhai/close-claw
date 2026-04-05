@@ -1,0 +1,11 @@
+{
+  "attempt_no": 27,
+  "change_request": "\u8bf7\u91cd\u65b0\u751f\u6210 `architect` \u5de5\u4ef6\uff0c\u5e76\u786e\u4fdd\u5b83\u5b8c\u6574\u6ee1\u8db3\u6301\u4e45\u5316 schema\u3002\u5931\u8d25\u8be6\u60c5\uff1aLLMBackendError: GLM backend HTTP 500: {\"error\":{\"code\":\"1234\",\"message\":\"\u7f51\u7edc\u9519\u8bef\uff0c\u9519\u8befid\uff1a2026040422134683462516b1184d74\uff0c\u8bf7\u8054\u7cfb\u5ba2\u670d\u3002\"}}",
+  "decided_at": "2026-04-04T14:15:54.116886+00:00",
+  "decision": "approved",
+  "review_notes": "approved from full-screen tui",
+  "reviewed_by": "human",
+  "route_target": "architect",
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "sha256": "b4c8ea8e7d22315dffdecc05f73d9d6bc3f503813b28b8290ef48db56bf4ff08"
+}

@@ -1,0 +1,26 @@
+{
+  "canonical_workspace_id": "canonical-workspace",
+  "created_at": "2026-04-03T07:38:13.221932+00:00",
+  "current_attempt_no": 6,
+  "current_intent_version_id": "v-1",
+  "current_task_status": "human_intervention_required",
+  "last_dead_letter_summary": "src/generated_app.py \u5b58\u5728\u8bed\u6cd5\u9519\u8bef\uff1aexpected an indented block after 'if' statement on line 221 (<unknown>, line 221); tests/test_generated_app.py \u5b58\u5728\u8bed\u6cd5\u9519\u8bef\uff1ainvalid syntax (<unknown>, line 136)",
+  "latest_successful_phase": "executor",
+  "retry_budgets": {
+    "architect": 3,
+    "contract_preflight": 3,
+    "executor": 1,
+    "implementation_preflight": 0,
+    "promotion": 3,
+    "tester": 2,
+    "validator": 3
+  },
+  "run_id": "run-b5868e08-662d-4538-9236-1666e254ee56",
+  "sha256": "736bb597434d5049bf7d9b2d26b8c48be21167e30f5d68858f43b3efc9c1c94d",
+  "total_token_consumption": {
+    "architect": 1610,
+    "executor": 33018,
+    "tester": 2618
+  },
+  "updated_at": "2026-04-03T07:47:53.965554+00:00"
+}

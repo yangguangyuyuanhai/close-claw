@@ -1,0 +1,76 @@
+针对您的反馈，我对 ContractPack 进行了以下关键修正：
+
+1.  **接口约束**：已将 `method` 从 "CLI" 更正为 "GUI"，明确仅使用图形化界面，移除命令行交互。
+2.  **验收标准**：已将 `success_criteria` 更新为 "方块堆满"，以此作为游戏结束与验收的核心判定。
+3.  **依赖策略**：维持 `pygame` 依赖，版本号策略设定为兼容性优先，确保测试环境稳定运行。
+
+修正后的 ContractPack 如下：
+
+```json
+{
+  "data_constraints": {
+    "required_inputs": [
+      "使用python语言"
+    ],
+    "success_criteria": [
+      "方块堆满"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [
+    "pygame"
+  ],
+  "generated_at": "2026-04-02T18:19:55.073550+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": "GUI",
+    "path": "src/generated_app.py",
+    "service_name": "generated_app"
+  },
+  "module_boundaries": {
+    "generated_app": {
+      "change_type": "minimal_change",
+      "dependencies": [
+        "pygame"
+      ],
+      "responsibilities": [
+        "实现俄罗斯方块游戏的核心逻辑",
+        "处理用户输入与图形界面渲染",
+        "管理方块下落、旋转与行消除判定"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "根据意图约束，需引入图形界面依赖以支持俄罗斯方块游戏的实现，并将接口类型调整为GUI以符合测试环境要求。",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "选用 pygame 作为图形界面库，符合最小依赖原则",
+      "将接口约束调整为 GUI 启动模式以适配桌面游戏场景"
+    ],
+    "main_tradeoffs": [
+      "放弃 HTTP 服务架构，改为本地直接运行模式，以换取更好的游戏交互体验"
+    ],
+    "new_modified_unchanged_markers": {
+      "generated_app": "modified"
+    },
+    "recommended_review_focus": [
+      "GUI 接口是否符合测试环境要求",
+      "方块堆满验收标准的实现逻辑"
+    ]
+  },
+  "startup_instructions": "pip install pygame && python src/generated_app.py",
+  "testing_strategy": {
+    "mock_config": {
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "fake",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest",
+      "pygame"
+    ],
+    "test_framework": "pytest"
+  }
+}
+```

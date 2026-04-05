@@ -1,0 +1,17 @@
+run_id: run-82115bcc-4149-409f-a4ef-c85c81eef5fd
+status: succeeded
+attempt: 1
+intent_version: v-1
+latest_successful_phase: promotion
+run_dir: /app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd
+attempts: 1
+token_consumption:
+  architect: 495
+  executor: 981
+  judge: 1153
+  tester: 835
+artifacts:
+  intent: /app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md
+  manifest: /app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/run_manifest.json
+  phase_journal: /app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/phase_journal.jsonl
+  architecture_snapshot: /app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/architecture_snapshot.json

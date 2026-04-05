@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+  File "/app/src/close_claw/pipeline.py", line 767, in _run_executor_flow
+    merge_candidate = self.executor.generate_implementation(context_pack)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1163, in generate_implementation
+    return self._generate_implementation_with_backend(context_pack, baseline, validator_feedback=None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1382, in _generate_implementation_with_backend
+    self._generate_changed_files_from_blueprint(
+  File "/app/src/close_claw/execution_layer.py", line 1617, in _generate_changed_files_from_blueprint
+    changed_file, patch_plan, protocol_records, file_report = self._generate_single_changed_file(
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1664, in _generate_single_changed_file
+    completion, payload = self.backend.complete_json(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/llm_backend.py", line 148, in complete_json
+    completion = self._request(
+                 ^^^^^^^^^^^^^^
+  File "/app/src/close_claw/llm_backend.py", line 201, in _request
+    return self._request_with_model(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/llm_backend.py", line 240, in _request_with_model
+    with urlopen(request, timeout=self.config.timeout_seconds) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 1392, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 1348, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/http/client.py", line 1450, in getresponse
+    response.begin()
+  File "/usr/local/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/http/client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response

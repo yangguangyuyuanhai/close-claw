@@ -1,0 +1,104 @@
+{
+  "actual_token_count": 511,
+  "artifact_refs": [
+    "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/contract_pack.json",
+    "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/intent.md"
+  ],
+  "compression_ratio": 0.872,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T11:50:24.121852+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_pack": {
+      "data_constraints": {
+        "required_inputs": [
+          "python only",
+          "docker validation only"
+        ],
+        "success_criteria": [
+          "tests pass",
+          "entry point prints the expected message"
+        ]
+      },
+      "declared_external_interactions": [],
+      "dependency_requirements": [
+        "pytest"
+      ],
+      "generated_at": "2026-03-30T11:50:08.771827+00:00",
+      "intent_version_id": "v-1",
+      "interface_constraints": {
+        "entry_function": "main",
+        "method": null,
+        "path": "/build_dashboard_status_service",
+        "service_name": "build_dashboard_status_service"
+      },
+      "module_boundaries": {
+        "build_dashboard_status_service": {
+          "change_type": "minimal_change",
+          "dependencies": [],
+          "responsibilities": [
+            "Build dashboard status service"
+          ]
+        }
+      },
+      "review_metadata": {
+        "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+        "conflict_with_existing_arch": null,
+        "key_design_decisions": [
+          "Favor intent-driven boundary `build_dashboard_status_service`"
+        ],
+        "main_tradeoffs": [
+          "Prefer minimal change unless intent conflicts with current architecture"
+        ],
+        "new_modified_unchanged_markers": {
+          "build_dashboard_status_service": "modified"
+        },
+        "recommended_review_focus": [
+          "API path",
+          "data mapping",
+          "mock boundaries"
+        ],
+        "sha256": "35870381032ce704ab4bcf8e2281ba7efab88974016b9729e2ac7f1ce820ba2d"
+      },
+      "sha256": "4866e4ff5a1d4010e0dd149898bfebb971d913e5d33bb281ac94a40a588c28e4",
+      "startup_instructions": "python src/build_dashboard_status_service.py",
+      "testing_strategy": {
+        "mock_config": {
+          "external_interactions_policy": "deny_undeclared",
+          "network_policy": "deny_by_default"
+        },
+        "mock_strategy": "stub",
+        "sha256": "bdd08f5bcc48698be414f82f77cd6228ad0eeaaafd328a699a063767bf253cf9",
+        "test_command": "pytest tests/",
+        "test_dependencies": [
+          "pytest",
+          "hypothesis"
+        ],
+        "test_framework": "pytest"
+      }
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "network integrations"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "python only",
+        "docker validation only"
+      ],
+      "success_criteria": [
+        "tests pass",
+        "entry point prints the expected message"
+      ],
+      "task_goal": "Build dashboard status service"
+    }
+  },
+  "sha256": "d3fab5b0805d123219db777b00bb9adc1d3e30fd45bd222efe4d03768e724e1f",
+  "summary_blocks": [],
+  "target_agent_role": "tester",
+  "token_budget": 6144,
+  "traceback_refs": {
+    "contract_pack": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/contract_pack.json",
+    "intent_version_summary": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/intent.md"
+  }
+}

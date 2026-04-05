@@ -1,0 +1,58 @@
+{
+  "api_probe_samples": [],
+  "artifact_index": {
+    "api_probe_samples": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/artifacts/api_probe_samples.json",
+    "basic_test_results": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/artifacts/basic_test_results.json",
+    "sandbox_manifest": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/artifacts/sandbox_manifest.json",
+    "stderr_log": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/artifacts/stderr.log",
+    "stdout_log": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/artifacts/stdout.log",
+    "syntax_check_results": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/artifacts/syntax_check_results.json"
+  },
+  "attempt_no": 1,
+  "basic_test_results": {
+    "combined_stderr": "",
+    "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_hello_status_service.py .                                     [100%]\n\n============================== 1 passed in 0.91s ===============================\n",
+    "commands": [
+      {
+        "command": "pytest tests/",
+        "duration_ms": 2033,
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ],
+    "passed": true,
+    "timed_out": false
+  },
+  "cache_hit": false,
+  "cold_start_ms": 31,
+  "evidence_summary": {
+    "error_fingerprints": {},
+    "exception_types": [],
+    "exit_codes": [
+      0
+    ],
+    "key_error_contexts": [
+      "RAW_HEAD:Build hello status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_hello_status_service.py .                                     [100%]\n\n============================== 1 passed in 0.91s ===============================\n",
+      "RAW_TAIL:Build hello status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_hello_status_service.py .                                     [100%]\n\n============================== 1 passed in 0.91s ===============================\n"
+    ],
+    "probe_failures": [],
+    "sha256": "f6cdb7a9e36ca9c56076aacc7e0bf1c533315b0266a11e8b03aa56544dd1bc1a",
+    "stack_traces": [],
+    "startup_failures": []
+  },
+  "generated_at": "2026-03-30T11:23:25.417044+00:00",
+  "health_check_pass": true,
+  "sha256": "c3afe9c856e1aadcd7e90954b3750b0dc18042d8c197f333f0543822d7d78afc",
+  "startup_success": true,
+  "stderr_summary": "",
+  "stdout_summary": "RAW_HEAD:\nBuild hello status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_hello_status_service.py .                                     [100%]\n\n============================== 1 passed in 0.91s ===============================\n\n\nRAW_TAIL:",
+  "syntax_check_results": {
+    "checked_files": [
+      "/app/runtime/glm_live/.sandbox_cache/environments/db8910f4744e/workspace/src/__init__.py",
+      "/app/runtime/glm_live/.sandbox_cache/environments/db8910f4744e/workspace/src/hello_status_service.py",
+      "/app/runtime/glm_live/.sandbox_cache/environments/db8910f4744e/workspace/tests/test_hello_status_service.py"
+    ],
+    "failures": [],
+    "passed": true
+  }
+}

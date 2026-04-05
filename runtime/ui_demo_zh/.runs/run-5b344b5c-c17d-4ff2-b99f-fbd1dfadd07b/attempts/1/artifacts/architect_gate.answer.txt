@@ -1,0 +1,7 @@
+Three reasons:
+
+1. **Minimal structural impact** — The existing architecture can absorb this change without refactoring, as noted in `change_necessity_explanation`.
+
+2. **Reduced risk** — A focused scope with `change_type: "minimal_change"` means fewer integration points to validate and fewer opportunities for regressions.
+
+3. **Clear verification** — Small scope yields deterministic success criteria: tests pass and the entry point prints the expected message. No ambiguity in acceptance.

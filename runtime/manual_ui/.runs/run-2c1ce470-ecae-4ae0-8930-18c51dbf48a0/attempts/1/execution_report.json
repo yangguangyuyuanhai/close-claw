@@ -1,0 +1,81 @@
+{
+  "api_probe_samples": [],
+  "artifact_index": {
+    "api_probe_samples": "/app/runtime/manual_ui/.runs/run-2c1ce470-ecae-4ae0-8930-18c51dbf48a0/attempts/1/artifacts/api_probe_samples.json",
+    "basic_test_results": "/app/runtime/manual_ui/.runs/run-2c1ce470-ecae-4ae0-8930-18c51dbf48a0/attempts/1/artifacts/basic_test_results.json",
+    "sandbox_manifest": "/app/runtime/manual_ui/.runs/run-2c1ce470-ecae-4ae0-8930-18c51dbf48a0/attempts/1/artifacts/sandbox_manifest.json",
+    "stderr_log": "/app/runtime/manual_ui/.runs/run-2c1ce470-ecae-4ae0-8930-18c51dbf48a0/attempts/1/artifacts/stderr.log",
+    "stdout_log": "/app/runtime/manual_ui/.runs/run-2c1ce470-ecae-4ae0-8930-18c51dbf48a0/attempts/1/artifacts/stdout.log",
+    "syntax_check_results": "/app/runtime/manual_ui/.runs/run-2c1ce470-ecae-4ae0-8930-18c51dbf48a0/attempts/1/artifacts/syntax_check_results.json"
+  },
+  "attempt_no": 1,
+  "basic_test_results": {
+    "combined_stderr": "",
+    "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py _\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests/test_tetris_game.py:4: in <module>\n    from src.tetris_game import TetrisGame, GRID_WIDTH, GRID_HEIGHT\nsrc/tetris_game.py:6: in <module>\n    import pygame\nE   ModuleNotFoundError: No module named 'pygame'\n=========================== short test summary info ============================\nERROR tests/test_tetris_game.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n=============================== 1 error in 1.02s ===============================\n",
+    "commands": [
+      {
+        "command": "pytest tests/",
+        "duration_ms": 2083,
+        "exit_code": 2,
+        "timed_out": false
+      }
+    ],
+    "passed": false,
+    "timed_out": false
+  },
+  "cache_hit": false,
+  "cold_start_ms": 23,
+  "evidence_summary": {
+    "error_fingerprints": {
+      "2850368c67f3": 1,
+      "48b4ff79c157": 1,
+      "4fe99478f670": 1,
+      "5dd94ced5a2a": 1,
+      "60ffdadf6544": 1,
+      "6653958976e2": 1,
+      "7808ca63499d": 1,
+      "8f86e5226e87": 1,
+      "922956f87413": 1,
+      "9b7e3e34ca6d": 1,
+      "d11accd3b2aa": 1
+    },
+    "exception_types": [
+      "ImportError",
+      "ModuleNotFoundError"
+    ],
+    "exit_codes": [
+      1
+    ],
+    "key_error_contexts": [
+      "configfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================",
+      "collected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py _\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.",
+      "==================================== ERRORS ====================================\n_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py _\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\nHint: make sure your test modules/packages have valid Python names.",
+      "==================================== ERRORS ====================================\n_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py _\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:",
+      "ImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)",
+      "src/tetris_game.py:6: in <module>\n    import pygame\nE   ModuleNotFoundError: No module named 'pygame'\n=========================== short test summary info ============================\nERROR tests/test_tetris_game.py",
+      "E   ModuleNotFoundError: No module named 'pygame'\n=========================== short test summary info ============================\nERROR tests/test_tetris_game.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n=============================== 1 error in 1.02s ===============================",
+      "=========================== short test summary info ============================\nERROR tests/test_tetris_game.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n=============================== 1 error in 1.02s ==============================="
+    ],
+    "probe_failures": [],
+    "sha256": "cc04494df1674b9bdc28c431a9aa30b1812f5dac945d0f426b59426ca8d45fac",
+    "stack_traces": [
+      "Traceback (most recent call last):\n  File \"/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/src/tetris_game.py\", line 6, in <module>\n    import pygame\nModuleNotFoundError: No module named 'pygame'"
+    ],
+    "startup_failures": []
+  },
+  "generated_at": "2026-04-02T19:51:27.193027+00:00",
+  "health_check_pass": false,
+  "sha256": "d04b7399a346df74938be1340b6028fe34b989086b633d64fc3dfd6312fd1b74",
+  "startup_success": false,
+  "stderr_summary": "Traceback (most recent call last):\n  File \"/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/src/tetris_game.py\", line 6, in <module>\n    import pygame\n\nFile \"/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/src/tetris_game.py\", line 6, in <module>\n    import pygame\nModuleNotFoundError: No module named 'pygame'",
+  "stdout_summary": "configfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py _\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\n\n==================================== ERRORS ====================================\n_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py _\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\nHint: make sure your test modules/packages have valid Python names.\n\n==================================== ERRORS ====================================\n_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py _\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n\nsrc/tetris_game.py:6: in <module>\n    import pygame\nE   ModuleNotFoundError: No module named 'pygame'\n=========================== short test summary info ============================\nERROR tests/test_tetris_game.py\n\nE   ModuleNotFoundError: No module named 'pygame'\n=========================== short test summary info =========",
+  "syntax_check_results": {
+    "checked_files": [
+      "/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/src/__init__.py",
+      "/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/src/tetris_game.py",
+      "/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py"
+    ],
+    "failures": [],
+    "passed": true
+  }
+}

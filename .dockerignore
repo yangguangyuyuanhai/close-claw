@@ -1,0 +1,10 @@
+__pycache__/
+.hypothesis/
+.pytest_cache/
+.runs/
+build/
+dist/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/

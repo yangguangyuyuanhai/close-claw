@@ -1,0 +1,11 @@
+{
+  "agent_role": "tester",
+  "budget": 6144,
+  "compression_triggered": false,
+  "input_tokens": 1528,
+  "output_tokens": 446,
+  "phase_name": "tester_context",
+  "recorded_at": "2026-04-03T07:39:31.595902+00:00",
+  "total_tokens": 1974,
+  "warning": false
+}

@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/skill_layer.py
+# hypothesis_version: 6.151.9
+
+['-', '[^a-z0-9]+', 'active', 'generated-skill']

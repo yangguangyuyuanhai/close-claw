@@ -1,0 +1,41 @@
+{
+  "change_summary": "Generate implementation scaffold for generated_app",
+  "changed_file_plans": [
+    {
+      "content_guidance": [
+        "Keep the file minimal.",
+        "Do not add runtime logic to __init__.py."
+      ],
+      "operation": "add",
+      "path": "src/__init__.py",
+      "purpose": "Package marker for generated runtime code.",
+      "sha256": "694cba34d16fa632164c4c249367749705f540bce7aa2073cd93c2b7513044e5"
+    },
+    {
+      "content_guidance": [
+        "Keep implementation minimal and aligned with the approved contract.",
+        "Only import third-party runtime packages declared in dependency_requirements."
+      ],
+      "operation": "add",
+      "path": "src/generated_app.py",
+      "purpose": "Implementation entrypoint or supporting source module.",
+      "sha256": "f5013204a0d6735b13b195613a9f7a0833ebd642742efe88822e58d6008e0b07"
+    },
+    {
+      "content_guidance": [
+        "Follow the approved testing_strategy and contract_test_pack.",
+        "Only import third-party test packages declared in testing_strategy.test_dependencies."
+      ],
+      "operation": "add",
+      "path": "tests/test_generated_app.py",
+      "purpose": "Executable contract test file.",
+      "sha256": "75dfb51db6bb906c5e23ac21352c56a30945b1d755ac1b994ad268188fd19363"
+    }
+  ],
+  "contract_version_ref": "contract_pack.json",
+  "entry_point": "src/generated_app.py",
+  "generated_at": "2026-04-04T13:37:37.147795+00:00",
+  "intent_version_id": "v-1",
+  "run_command": "python src/generated_app.py",
+  "sha256": "6845e757f416cd3f888e6095f76dc589f9282d2240be3120aa96af5262b14f8f"
+}

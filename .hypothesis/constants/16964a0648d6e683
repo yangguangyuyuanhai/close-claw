@@ -1,0 +1,4 @@
+# file: /work/src/close_claw/workspace.py
+# hypothesis_version: 6.151.10
+
+[' -->', '*.json', '.runs', '[]\n', 'a', 'artifact_ref', 'artifact_type', 'artifacts', 'attempts', 'canonical-workspace', 'context_packs', 'contract_pack', 'contract_pack.json', 'dead_letter_snapshot', 'execution_report', 'gate_decisions', 'gate_sessions', 'gatekeeper_briefing', 'gatekeeper_briefings', 'intent.md', 'intent_current', 'intent_version', 'intent_versions', 'manifest.json', 'memory', 'merge_candidate', 'path', 'payload', 'payload_json', 'phase_journal.jsonl', 'promotion_report', 'queued', 'resolution_decision', 'run_manifest.json', 'scorecards', 'skills', 'test_pack', 'test_pack.json', 'test_pack_generated', 'usage', 'utf-8', 'v-*.json', 'v-*.md', 'validator_report']

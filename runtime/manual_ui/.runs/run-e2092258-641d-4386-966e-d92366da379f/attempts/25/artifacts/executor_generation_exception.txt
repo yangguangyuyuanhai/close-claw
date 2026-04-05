@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/app/src/close_claw/pipeline.py", line 835, in _run_executor_flow
+    merge_candidate = self.executor.generate_implementation(context_pack)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1163, in generate_implementation
+    return self._generate_implementation_with_backend(context_pack, baseline, validator_feedback=None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1382, in _generate_implementation_with_backend
+    self._generate_changed_files_from_blueprint(
+  File "/app/src/close_claw/execution_layer.py", line 1617, in _generate_changed_files_from_blueprint
+    changed_file, patch_plan, protocol_records, file_report = self._generate_single_changed_file(
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1677, in _generate_single_changed_file
+    normalization_result = self._merge_and_validate_patch_plan_payload(
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1912, in _merge_and_validate_patch_plan_payload
+    return decode_changed_file_patch_payload(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/patch_layer.py", line 141, in decode_changed_file_patch_payload
+    raise PatchPayloadShapeError(
+close_claw.patch_layer.PatchPayloadShapeError: ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be

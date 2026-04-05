@@ -1,0 +1,11 @@
+{
+  "agent_role": "executor",
+  "budget": 10240,
+  "compression_triggered": false,
+  "input_tokens": 6635,
+  "output_tokens": 2110,
+  "phase_name": "executor_context_failed",
+  "recorded_at": "2026-04-04T11:28:23.032977+00:00",
+  "total_tokens": 8745,
+  "warning": false
+}

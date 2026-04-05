@@ -1,0 +1,95 @@
+{
+  "actual_token_count": 845,
+  "artifact_refs": [
+    "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/execution_report.json",
+    "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/test_pack.json",
+    "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/intent.md"
+  ],
+  "compression_ratio": 0.9976,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T12:08:58.459506+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_test_results_summary": {
+      "combined_stderr": "",
+      "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 2 items\n\ntests/test_generated_app.py ..                                           [100%]\n\n============================== 2 passed in 1.08s ===============================\n",
+      "commands": [
+        {
+          "command": "pytest tests/",
+          "duration_ms": 2332,
+          "exit_code": 0,
+          "timed_out": false
+        }
+      ],
+      "passed": true,
+      "timed_out": false
+    },
+    "evidence_summary": {
+      "error_fingerprints": {},
+      "exception_types": [],
+      "exit_codes": [
+        0
+      ],
+      "key_error_contexts": [
+        "RAW_HEAD:\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 2 items\n\ntests/test_generated_app.py ..                                           [100%]\n\n============================== 2 passed in 1.08s ===============================\n",
+        "RAW_TAIL:\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 2 items\n\ntests/test_generated_app.py ..                                           [100%]\n\n============================== 2 passed in 1.08s ===============================\n"
+      ],
+      "probe_failures": [],
+      "sha256": "9651064f96d51dca39409a4c50ec02d5cdde0cb7329e0523ba3da250a05040dc",
+      "stack_traces": [],
+      "startup_failures": []
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "\u7f51\u7edc\u96c6\u6210"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4ec5 Python",
+        "\u4ec5 Docker \u9a8c\u8bc1"
+      ],
+      "success_criteria": [
+        "\u6d4b\u8bd5\u901a\u8fc7",
+        "\u5165\u53e3\u6253\u5370\u9884\u671f\u6d88\u606f"
+      ],
+      "task_goal": "\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1"
+    },
+    "judge_rubric_checklist": [
+      {
+        "description": "\u6d4b\u8bd5\u901a\u8fc7",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "8e72ee9f74e07107b4720388d6fc56f389354ec0a959e5c5ce4b4814d7897976",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u5165\u53e3\u6253\u5370\u9884\u671f\u6d88\u606f",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "cbf01bb120f7b1e7fcd856371aa5b83d80e96412ff81ea75be9fcca2bf425445",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u9a8c\u8bc1\u65e0\u7f51\u7edc\u96c6\u6210 (Explicit Non-Goal)",
+        "item_id": "advisory-1",
+        "severity": "ADVISORY",
+        "sha256": "2d8f8cd7935dea55678095a330b5013162d80b4c3d953fb8c33bf1271d98a773",
+        "validation_method": "inspection"
+      }
+    ],
+    "stderr_summary": "",
+    "stdout_summary": "RAW_HEAD:\n\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 2 items\n\ntests/test_generated_app.py ..                                           [100%]\n\n============================== 2 passed in 1.08s ===============================\n\n\nRAW_TAIL:"
+  },
+  "sha256": "58a8ab1e250ce8c9903f8216c8db73fc253a961b3fe1486220e80e8f1de26a0f",
+  "summary_blocks": [],
+  "target_agent_role": "judge",
+  "token_budget": 4096,
+  "traceback_refs": {
+    "contract_test_results_summary": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/execution_report.json",
+    "evidence_summary": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/execution_report.json",
+    "intent_version_summary": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/intent.md",
+    "judge_rubric_checklist": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/test_pack.json",
+    "stderr_summary": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/execution_report.json",
+    "stdout_summary": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/execution_report.json"
+  }
+}

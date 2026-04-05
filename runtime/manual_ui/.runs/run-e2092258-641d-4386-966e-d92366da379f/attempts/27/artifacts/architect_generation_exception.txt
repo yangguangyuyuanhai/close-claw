@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "/app/src/close_claw/llm_backend.py", line 240, in _request_with_model
+    with urlopen(request, timeout=self.config.timeout_seconds) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/src/close_claw/pipeline.py", line 390, in _run_architect_flow
+    contract_pack = self.architect.generate_contract(context_pack)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 421, in generate_contract
+    return self._generate_contract_with_backend(context_pack, baseline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 525, in _generate_contract_with_backend
+    completion, llm_payload = self.backend.complete_json(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/llm_backend.py", line 148, in complete_json
+    completion = self._request(
+                 ^^^^^^^^^^^^^^
+  File "/app/src/close_claw/llm_backend.py", line 201, in _request
+    return self._request_with_model(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/llm_backend.py", line 253, in _request_with_model
+    raise LLMBackendError(f"GLM backend HTTP {exc.code}: {body}") from exc
+close_claw.llm_backend.LLMBackendError: GLM backend HTTP 500: {"error":{"code":"1234","message":"网络错误，错误id：2026040422134683462516b1184d74，请联系客服。"}}

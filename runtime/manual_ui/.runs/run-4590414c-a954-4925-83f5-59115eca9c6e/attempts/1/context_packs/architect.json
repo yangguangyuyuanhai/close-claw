@@ -1,0 +1,35 @@
+{
+  "actual_token_count": 131,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-4590414c-a954-4925-83f5-59115eca9c6e/intent.md"
+  ],
+  "compression_ratio": 0.9632,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-02T19:13:24.203378+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "intent_version": {
+      "explicit_non_goals": [
+        "\u5982\u65e0\u5fc5\u8981\uff0c\u4e0d\u8981\u589e\u52a0\u5176\u4ed6\u7684\u8bed\u8a00\u548c\u6846\u67b6"
+      ],
+      "generated_at": "2026-04-02T19:13:23.935516+00:00",
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528pygame"
+      ],
+      "sha256": "f448e0b5879733f9982303d4b419ee8377de0c2ce053a2a42d30e525a726284b",
+      "success_criteria": [
+        "\u4f7f\u7528python"
+      ],
+      "task_goal": "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f",
+      "version_source": "human_confirmed"
+    }
+  },
+  "sha256": "abdcafb7024150fdf9c632fadc63a241591539270ee653caec9d599d299f48bf",
+  "summary_blocks": [],
+  "target_agent_role": "architect",
+  "token_budget": 8192,
+  "traceback_refs": {
+    "intent_version": "/app/runtime/manual_ui/.runs/run-4590414c-a954-4925-83f5-59115eca9c6e/intent.md"
+  }
+}

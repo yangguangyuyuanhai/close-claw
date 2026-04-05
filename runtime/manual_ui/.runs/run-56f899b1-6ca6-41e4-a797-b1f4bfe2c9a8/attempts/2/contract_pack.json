@@ -1,0 +1,72 @@
+{
+  "data_constraints": {
+    "required_inputs": [
+      "Python \u8fd0\u884c\u73af\u5883",
+      "pygame \u5e93"
+    ],
+    "success_criteria": [
+      "\u5f53\u65b9\u5757\u586b\u6ee1\u4e00\u6574\u884c\u65f6\uff0c\u8be5\u884c\u6d88\u9664",
+      "\u5f53\u65b9\u5757\u5806\u53e0\u89e6\u9876\u65f6\uff0c\u6e38\u620f\u7ed3\u675f",
+      "\u6bcf\u6210\u529f\u653e\u7f6e\u4e00\u4e2a\u65b9\u5757\u5f97\u4e00\u5206"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [
+    "pygame",
+    "pytest"
+  ],
+  "generated_at": "2026-04-04T08:12:50.492684+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": "POST",
+    "path": "/generated_app",
+    "service_name": "generated_app"
+  },
+  "module_boundaries": {
+    "generated_app": {
+      "change_type": "new_module",
+      "dependencies": [],
+      "responsibilities": [
+        "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91",
+        "\u5904\u7406\u7528\u6237\u8f93\u5165\u4ee5\u63a7\u5236\u65b9\u5757\u79fb\u52a8\u548c\u65cb\u8f6c",
+        "\u6e32\u67d3\u6e38\u620f\u753b\u9762\u548c\u5206\u6570\u663e\u793a",
+        "\u68c0\u6d4b\u884c\u6d88\u9664\u548c\u6e38\u620f\u7ed3\u675f\u6761\u4ef6"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "\u6839\u636e\u610f\u56fe\u521b\u5efa\u65b0\u7684\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6a21\u5757\uff0c\u4e0d\u6d89\u53ca\u73b0\u6709\u67b6\u6784\u51b2\u7a81\u3002",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "\u91c7\u7528 pygame \u4f5c\u4e3a\u56fe\u5f62\u6e32\u67d3\u548c\u8f93\u5165\u5904\u7406\u5e93",
+      "\u5355\u4e00\u6a21\u5757\u8fb9\u754c `generated_app` \u5c01\u88c5\u6240\u6709\u6e38\u620f\u903b\u8f91"
+    ],
+    "main_tradeoffs": [
+      "\u4f18\u5148\u4f7f\u7528 pygame \u6ee1\u8db3\u660e\u786e\u7ea6\u675f\uff0c\u907f\u514d\u5f15\u5165\u591a\u4f59\u6846\u67b6"
+    ],
+    "new_modified_unchanged_markers": {
+      "generated_app": "new"
+    },
+    "recommended_review_focus": [
+      "pygame \u4f9d\u8d56\u662f\u5426\u6b63\u786e\u58f0\u660e",
+      "\u6e38\u620f\u6838\u5fc3\u89c4\u5219\u5b9e\u73b0\u5b8c\u6574\u6027"
+    ],
+    "sha256": "550a28b2b8eca71d221d9390844ddea7d50dfdc136babc6d609c82b1f6eb83fc"
+  },
+  "sha256": "f06ab5b5b738bc6ad2a9b894743aa382785ffee680ca97c8ca2bf0035aa85f97",
+  "startup_instructions": "python src/generated_app.py",
+  "testing_strategy": {
+    "mock_config": {
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "fake",
+    "sha256": "68ce9de0e75faa2f2ed44355189e01ff6f57aa81e05e84db14c528a8d2a46154",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest",
+      "pygame"
+    ],
+    "test_framework": "pytest"
+  }
+}

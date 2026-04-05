@@ -1,0 +1,9 @@
+{
+  "checked_files": [
+    "/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/src/__init__.py",
+    "/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/src/tetris_game.py",
+    "/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py"
+  ],
+  "failures": [],
+  "passed": true
+}

@@ -1,0 +1,98 @@
+{
+  "attempt_no": 27,
+  "combination_strategy": "Prefer top scored skills, diversify by skill_type, exclude retired skills, and cap the bundle at 3 items.",
+  "generated_at": "2026-04-04T14:13:24.626220+00:00",
+  "generated_by": "steward",
+  "retrieved_memories": [
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/21/artifacts/resolution_decision.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/21/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/artifacts/skill_selection_plans/executor.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/artifacts/llm_calls/executor_context_failed.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/artifacts/executor_patch_protocol_failure.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-e2092258-641d-4386-966e-d92366da379f-25-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.8,
+      "sha256": "f628a7d3261b0ecf09f66a7b8a23559d4a4775ed77d69acfbaaefabc9a5d718e",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u5931\u8d25\u662f\u56e0\u4e3a AI \u4ea7\u51fa\u4e86\u4e0d\u5b8c\u6574\u6216\u4e0d\u7b26\u5408 schema \u7684\u5de5\u4ef6 payload\u3002\u8fd9\u5c5e\u4e8e\u63a7\u5236\u94fe\u5de5\u4ef6\u5f62\u72b6\u9519\u8bef\uff0c\u4e0d\u662f\u7a0b\u5e8f\u8fd0\u884c\u65f6\u7f3a\u9677\u3002 \u6700\u65b0\u5931\u8d25\u7126\u70b9\uff1apath=`src/tetris_game.py`\uff0cpatch_index=1\uff0cmissing_fields=['patches']\u3002"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/artifacts/resolution_decision.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/skill_selection_plans/executor.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/llm_calls/executor_context_failed.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/executor_patch_protocol_failure.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-e2092258-641d-4386-966e-d92366da379f-26-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.8,
+      "sha256": "7b9f5443057d1a8df5f38ae2922be76fee4354d0329b47cf81c99d6bc2b08635",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u5931\u8d25\u662f\u56e0\u4e3a AI \u4ea7\u51fa\u4e86\u4e0d\u5b8c\u6574\u6216\u4e0d\u7b26\u5408 schema \u7684\u5de5\u4ef6 payload\u3002\u8fd9\u5c5e\u4e8e\u63a7\u5236\u94fe\u5de5\u4ef6\u5f62\u72b6\u9519\u8bef\uff0c\u4e0d\u662f\u7a0b\u5e8f\u8fd0\u884c\u65f6\u7f3a\u9677\u3002 \u6700\u65b0\u5931\u8d25\u7126\u70b9\uff1apath=`src/tetris_game.py`\uff0cpatch_index=1\uff0cmissing_fields=['patches']\u3002 \u76f8\u540c\u7684\u5de5\u4ef6\u5f62\u72b6\u5931\u8d25\u6307\u7eb9\u5df2\u5728\u8fde\u7eed\u7684 Executor \u5c1d\u8bd5\u4e2d\u91cd\u590d\u51fa\u73b0\uff0c\u56e0\u6b64\u81ea\u52a8\u5316\u5728\u7ee7\u7eed\u6d88\u8017\u66f4\u591a\u91cd\u8bd5\u524d\u5df2\u505c\u6b62\u5e76\u8f6c\u4eba\u5de5\u5904\u7406\u3002"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/10/artifacts/skill_selection_plans/executor.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/10/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/10/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/resolution_decision.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/10/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/10/artifacts/llm_calls/executor_context_failed.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/10/artifacts/executor_patch_protocol_failure.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-e2092258-641d-4386-966e-d92366da379f-10-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.76,
+      "sha256": "ae5a3693ec3693256d4e6c8ef4b30ae1b8b2e9009e1b8adc443d74ea5143fde0",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u5931\u8d25\u662f\u56e0\u4e3a AI \u4ea7\u51fa\u4e86\u4e0d\u5b8c\u6574\u6216\u4e0d\u7b26\u5408 schema \u7684\u5de5\u4ef6 payload\u3002\u8fd9\u5c5e\u4e8e\u63a7\u5236\u94fe\u5de5\u4ef6\u5f62\u72b6\u9519\u8bef\uff0c\u4e0d\u662f\u7a0b\u5e8f\u8fd0\u884c\u65f6\u7f3a\u9677\u3002 \u6700\u65b0\u5931\u8d25\u7126\u70b9\uff1apath=`src/generated_app.py`\uff0cpatch_index=1\uff0cmissing_fields=['patches']\u3002"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/16/artifacts/resolution_decision.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/16/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/artifacts/skill_selection_plans/executor.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/artifacts/llm_calls/executor_context_failed.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/artifacts/executor_patch_protocol_failure.json",
+        "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-e2092258-641d-4386-966e-d92366da379f-17-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.76,
+      "sha256": "cfb5fd3d8cb08be0d5a57e49cbe0d1201469d41b2aa250f5a5dd28e526d7e30c",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u5931\u8d25\u662f\u56e0\u4e3a AI \u4ea7\u51fa\u4e86\u4e0d\u5b8c\u6574\u6216\u4e0d\u7b26\u5408 schema \u7684\u5de5\u4ef6 payload\u3002\u8fd9\u5c5e\u4e8e\u63a7\u5236\u94fe\u5de5\u4ef6\u5f62\u72b6\u9519\u8bef\uff0c\u4e0d\u662f\u7a0b\u5e8f\u8fd0\u884c\u65f6\u7f3a\u9677\u3002 \u6700\u65b0\u5931\u8d25\u7126\u70b9\uff1apath=`src/generated_app.py`\uff0cpatch_index=1\uff0cmissing_fields=['patches']\u3002"
+    }
+  ],
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "selected_skills": [],
+  "selection_basis": "Steward selected skills using current intent, role-specific relevance, governance scorecards, and long-term memory retrieval.",
+  "sha256": "9a9ac0013c3629a26820677e2fa49472c200365d37b7576779d24426fd641a9a",
+  "source_phase": "architect",
+  "target_role": "architect"
+}

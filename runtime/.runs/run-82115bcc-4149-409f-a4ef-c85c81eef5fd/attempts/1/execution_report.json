@@ -1,0 +1,58 @@
+{
+  "api_probe_samples": [],
+  "artifact_index": {
+    "api_probe_samples": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/artifacts/api_probe_samples.json",
+    "basic_test_results": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/artifacts/basic_test_results.json",
+    "sandbox_manifest": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/artifacts/sandbox_manifest.json",
+    "stderr_log": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/artifacts/stderr.log",
+    "stdout_log": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/artifacts/stdout.log",
+    "syntax_check_results": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/artifacts/syntax_check_results.json"
+  },
+  "attempt_no": 1,
+  "basic_test_results": {
+    "combined_stderr": "",
+    "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_build_payment_service.py .                                    [100%]\n\n============================== 1 passed in 0.85s ===============================\n",
+    "commands": [
+      {
+        "command": "pytest tests/",
+        "duration_ms": 1986,
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ],
+    "passed": true,
+    "timed_out": false
+  },
+  "cache_hit": false,
+  "cold_start_ms": 23,
+  "evidence_summary": {
+    "error_fingerprints": {},
+    "exception_types": [],
+    "exit_codes": [
+      0
+    ],
+    "key_error_contexts": [
+      "RAW_HEAD:Build payment service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_build_payment_service.py .                                    [100%]\n\n============================== 1 passed in 0.85s ===============================\n",
+      "RAW_TAIL:Build payment service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_build_payment_service.py .                                    [100%]\n\n============================== 1 passed in 0.85s ===============================\n"
+    ],
+    "probe_failures": [],
+    "sha256": "8a9fdfabbda2243f4c2bd91ce67cae9502ba7408ee1fdde593b48da92080ac7b",
+    "stack_traces": [],
+    "startup_failures": []
+  },
+  "generated_at": "2026-03-20T13:46:15.168411+00:00",
+  "health_check_pass": true,
+  "sha256": "6b295ded5d40957a750199ae0ac8372e5b783f2bd1c1f9da60f87bc765cb0e25",
+  "startup_success": true,
+  "stderr_summary": "",
+  "stdout_summary": "RAW_HEAD:\nBuild payment service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_build_payment_service.py .                                    [100%]\n\n============================== 1 passed in 0.85s ===============================\n\n\nRAW_TAIL:",
+  "syntax_check_results": {
+    "checked_files": [
+      "/app/runtime/.sandbox_cache/environments/d5cf775db676/workspace/src/__init__.py",
+      "/app/runtime/.sandbox_cache/environments/d5cf775db676/workspace/src/build_payment_service.py",
+      "/app/runtime/.sandbox_cache/environments/d5cf775db676/workspace/tests/test_build_payment_service.py"
+    ],
+    "failures": [],
+    "passed": true
+  }
+}

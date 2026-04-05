@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/reliability_layer.py
+# hypothesis_version: 6.151.9
+
+[4096, 6144, 8192, 10240, 'agent_role', 'approved_by_human', 'architect', 'artifact_ref', 'attempt_no', 'briefing_ref', 'budget', 'command_history', 'compensatable', 'completed', 'consumed', 'decision', 'direction', 'empty_phase_journal', 'executor', 'gate_decisions', 'human_handoff', 'idempotency_key', 'idempotent_only', 'input_tokens', 'intent_version_id', 'irreversible_manual', 'judge', 'output_tokens', 'pending_diff_ref', 'phase_name', 'produced', 'question_answer_log', 'reason', 'recorded_at', 'replay', 'reversible', 'rollback', 'skip', 'skipped', 'status', 'strategy', 'succeeded', 'tester', 'token_budget_warning', 'token_observed', 'total_tokens', 'warning']

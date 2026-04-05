@@ -1,0 +1,8 @@
+{
+  "cache_hit": true,
+  "cold_start_budget_ms": 3000,
+  "cold_start_ms": 91,
+  "dependency_fingerprint": "31715f58c7ffc133521e1d9d1d05ec8d4c67ff9c7f920f4d970281efbbf07034",
+  "runtime_signature": "Linux-x86_64-3.12",
+  "sandbox_id": "31715f58c7ff"
+}

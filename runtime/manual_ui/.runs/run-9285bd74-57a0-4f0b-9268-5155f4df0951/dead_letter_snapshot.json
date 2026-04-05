@@ -1,0 +1,78 @@
+{
+  "attempt_no": 3,
+  "created_at": "2026-04-04T11:18:41.945698+00:00",
+  "current_phase": "architect",
+  "failure_fingerprint": null,
+  "intent_version_id": "v-1",
+  "key_log_summary": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "last_failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "loop_trace": [
+    {
+      "attempt_no": 1,
+      "failure_reason": "RemoteDisconnected: Remote end closed connection without response",
+      "phase": "architect_skill_outcome",
+      "sha256": "4d0caec63ef1f2083da65125b8f6ca36d46c17621a2811d235fff15c9e9f746b",
+      "timestamp": "2026-04-04T11:18:35.674243+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "RemoteDisconnected: Remote end closed connection without response",
+      "phase": "architect_rework_feedback",
+      "sha256": "6a13a0a24ed97a3ee2181d5dbcd163da996d71a5ab598cc56c35ab2e352de154",
+      "timestamp": "2026-04-04T11:18:35.782661+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "RemoteDisconnected: Remote end closed connection without response",
+      "phase": "architect",
+      "sha256": "589a3bcbd3fd14a2247f0dfbdf75fa28f1e9d7332faf3877fa91e961ce1c5dcb",
+      "timestamp": "2026-04-04T11:18:35.820564+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "ff415b3f7a8bc81fd41d036c7d0552909bd165939de69a04aa5db527489315db",
+      "timestamp": "2026-04-04T11:18:41.300060+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "15f48e5e445fc4b3b61f671d7d01a87a78923365975c77b18371e1f52bac589b",
+      "timestamp": "2026-04-04T11:18:41.321883+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "be86dde32d96b3d025c557a42b8054114274a9e27d6ebaf83daec873aad37b80",
+      "timestamp": "2026-04-04T11:18:41.333633+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "bd790c1911102071d8c63730c34357588449fe6713d5588218ea841f7a1599aa",
+      "timestamp": "2026-04-04T11:18:41.862399+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "e779457e6cb7f260eee0aaca09cb3b3bed47cc57ba5109a527fec208897a499d",
+      "timestamp": "2026-04-04T11:18:41.888039+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "f7dcc3f4d1a9d5bf3ead08fd090f05bc6a654fd20b92c6e743d433a491fd4054",
+      "timestamp": "2026-04-04T11:18:41.902409+00:00"
+    }
+  ],
+  "recommended_intervention_point": "architect",
+  "retry_count": 9,
+  "run_id": "run-9285bd74-57a0-4f0b-9268-5155f4df0951",
+  "sha256": "6afc01ff42f5490d41de15a23864beed2dc57aa2d60d6bff66f6853bdbde652f"
+}

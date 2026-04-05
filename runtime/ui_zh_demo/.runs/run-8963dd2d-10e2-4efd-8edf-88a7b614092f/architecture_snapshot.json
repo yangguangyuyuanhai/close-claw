@@ -1,0 +1,93 @@
+{
+  "data_models": {},
+  "dependency_graph": {
+    "src.__init__": [],
+    "src.generated_app": [],
+    "tests.test_generated_app": [
+      "subprocess",
+      "sys",
+      "src.generated_app"
+    ]
+  },
+  "directory_structure": {
+    "src": [
+      "__init__.py",
+      "generated_app.py"
+    ],
+    "tests": [
+      "test_generated_app.py"
+    ]
+  },
+  "external_interactions": [],
+  "generated_at": "2026-03-30T12:09:12.589454+00:00",
+  "generated_by": "promotion_success",
+  "interface_definitions": [
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.__init__",
+      "methods": [],
+      "sha256": "b6597eb0e0d6662c237a9693deef4a22b1c3b46cf00330cda85e213a702d1a1f"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.generated_app",
+      "methods": [
+        {
+          "name": "main"
+        }
+      ],
+      "sha256": "9db1a0a1ec280ef1262716212e961c8b126173d684f3660c7d897a19b8835c93"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "tests.test_generated_app",
+      "methods": [
+        {
+          "name": "test_main_returns_task_goal"
+        },
+        {
+          "name": "test_main_prints_expected_message"
+        }
+      ],
+      "sha256": "f742c091bea8525247c7c77474d0f169194768d5b09c2f07cf4c11e30d033cee"
+    }
+  ],
+  "module_boundaries": [
+    {
+      "dependencies": [],
+      "module_name": "src.__init__",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "c64fe53ab57bd797ca7bbc651db2462dd44cacf55100dadfd3165d7ccff6ee29"
+    },
+    {
+      "dependencies": [],
+      "module_name": "src.generated_app",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "dd34e9d8f47243c5db20b7d9416b2b315bc1024057ec63905ba7ddbb9941ea79"
+    },
+    {
+      "dependencies": [
+        "subprocess",
+        "sys",
+        "src.generated_app"
+      ],
+      "module_name": "tests.test_generated_app",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "0b509daff7b50107f6c2f2e996f6dfc16e7f517ba610f2cf14215ff1cb087a71"
+    }
+  ],
+  "sha256": "98dc646ada9ebe2284a9a0e36494f7b39b5541a02ab00edfdfa4516511a6fd52",
+  "snapshot_version": "v-1"
+}

@@ -1,0 +1,2 @@
+<!-- close_claw_artifact {"artifact_type": "intent_version", "payload": {"explicit_non_goals": ["network integrations"], "generated_at": "2026-03-30T12:13:22.944670+00:00", "intent_version_id": "v-1", "key_constraints": ["python only", "docker validation only"], "sha256": "03fc75caa7ee25ea1432f19180dd4eddb2b239722964a6ed87db2e001b213f27", "success_criteria": ["tests pass", "entry point prints the expected message"], "task_goal": "Build dashboard status service", "version_source": "human_confirmed"}} -->
+# Build dashboard status service

@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "final_assertions": [
+        "\u4f7f\u7528 Python \u6807\u51c6\u5e93\u5b9e\u73b0\uff08\u5982 curses \u6216 tkinter\uff09\u3002",
+        "\u5b9e\u73b0\u6838\u5fc3\u529f\u80fd\uff1a\u65b9\u5757\u4e0b\u843d\u3001\u5de6\u53f3\u79fb\u52a8\u3001\u65cb\u8f6c\u3002",
+        "\u5b9e\u73b0\u6d88\u9664\u903b\u8f91\uff1a\u5f53\u4e00\u884c\u586b\u6ee1\u65f6\u6d88\u9664\u8be5\u884c\u3002",
+        "\u5b9e\u73b0\u6e38\u620f\u7ed3\u675f\u5224\u5b9a\uff1a\u5f53\u65b9\u5757\u5806\u53e0\u89e6\u9876\u65f6\u7ed3\u675f\u6e38\u620f\u3002",
+        "\u4ec5\u4f9d\u8d56 dependency_requirements \u4e2d\u58f0\u660e\u7684\u5305\uff08\u5f53\u524d\u4e3a\u7a7a\uff0c\u6545\u4ec5\u4f7f\u7528\u6807\u51c6\u5e93\uff09\u3002"
+      ],
+      "operation": "add",
+      "patches": [
+        {
+          "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u4f7f\u7528 curses \u5e93\u5b9e\u73b0\u3002\"\"\"\nimport curses\nimport random\nimport time\nfrom typing import List",
+          "patch_id": "patch-1",
+          "patch_type": "replace_entire",
+          "rationale": "Patch protocol normalized `src/generated_app.py` using `replace_entire` to satisfy `\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5305\u542b\u6838\u5fc3\u6e38\u620f\u903b\u8f91\u3002` without broadening the approved implementation scope.",
+          "replace_all": false,
+          "sha256": "17ae28cb1e43e2ed745763b8d28b01863137a10039587502a6517d49832277af",
+          "target_snippet": ""
+        }
+      ],
+      "path": "src/generated_app.py",
+      "purpose": "\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5305\u542b\u6838\u5fc3\u6e38\u620f\u903b\u8f91\u3002",
+      "sha256": "16c7f7d4a75206e4a648913f403ae4596b243b247989e416a5402a2a169904da"
+    },
+    {
+      "final_assertions": [
+        "\u4f7f\u7528 pytest \u6846\u67b6\u7f16\u5199\u6d4b\u8bd5\u3002",
+        "\u6d4b\u8bd5\u884c\u6d88\u9664\u903b\u8f91\uff1a\u9a8c\u8bc1\u586b\u6ee1\u4e00\u884c\u540e\u80fd\u6b63\u786e\u6d88\u9664\u3002",
+        "\u6d4b\u8bd5\u6e38\u620f\u7ed3\u675f\u903b\u8f91\uff1a\u9a8c\u8bc1\u65b9\u5757\u89e6\u9876\u540e\u6e38\u620f\u6b63\u786e\u7ed3\u675f\u3002",
+        "\u53ef\u4f7f\u7528 hypothesis \u8fdb\u884c\u5c5e\u6027\u6d4b\u8bd5\u3002",
+        "\u4ec5\u5bfc\u5165 testing_strategy.test_dependencies \u4e2d\u58f0\u660e\u7684\u5305\uff08pytest, hypothesis\uff09\u3002"
+      ],
+      "operation": "add",
+      "patches": [
+        {
+          "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5951\u7ea6\u6d4b\u8bd5\u6587\u4ef6\u3002\n\n\u4f7f\u7528 pytest \u6846\u67b6\u6d4b\u8bd5\u6838\u5fc3\u6e38\u620f\u903b\u8f91\uff1a\n- \u884c\u6d88\u9664\u903b\u8f91\uff1a\u9a8c\u8bc1\u586b\u6ee1\u4e00\u884c\u540e\u80fd\u6b63\u786e\u6d88\u9664\n- \u6e38\u620f\u7ed3\u675f\u903b\u8f91\uff1a\u9a8c\u8bc1\u65b9\u5757\u89e6\u9876\u540e\u6e38\u620f\u6b63\u786e\u7ed3\u675f\n\"\"\"\n\nimport pytest\nfrom hypothesis import given",
+          "patch_id": "patch-1",
+          "patch_type": "replace_entire",
+          "rationale": "Patch protocol normalized `tests/test_generated_app.py` using `replace_entire` to satisfy `\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u5951\u7ea6\u6d4b\u8bd5\u6587\u4ef6\u3002` without broadening the approved implementation scope.",
+          "replace_all": false,
+          "sha256": "52597e36be97c86aabce9d43a1d0d7ddf2b60df93a09d0b9c21b7fd5a031d4b8",
+          "target_snippet": ""
+        }
+      ],
+      "path": "tests/test_generated_app.py",
+      "purpose": "\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u5951\u7ea6\u6d4b\u8bd5\u6587\u4ef6\uff0c\u9a8c\u8bc1\u884c\u6d88\u9664\u903b\u8f91\u548c\u6e38\u620f\u7ed3\u675f\u903b\u8f91\u3002",
+      "sha256": "ad8a445a72f30caa7607e7f7e8ec3341366cbb27f4f98ebafa284191c5b83de7"
+    }
+  ]
+}

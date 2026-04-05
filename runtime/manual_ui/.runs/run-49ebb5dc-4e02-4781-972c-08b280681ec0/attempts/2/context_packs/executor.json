@@ -1,0 +1,174 @@
+{
+  "actual_token_count": 1478,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/attempts/2/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/attempts/2/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/intent.md"
+  ],
+  "compression_ratio": 0.8877,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-02T18:42:35.049572+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_pack_summary": {
+      "declared_external_interactions": [],
+      "dependency_requirements": [
+        "pytest",
+        "pygame"
+      ],
+      "intent_version_id": "v-1",
+      "interface_constraints": {
+        "entry_function": "main",
+        "method": "POST",
+        "path": "/generated_app",
+        "service_name": "generated_app",
+        "ui_type": "webui"
+      },
+      "module_boundaries": {
+        "generated_app": {
+          "change_type": "minimal_change",
+          "dependencies": [],
+          "responsibilities": [
+            "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91",
+            "\u96c6\u6210Pygame\u8fdb\u884c\u56fe\u5f62\u6e32\u67d3",
+            "\u63d0\u4f9bWebUI\u8bbf\u95ee\u63a5\u53e3"
+          ]
+        }
+      },
+      "testing_strategy": {
+        "mock_config": {
+          "network_policy": "deny_by_default"
+        },
+        "mock_strategy": "stub",
+        "sha256": "58552a3df29bc0875ec893db4e6a95703a58f6b71c55e3cebb48e9a9250add06",
+        "test_command": "pytest tests/",
+        "test_dependencies": [
+          "pytest",
+          "hypothesis"
+        ],
+        "test_framework": "pytest"
+      }
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "\u4f7f\u7528\u5176\u4ed6\u7684\u4e0d\u5fc5\u8981\u7684\u6846\u67b6\u548c\u8bed\u8a00"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528pygame\uff0cpython\u7248\u672c\u6309\u7167\u517c\u5bb9\u6027\u9009\u62e9\uff0c\u4f7f\u7528webui\u505aweb\u7aef"
+      ],
+      "success_criteria": [
+        "\u4f7f\u7528pygame,\u4e00\u6392\u65b9\u5757\u81ea\u52a8\u6d88\u9664\uff0c\u65b9\u5757\u5230\u9876\u90e8\u5c31\u7ed3\u675f\u6e38\u620f"
+      ],
+      "task_goal": "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+    },
+    "test_pack": {
+      "contract_test_pack": {
+        "expected_coverage": 0.8,
+        "health_check_rules": [
+          {
+            "check_type": "functional_test",
+            "expectation": "\u6d4b\u8bd5\u7528\u4f8b\u5e94\u9a8c\u8bc1\u5f53\u4e00\u884c\u65b9\u5757\u88ab\u586b\u6ee1\u65f6\uff0c\u8be5\u884c\u80fd\u591f\u88ab\u6b63\u786e\u6d88\u9664\u5e76\u8ba1\u5206\u3002",
+            "name": "\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u9a8c\u8bc1",
+            "sha256": "495643d43d9285d2499373bb8afb788928eb2c6750e6204eae02c0384858d9fc",
+            "target": "tests/test_generated_app.py::test_line_clear"
+          },
+          {
+            "check_type": "functional_test",
+            "expectation": "\u6d4b\u8bd5\u7528\u4f8b\u5e94\u9a8c\u8bc1\u5f53\u65b9\u5757\u5806\u53e0\u8fbe\u5230\u9876\u90e8\u8fb9\u754c\u65f6\uff0c\u6e38\u620f\u903b\u8f91\u80fd\u6b63\u786e\u5224\u5b9a\u6e38\u620f\u7ed3\u675f\u3002",
+            "name": "\u6e38\u620f\u7ed3\u675f\u6761\u4ef6\u9a8c\u8bc1",
+            "sha256": "ebc99d68953165c21f86b96d83565bb14d753e816f3476e3f84ad45a87eb3bf2",
+            "target": "tests/test_generated_app.py::test_game_over"
+          },
+          {
+            "check_type": "service_health",
+            "expectation": "\u670d\u52a1\u5e94\u5728 POST \u8bf7\u6c42\u4e0b\u54cd\u5e94 200 OK \u6216\u76f8\u5e94\u7684\u6e38\u620f\u72b6\u6001\uff0c\u8bc1\u660e WebUI \u63a5\u53e3\u53ef\u7528\u3002",
+            "name": "WebUI \u670d\u52a1\u542f\u52a8\u68c0\u67e5",
+            "sha256": "628ca04d77f19a8bc5b9b55711396eee8d05aa87c12311d9b8244be181b910dc",
+            "target": "/generated_app"
+          },
+          {
+            "check_type": "dependency_check",
+            "expectation": "\u5fc5\u987b\u5305\u542b pygame \u548c pytest \u4f9d\u8d56\u9879\uff0c\u4e14\u7248\u672c\u517c\u5bb9\u3002",
+            "name": "\u4f9d\u8d56\u73af\u5883\u68c0\u67e5",
+            "sha256": "b517be3352a51783d173a8b4f3c2ae0b57720e0845a92987a986ce33fdede481",
+            "target": "requirements.txt"
+          }
+        ],
+        "sha256": "4855b40be1a0adb76240b7e940ee7e11de5d5ec3ba2bf6e79c97bfb1e8408c53",
+        "test_commands": [
+          "pytest tests/"
+        ],
+        "test_files": [
+          "tests/test_generated_app.py"
+        ]
+      },
+      "generated_at": "2026-04-02T18:42:00+00:00",
+      "intent_judge_pack": {
+        "evidence_collection_requirements": [
+          "stdout",
+          "stderr",
+          "api_probe_samples",
+          "basic_test_results"
+        ],
+        "judge_rubric_checklist": [
+          {
+            "description": "\u9a8c\u8bc1\u662f\u5426\u4f7f\u7528 pygame \u5b9e\u73b0\u6e38\u620f\u6838\u5fc3\u903b\u8f91\uff0c\u4e14\u4e00\u6392\u65b9\u5757\u586b\u6ee1\u65f6\u80fd\u81ea\u52a8\u6d88\u9664\u3002",
+            "item_id": "blocker-1",
+            "severity": "BLOCKER",
+            "sha256": "8489b44dd466912f65bd759f5bd1be7a160ef0e64c112782f3f941f45ccc8482",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "\u9a8c\u8bc1\u65b9\u5757\u5806\u53e0\u8fbe\u5230\u9876\u90e8\u65f6\uff0c\u6e38\u620f\u662f\u5426\u6b63\u786e\u7ed3\u675f\u3002",
+            "item_id": "blocker-2",
+            "severity": "BLOCKER",
+            "sha256": "43eb20b68dd351a213a249988c3c900b273e7d1e0670516bb87b64e74889c6b2",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "\u68c0\u67e5\u662f\u5426\u4f7f\u7528\u4e86\u9664 pygame \u548c\u5fc5\u8981 WebUI \u5e93\u4e4b\u5916\u7684\u4e0d\u5fc5\u8981\u6846\u67b6\u6216\u8bed\u8a00\u3002",
+            "item_id": "advisory-1",
+            "severity": "ADVISORY",
+            "sha256": "fc3374e82ba3e5a2b74a8a3fa56ad849519816724cae316bcc8b6ef0448f544a",
+            "validation_method": "inspection"
+          }
+        ],
+        "sha256": "cc0e53ee2a108215cf75c860d90506f9ec96f93a86ac58735194bcb83bd04084"
+      },
+      "intent_version_id": "v-1",
+      "review_metadata": {
+        "change_necessity_explanation": "\u6839\u636e steward_rework_feedback \u4fee\u590d\u4e86 health_check_rules \u7684 schema \u9519\u8bef\uff0c\u8865\u5145\u4e86\u5b8c\u6574\u7684\u5065\u5eb7\u68c0\u67e5\u89c4\u5219\u3002\u540c\u65f6\u7ec6\u5316\u4e86\u610f\u56fe\u5224\u5b9a\u6e05\u5355\u4ee5\u5339\u914d\u5177\u4f53\u7684\u6e38\u620f\u903b\u8f91\u9700\u6c42\u3002",
+        "conflict_with_existing_arch": null,
+        "key_design_decisions": [
+          "\u8865\u5145\u5b8c\u6574\u7684 health_check_rules\uff0c\u5305\u542b name, check_type, target, expectation \u5b57\u6bb5",
+          "\u5c06\u6e38\u620f\u6838\u5fc3\u903b\u8f91\uff08\u6d88\u9664\u3001\u7ed3\u675f\uff09\u62c6\u5206\u4e3a\u5177\u4f53\u7684\u68c0\u67e5\u9879"
+        ],
+        "main_tradeoffs": [
+          "\u4f18\u5148\u6ee1\u8db3 schema \u9a8c\u8bc1\u8981\u6c42\uff0c\u786e\u4fdd\u6d4b\u8bd5\u5305\u7ed3\u6784\u5b8c\u6574"
+        ],
+        "new_modified_unchanged_markers": {
+          "contract_test_pack": "modified",
+          "intent_judge_pack": "modified",
+          "tests": "new"
+        },
+        "recommended_review_focus": [
+          "health_check_rules \u5b57\u6bb5\u5b8c\u6574\u6027",
+          "\u6e38\u620f\u903b\u8f91\u6d4b\u8bd5\u8986\u76d6\u5ea6",
+          "WebUI \u63a5\u53e3\u53ef\u7528\u6027\u9a8c\u8bc1"
+        ],
+        "sha256": "123f714a0d73575562ddbeb5c748e106c44851c847d219e88adee29bdbba6f76"
+      },
+      "sha256": "f5c37f92451b096e3d7f955eaa851fc8990d7e94d56408b4bdbec4f557774de6"
+    }
+  },
+  "sha256": "27e4e09c9add0c84d92e1fb146c390fadf177c334a0b9372d184599701be2538",
+  "summary_blocks": [],
+  "target_agent_role": "executor",
+  "token_budget": 10240,
+  "traceback_refs": {
+    "contract_pack_summary": "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/attempts/2/contract_pack.json",
+    "intent_version_summary": "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/intent.md",
+    "test_pack": "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/attempts/2/test_pack.json"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "actual_token_count": 113,
+  "artifact_refs": [
+    "/app/runtime/ui_demo_zh/.runs/run-5b344b5c-c17d-4ff2-b99f-fbd1dfadd07b/intent.md"
+  ],
+  "compression_ratio": 0.9339,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T12:13:23.192329+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "intent_version": {
+      "explicit_non_goals": [
+        "network integrations"
+      ],
+      "generated_at": "2026-03-30T12:13:22.944670+00:00",
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "python only",
+        "docker validation only"
+      ],
+      "sha256": "03fc75caa7ee25ea1432f19180dd4eddb2b239722964a6ed87db2e001b213f27",
+      "success_criteria": [
+        "tests pass",
+        "entry point prints the expected message"
+      ],
+      "task_goal": "Build dashboard status service",
+      "version_source": "human_confirmed"
+    }
+  },
+  "sha256": "453b9cac75481f2dd4da7495090112edcacaa90b6da6912ed620e51b7193b0ef",
+  "summary_blocks": [],
+  "target_agent_role": "architect",
+  "token_budget": 8192,
+  "traceback_refs": {
+    "intent_version": "/app/runtime/ui_demo_zh/.runs/run-5b344b5c-c17d-4ff2-b99f-fbd1dfadd07b/intent.md"
+  }
+}

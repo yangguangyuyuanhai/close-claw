@@ -1,0 +1,56 @@
+{
+  "actual_token_count": 493,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-859460c9-d073-4072-be3f-c08060b7e83e/attempts/1/artifacts/skill_selection_plans/architect.json",
+    "/app/runtime/manual_ui/.runs/run-859460c9-d073-4072-be3f-c08060b7e83e/intent.md"
+  ],
+  "compression_ratio": 0.961,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-03T06:14:04.839513+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "intent_version": {
+      "explicit_non_goals": [
+        "\u975e\u5fc5\u8981\u4e0d\u5f97\u4f7f\u7528\u5176\u4ed6\u8bed\u8a00"
+      ],
+      "generated_at": "2026-04-03T06:14:04.424305+00:00",
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528pygame\uff0cpython\u7684\u7248\u672c\u517c\u5bb9pygame"
+      ],
+      "sha256": "98d70a8520fa42ef2d97ee26c2713668f2b6d964b653de1dffa5de34c457036f",
+      "success_criteria": [
+        "\u4f7f\u7528pygame,\u89e6\u9876\u81ea\u52a8\u7ed3\u675f\u6e38\u620f\uff0c\u4e00\u6392\u65b9\u5757\u81ea\u52a8\u6d88\u9664"
+      ],
+      "task_goal": "\u751f\u6210\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f",
+      "version_source": "human_confirmed"
+    },
+    "relevant_memories": [
+      {
+        "evidence_refs": [
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/3/artifacts/rework_feedback/executor.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/contract_pack.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/test_pack.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/intent.md",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/artifacts/executor_generation_exception.txt",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/dead_letter_snapshot.json"
+        ],
+        "linked_skill_ids": [],
+        "memory_id": "incident-run-ebebdfd9-22f8-492e-85da-b13416b764c9-5-executor",
+        "memory_type": "incident",
+        "relevance_score": 0.3333,
+        "sha256": "4fd00fc04b45ed1b77dcc064f012e9e373305e39e1be7c9ee3fa3c7886518fba",
+        "source_phase": "executor",
+        "summary": "\u672c\u6b21\u8fd4\u5de5\u94fe\u5361\u5728\u6a21\u578b\u4f20\u8f93\u5c42\uff0c\u800c\u4e0d\u662f\u5de5\u4ef6 schema \u6821\u9a8c\u672c\u8eab\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u7ee7\u7eed\u7f29\u5c0f\u5b9e\u73b0\u8303\u56f4\u540e\u91cd\u8bd5 Executor\uff0c\u8fd8\u662f\u5148\u56de\u5230\u67b6\u6784/\u6d4b\u8bd5\u5c42\u7f29\u51cf\u4efb\u52a1\u8303\u56f4\u3002"
+      }
+    ]
+  },
+  "sha256": "3bf9bb8db8462f359611722d7357a1c51a78fe64fdb21fbe3a81dc26e7e031a5",
+  "summary_blocks": [],
+  "target_agent_role": "architect",
+  "token_budget": 8192,
+  "traceback_refs": {
+    "intent_version": "/app/runtime/manual_ui/.runs/run-859460c9-d073-4072-be3f-c08060b7e83e/intent.md",
+    "relevant_memories": "/app/runtime/manual_ui/.runs/run-859460c9-d073-4072-be3f-c08060b7e83e/attempts/1/artifacts/skill_selection_plans/architect.json"
+  }
+}

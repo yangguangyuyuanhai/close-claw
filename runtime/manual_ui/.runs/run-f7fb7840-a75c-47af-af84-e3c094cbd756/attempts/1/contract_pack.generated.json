@@ -1,0 +1,75 @@
+{
+  "data_constraints": {
+    "required_inputs": [
+      "\u4f7f\u7528python\u8bed\u8a00\u7f16\u5199"
+    ],
+    "success_criteria": [
+      "\u4e00\u6a2a\u6392\u7684\u65b9\u5757\u5373\u53ef\u6d88\u9664"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [
+    "pygame"
+  ],
+  "generated_at": "2026-04-02T17:17:13.868852+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": "CLI",
+    "path": null,
+    "service_name": "tetris_game"
+  },
+  "module_boundaries": {
+    "generated_app": {
+      "change_type": "minimal_change",
+      "dependencies": [],
+      "responsibilities": [
+        "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+      ]
+    },
+    "tetris_game": {
+      "change_type": "new_module",
+      "dependencies": [],
+      "responsibilities": [
+        "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u903b\u8f91",
+        "\u5904\u7406\u7528\u6237\u8f93\u5165",
+        "\u6e32\u67d3\u6e38\u620f\u753b\u9762"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "Intent requires a desktop game application; baseline HTTP/API structure is inappropriate for a standalone game task.",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "Switch from HTTP endpoint to CLI entry point",
+      "Use Pygame for graphical rendering instead of web framework"
+    ],
+    "main_tradeoffs": [
+      "Prefer minimal change unless intent conflicts with current architecture"
+    ],
+    "new_modified_unchanged_markers": {
+      "generated_app": "modified",
+      "tetris_game": "new"
+    },
+    "recommended_review_focus": [
+      "GUI library selection",
+      "Entry point definition"
+    ],
+    "sha256": "5da03540a6971142fa4312cff982eb917e5b4983e17d06424fd4b33efead7172"
+  },
+  "sha256": "4fcf0bc4acec63ccfff7b029a990aed7e81d6066ceb4b9661d13ea189ade8371",
+  "startup_instructions": "python src/tetris_game.py",
+  "testing_strategy": {
+    "mock_config": {
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "stub",
+    "sha256": "36562dbf0bc2bd0778b741e7cbff935df07f1fedb54bdebc2b44f669ef3b25bf",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest",
+      "pygame"
+    ],
+    "test_framework": "pytest"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "artifact_paths": {
+    "architecture_snapshot": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/architecture_snapshot.json",
+    "dead_letter_snapshot": null,
+    "intent": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md",
+    "manifest": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/run_manifest.json",
+    "phase_journal": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/phase_journal.jsonl"
+  },
+  "attempts": [
+    1
+  ],
+  "current_attempt_no": 1,
+  "current_intent_version_id": "v-1",
+  "current_task_status": "succeeded",
+  "dead_letter_snapshot": null,
+  "final_attempt_no": 1,
+  "latest_successful_phase": "promotion",
+  "promotion_report": {
+    "apply_success": true,
+    "attempt_no": 1,
+    "baseline_check_pass": true,
+    "conflict_detected": false,
+    "conflict_summary": null,
+    "dry_run_result": {
+      "passed": true,
+      "planned_changes": [
+        "src/__init__.py",
+        "src/build_payment_service.py",
+        "tests/test_build_payment_service.py"
+      ]
+    },
+    "generated_at": "2026-03-20T13:46:15.676357+00:00",
+    "next_state": "completed",
+    "post_apply_validation": {
+      "passed": true,
+      "snapshot_ref": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/architecture_snapshots/v-1.json",
+      "snapshot_version": "v-1"
+    },
+    "rollback_success": null,
+    "rollback_triggered": false,
+    "sha256": "5a21d931b11c52878b14c15967ab50c983221b2e109aa0c44dfdef4e5e015927",
+    "side_effect_markers_ref": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/side_effect_markers.json"
+  },
+  "retry_budgets": {
+    "contract_preflight": 3,
+    "implementation_preflight": 3,
+    "promotion": 3,
+    "validator": 3
+  },
+  "route_history": [
+    {
+      "attempt_no": 1,
+      "route_target": "architect",
+      "source_phase": "intent_confirmation"
+    },
+    {
+      "attempt_no": 1,
+      "route_target": "tester",
+      "source_phase": "architect_gate"
+    },
+    {
+      "attempt_no": 1,
+      "route_target": "executor",
+      "source_phase": "tester_gate"
+    }
+  ],
+  "run_dir": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd",
+  "run_id": "run-82115bcc-4149-409f-a4ef-c85c81eef5fd",
+  "total_token_consumption": {
+    "architect": 495,
+    "executor": 981,
+    "judge": 1153,
+    "tester": 835
+  },
+  "validator_report": {
+    "advisory_flags": [],
+    "attempt_no": 1,
+    "blocker_failures": [],
+    "checklist_results": [
+      {
+        "evidence_refs": [
+          "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/execution_report.json",
+          "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/test_pack.json",
+          "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+        ],
+        "item_id": "blocker-1",
+        "passed": true,
+        "reasoning": "Evidence matches the rubric item.",
+        "severity": "BLOCKER",
+        "sha256": "1e00e757b578797a210e1da9b4bb06262b17a83a3f9341fe8a3dbac58a4c8e00"
+      },
+      {
+        "evidence_refs": [
+          "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/execution_report.json",
+          "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/test_pack.json",
+          "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+        ],
+        "item_id": "advisory-1",
+        "passed": true,
+        "reasoning": "Evidence matches the rubric item.",
+        "severity": "ADVISORY",
+        "sha256": "515537fdf93449aa4da7021aea0b883f0d47ceb8ca99c8cdafbee19b2233e0cd"
+      }
+    ],
+    "conflict_detected": false,
+    "consistency_check_status": "consistent",
+    "evidence_refs": [
+      "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/execution_report.json",
+      "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/test_pack.json",
+      "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+    ],
+    "failure_attribution": null,
+    "generated_at": "2026-03-20T13:46:15.252180+00:00",
+    "intent_version_id": "v-1",
+    "judge_abstained": false,
+    "judge_confidence": 0.95,
+    "machine_gate_pass": true,
+    "route_target": null,
+    "sha256": "aef854756d59eca92fa46d92ab404b6d10ec721bd65607a224f6dd0eef5fc607",
+    "suggested_rework": "none"
+  },
+  "workspace_root": "/app/runtime"
+}

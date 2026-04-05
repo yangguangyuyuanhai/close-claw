@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/cli.py
+# hypothesis_version: 6.151.9
+
+['--explicit-non-goals', '--gate-inputs-file', '--gate-inputs-json', '--key-constraints', '--output', '--run-id', '--success-criteria', '--task', '--workspace-root', '--write-output', 'Output format.', '__main__', 'append', 'architect_gate', 'artifact_paths', 'artifacts:', 'attempts', 'canonical', 'close-claw', 'command', 'current_attempt_no', 'current_task_status', 'dead_letter_snapshot', 'explicit_non_goals', 'final_attempt_no', 'intent', 'json', 'key_constraints', 'manifest', 'phase_journal', 'phase_journal.jsonl', 'pretty', 'promotion_report', 'retry_budgets', 'route_history', 'run', 'run_dir', 'run_id', 'run_manifest.json', 'show-run', 'succeeded', 'success_criteria', 'tester_gate', 'token_consumption:', 'utf-8', 'validator_report', 'workspace_root']

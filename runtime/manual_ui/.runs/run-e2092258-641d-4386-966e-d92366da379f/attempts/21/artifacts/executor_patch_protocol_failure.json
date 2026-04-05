@@ -1,0 +1,70 @@
+{
+  "detail": "expected an object, received str",
+  "failure_fingerprint": "4e75585d3e3a5450",
+  "missing_fields": [
+    "patches"
+  ],
+  "normalization_applied": false,
+  "normalization_notes": [],
+  "normalized_payload": {
+    "": "n            pytest.skip(\"check_collision \u51fd\u6570\u5c1a\u672a\u5b9a\u4e49\")\n\n    def test_collision_with_walls(self):\n        \"\"\"\u9a8c\u8bc1\u65b9\u5757\u4e0e\u5899\u58c1\u7684\u78b0\u649e\u68c0\u6d4b\u3002\"\"\"\n        try:\n            from src.generated_app import check_collision\n            board = [[0] * 10 for _ in range(20)]\n            tetromino = [[1, 1, 1",
+    "\n        except ImportError": "n            pytest.skip(\"rotate_tetromino \u51fd\u6570\u5c1a\u672a\u5b9a\u4e49\")\n\n\nclass TestCollisionDetection:\n    \"\"\"\u6d4b\u8bd5\u78b0\u649e\u68c0\u6d4b\u903b\u8f91\u3002\"\"\"\n\n    def test_collision_with_floor(self):\n        \"\"\"\u9a8c\u8bc1\u65b9\u5757\u4e0e\u5e95\u90e8\u7684\u78b0\u649e\u68c0\u6d4b\u3002\"\"\"\n        try:\n            from src.generated_app import check_collision\n            # \u6a21\u62df\u65b9\u5757\u5728\u5e95\u90e8\u4f4d\u7f6e\n            board = [[0] * 10 for _ in range(20)]\n            tetromino = [[1",
+    "final_assertions": [
+      "Follow the approved testing_strategy and contract_test_pack.",
+      "Only import third-party test packages declared in testing_strategy.test_dependencies."
+    ],
+    "operation": "add",
+    "patches": [
+      {
+        "J": "L",
+        "O": "T",
+        "S": "Z",
+        "TestTetrominoShapes": "n    \"\"\"\u6d4b\u8bd5\u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\u7684\u6b63\u786e\u6027\u3002\"\"\"\n\n    def test_tetromino_shapes_are_defined(self):\n        \"\"\"\u9a8c\u8bc1\u6240\u6709\u6807\u51c6\u4fc4\u7f57\u65af\u65b9\u5757\u5f62\u72b6\u90fd\u5df2\u5b9a\u4e49\u3002\"\"\"\n        expected_shapes = {'I'",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u7684\u5951\u7ea6\u6d4b\u8bd5\u3002\n\n\u672c\u6d4b\u8bd5\u6587\u4ef6\u9075\u5faa testing_strategy \u914d\u7f6e\uff0c\u4ec5\u4f7f\u7528 pytest \u548c hypothesis \u4f5c\u4e3a\u6d4b\u8bd5\u4f9d\u8d56\u3002\n\u6d4b\u8bd5\u8986\u76d6\uff1a\u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\u3001\u65cb\u8f6c\u903b\u8f91\u3001\u78b0\u649e\u68c0\u6d4b\u3001\u884c\u6d88\u9664\u3001\u6e38\u620f\u7ed3\u675f\u5224\u5b9a\u3002\n\"\"\"\n\nimport pytest\nfrom hypothesis import given",
+        "patch_id": "patch-001",
+        "patch_type": "replace_entire",
+        "rationale": "Patch protocol normalized `tests/test_generated_app.py` using `replace_entire` to satisfy `Executable contract test file.` without broadening the approved implementation scope.",
+        "replace_all": false,
+        "target_snippet": ""
+      },
+      "n        # \u5047\u8bbe\u6a21\u5757\u63d0\u4f9b SHAPES \u5e38\u91cf\n        try:\n            from src.generated_app import SHAPES\n            assert expected_shapes.issubset(set(SHAPES.keys()))\n        except ImportError:\n            pytest.skip(\"SHAPES \u5e38\u91cf\u5c1a\u672a\u5728\u6a21\u5757\u4e2d\u5b9a\u4e49\")\n\n    def test_each_shape_has_valid_rotation_states(self):\n        \"\"\"\u9a8c\u8bc1\u6bcf\u4e2a\u65b9\u5757\u5f62\u72b6\u90fd\u6709\u6709\u6548\u7684\u65cb\u8f6c\u72b6\u6001\u3002\"\"\"\n        try:\n            from src.generated_app import SHAPES\n            for shape_name",
+      "rotations in SHAPES.items():\n                assert len(rotations) > 0",
+      "f\"\u5f62\u72b6 {shape_name} \u6ca1\u6709\u65cb\u8f6c\u72b6\u6001\"\n                for rotation in rotations:\n                    # \u6bcf\u4e2a\u65cb\u8f6c\u72b6\u6001\u5e94\u8be5\u662f\u4e8c\u7ef4\u7f51\u683c\n                    assert len(rotation) > 0",
+      "f\"\u5f62\u72b6 {shape_name} \u7684\u65cb\u8f6c\u72b6\u6001\u4e3a\u7a7a\"\n        except ImportError:\n            pytest.skip(\"SHAPES \u5e38\u91cf\u5c1a\u672a\u5728\u6a21\u5757\u4e2d\u5b9a\u4e49\")\n\n\nclass TestRotationLogic:\n    \"\"\"\u6d4b\u8bd5\u65b9\u5757\u65cb\u8f6c\u903b\u8f91\u3002\"\"\"\n\n    def test_rotation_cycles_through_states(self):\n        \"\"\"\u9a8c\u8bc1\u65cb\u8f6c\u80fd\u6b63\u786e\u904d\u5386\u6240\u6709\u72b6\u6001\u3002\"\"\"\n        try:\n            from src.generated_app import rotate_tetromino",
+      "SHAPES\n            for shape_name in SHAPES:\n                initial_state = 0\n                rotated = rotate_tetromino(shape_name",
+      "initial_state)\n                assert rotated >= 0",
+      "\u65cb\u8f6c\u540e\u7684\u72b6\u6001\u7d22\u5f15\u5fc5\u987b\u975e\u8d1f\"\n        except ImportError:\n            pytest.skip(\"rotate_tetromino \u51fd\u6570\u5c1a\u672a\u5b9a\u4e49\")\n\n    @given(st.integers(min_value=0, max_value=100))\n    def test_rotation_state_is_bounded(self, rotation_count):\n        \"\"\"\u4f7f\u7528 hypothesis \u9a8c\u8bc1\u65cb\u8f6c\u72b6\u6001\u59cb\u7ec8\u5728\u6709\u6548\u8303\u56f4\u5185\u3002\"\"\"\n        try:\n            from src.generated_app import rotate_tetromino, SHAPES\n            for shape_name, rotations in SHAPES.items():\n                state = 0\n                for _ in range(rotation_count):\n                    state = rotate_tetromino(shape_name, state)\n                max_state = len(rotations) - 1\n                assert 0 <= state <= max_state, f\"\u65cb\u8f6c\u72b6\u6001 {state} \u8d85\u51fa\u8303\u56f4 [0, {max_state}"
+    ],
+    "path": "tests/test_generated_app.py",
+    "purpose": "\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u7684\u53ef\u6267\u884c\u5951\u7ea6\u6d4b\u8bd5\u6587\u4ef6\uff0c\u9a8c\u8bc1\u65b9\u5757\u6d88\u9664\u3001\u89e6\u9876\u5224\u5b9a\u7b49\u5173\u952e\u529f\u80fd\u3002"
+  },
+  "patch_index": 1,
+  "path": "tests/test_generated_app.py",
+  "raw_payload": {
+    "": "n            pytest.skip(\"check_collision \u51fd\u6570\u5c1a\u672a\u5b9a\u4e49\")\n\n    def test_collision_with_walls(self):\n        \"\"\"\u9a8c\u8bc1\u65b9\u5757\u4e0e\u5899\u58c1\u7684\u78b0\u649e\u68c0\u6d4b\u3002\"\"\"\n        try:\n            from src.generated_app import check_collision\n            board = [[0] * 10 for _ in range(20)]\n            tetromino = [[1, 1, 1",
+    "\n        except ImportError": "n            pytest.skip(\"rotate_tetromino \u51fd\u6570\u5c1a\u672a\u5b9a\u4e49\")\n\n\nclass TestCollisionDetection:\n    \"\"\"\u6d4b\u8bd5\u78b0\u649e\u68c0\u6d4b\u903b\u8f91\u3002\"\"\"\n\n    def test_collision_with_floor(self):\n        \"\"\"\u9a8c\u8bc1\u65b9\u5757\u4e0e\u5e95\u90e8\u7684\u78b0\u649e\u68c0\u6d4b\u3002\"\"\"\n        try:\n            from src.generated_app import check_collision\n            # \u6a21\u62df\u65b9\u5757\u5728\u5e95\u90e8\u4f4d\u7f6e\n            board = [[0] * 10 for _ in range(20)]\n            tetromino = [[1",
+    "operation": "add",
+    "patches": [
+      {
+        "J": "L",
+        "O": "T",
+        "S": "Z",
+        "TestTetrominoShapes": "n    \"\"\"\u6d4b\u8bd5\u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\u7684\u6b63\u786e\u6027\u3002\"\"\"\n\n    def test_tetromino_shapes_are_defined(self):\n        \"\"\"\u9a8c\u8bc1\u6240\u6709\u6807\u51c6\u4fc4\u7f57\u65af\u65b9\u5757\u5f62\u72b6\u90fd\u5df2\u5b9a\u4e49\u3002\"\"\"\n        expected_shapes = {'I'",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u7684\u5951\u7ea6\u6d4b\u8bd5\u3002\n\n\u672c\u6d4b\u8bd5\u6587\u4ef6\u9075\u5faa testing_strategy \u914d\u7f6e\uff0c\u4ec5\u4f7f\u7528 pytest \u548c hypothesis \u4f5c\u4e3a\u6d4b\u8bd5\u4f9d\u8d56\u3002\n\u6d4b\u8bd5\u8986\u76d6\uff1a\u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\u3001\u65cb\u8f6c\u903b\u8f91\u3001\u78b0\u649e\u68c0\u6d4b\u3001\u884c\u6d88\u9664\u3001\u6e38\u620f\u7ed3\u675f\u5224\u5b9a\u3002\n\"\"\"\n\nimport pytest\nfrom hypothesis import given",
+        "patch_id": "patch-001",
+        "patch_type": "replace_entire",
+        "target_snippet": ""
+      },
+      "n        # \u5047\u8bbe\u6a21\u5757\u63d0\u4f9b SHAPES \u5e38\u91cf\n        try:\n            from src.generated_app import SHAPES\n            assert expected_shapes.issubset(set(SHAPES.keys()))\n        except ImportError:\n            pytest.skip(\"SHAPES \u5e38\u91cf\u5c1a\u672a\u5728\u6a21\u5757\u4e2d\u5b9a\u4e49\")\n\n    def test_each_shape_has_valid_rotation_states(self):\n        \"\"\"\u9a8c\u8bc1\u6bcf\u4e2a\u65b9\u5757\u5f62\u72b6\u90fd\u6709\u6709\u6548\u7684\u65cb\u8f6c\u72b6\u6001\u3002\"\"\"\n        try:\n            from src.generated_app import SHAPES\n            for shape_name",
+      "rotations in SHAPES.items():\n                assert len(rotations) > 0",
+      "f\"\u5f62\u72b6 {shape_name} \u6ca1\u6709\u65cb\u8f6c\u72b6\u6001\"\n                for rotation in rotations:\n                    # \u6bcf\u4e2a\u65cb\u8f6c\u72b6\u6001\u5e94\u8be5\u662f\u4e8c\u7ef4\u7f51\u683c\n                    assert len(rotation) > 0",
+      "f\"\u5f62\u72b6 {shape_name} \u7684\u65cb\u8f6c\u72b6\u6001\u4e3a\u7a7a\"\n        except ImportError:\n            pytest.skip(\"SHAPES \u5e38\u91cf\u5c1a\u672a\u5728\u6a21\u5757\u4e2d\u5b9a\u4e49\")\n\n\nclass TestRotationLogic:\n    \"\"\"\u6d4b\u8bd5\u65b9\u5757\u65cb\u8f6c\u903b\u8f91\u3002\"\"\"\n\n    def test_rotation_cycles_through_states(self):\n        \"\"\"\u9a8c\u8bc1\u65cb\u8f6c\u80fd\u6b63\u786e\u904d\u5386\u6240\u6709\u72b6\u6001\u3002\"\"\"\n        try:\n            from src.generated_app import rotate_tetromino",
+      "SHAPES\n            for shape_name in SHAPES:\n                initial_state = 0\n                rotated = rotate_tetromino(shape_name",
+      "initial_state)\n                assert rotated >= 0",
+      "\u65cb\u8f6c\u540e\u7684\u72b6\u6001\u7d22\u5f15\u5fc5\u987b\u975e\u8d1f\"\n        except ImportError:\n            pytest.skip(\"rotate_tetromino \u51fd\u6570\u5c1a\u672a\u5b9a\u4e49\")\n\n    @given(st.integers(min_value=0, max_value=100))\n    def test_rotation_state_is_bounded(self, rotation_count):\n        \"\"\"\u4f7f\u7528 hypothesis \u9a8c\u8bc1\u65cb\u8f6c\u72b6\u6001\u59cb\u7ec8\u5728\u6709\u6548\u8303\u56f4\u5185\u3002\"\"\"\n        try:\n            from src.generated_app import rotate_tetromino, SHAPES\n            for shape_name, rotations in SHAPES.items():\n                state = 0\n                for _ in range(rotation_count):\n                    state = rotate_tetromino(shape_name, state)\n                max_state = len(rotations) - 1\n                assert 0 <= state <= max_state, f\"\u65cb\u8f6c\u72b6\u6001 {state} \u8d85\u51fa\u8303\u56f4 [0, {max_state}"
+    ],
+    "path": "tests/test_generated_app.py",
+    "purpose": "\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u7684\u53ef\u6267\u884c\u5951\u7ea6\u6d4b\u8bd5\u6587\u4ef6\uff0c\u9a8c\u8bc1\u65b9\u5757\u6d88\u9664\u3001\u89e6\u9876\u5224\u5b9a\u7b49\u5173\u952e\u529f\u80fd\u3002"
+  },
+  "shape_failure_repeat": false
+}

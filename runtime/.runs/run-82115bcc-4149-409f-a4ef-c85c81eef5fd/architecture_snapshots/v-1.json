@@ -1,0 +1,86 @@
+{
+  "data_models": {},
+  "dependency_graph": {
+    "src.__init__": [],
+    "src.build_payment_service": [],
+    "tests.test_build_payment_service": [
+      "src.build_payment_service"
+    ]
+  },
+  "directory_structure": {
+    "src": [
+      "__init__.py",
+      "build_payment_service.py"
+    ],
+    "tests": [
+      "test_build_payment_service.py"
+    ]
+  },
+  "external_interactions": [],
+  "generated_at": "2026-03-20T13:46:15.635849+00:00",
+  "generated_by": "promotion_success",
+  "interface_definitions": [
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.__init__",
+      "methods": [],
+      "sha256": "b6597eb0e0d6662c237a9693deef4a22b1c3b46cf00330cda85e213a702d1a1f"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.build_payment_service",
+      "methods": [
+        {
+          "name": "main"
+        }
+      ],
+      "sha256": "1dbcd19e8cf41a3ea65451cef6268d8ae103cc113ae82fc0a5325e4db4c77368"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "tests.test_build_payment_service",
+      "methods": [
+        {
+          "name": "test_main_returns_task_goal"
+        }
+      ],
+      "sha256": "c82666627664a52c69dd1f284a19800f528fbe1adbcf9432197ebac90b6a63ee"
+    }
+  ],
+  "module_boundaries": [
+    {
+      "dependencies": [],
+      "module_name": "src.__init__",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "c64fe53ab57bd797ca7bbc651db2462dd44cacf55100dadfd3165d7ccff6ee29"
+    },
+    {
+      "dependencies": [],
+      "module_name": "src.build_payment_service",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "cd465756ece0d2a2b2090e7bcb6b6b32da933c074a50803bee2a24fd0a215724"
+    },
+    {
+      "dependencies": [
+        "src.build_payment_service"
+      ],
+      "module_name": "tests.test_build_payment_service",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "5ff43a1d17b5e2bbb00b018ef23df04a70ebd3e04aa9c1e3911c1595b27a40c0"
+    }
+  ],
+  "sha256": "f982d588926c17e202e4c16f698020ef11dbfda0d221803d7a3487e7a6d2fedb",
+  "snapshot_version": "v-1"
+}

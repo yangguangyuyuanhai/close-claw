@@ -1,0 +1,171 @@
+{
+  "actual_token_count": 1463,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/2/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/2/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/2/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/intent.md"
+  ],
+  "compression_ratio": 0.902,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-04T08:16:34.145031+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_pack_summary": {
+      "declared_external_interactions": [],
+      "dependency_requirements": [
+        "pygame",
+        "pytest"
+      ],
+      "intent_version_id": "v-1",
+      "interface_constraints": {
+        "entry_function": "main",
+        "method": "POST",
+        "path": "/generated_app",
+        "service_name": "generated_app"
+      },
+      "module_boundaries": {
+        "generated_app": {
+          "change_type": "new_module",
+          "dependencies": [],
+          "responsibilities": [
+            "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91",
+            "\u5904\u7406\u7528\u6237\u8f93\u5165\u4ee5\u63a7\u5236\u65b9\u5757\u79fb\u52a8\u548c\u65cb\u8f6c",
+            "\u6e32\u67d3\u6e38\u620f\u753b\u9762\u548c\u5206\u6570\u663e\u793a",
+            "\u68c0\u6d4b\u884c\u6d88\u9664\u548c\u6e38\u620f\u7ed3\u675f\u6761\u4ef6"
+          ]
+        }
+      },
+      "testing_strategy": {
+        "mock_config": {
+          "network_policy": "deny_by_default"
+        },
+        "mock_strategy": "fake",
+        "sha256": "68ce9de0e75faa2f2ed44355189e01ff6f57aa81e05e84db14c528a8d2a46154",
+        "test_command": "pytest tests/",
+        "test_dependencies": [
+          "pytest",
+          "pygame"
+        ],
+        "test_framework": "pytest"
+      }
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "\u4e0d\u8981\u4f7f\u7528\u591a\u4f59\u7684\u6846\u67b6"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528pygame\uff0cpython\u73af\u5883\u914d\u5408pygame"
+      ],
+      "success_criteria": [
+        "\u65b9\u5757\u4e3a\u4e00\u884c\u5219\u6d88\u9664\uff0c\u89e6\u9876\u6e38\u620f\u7ed3\u675f\uff0c\u4e00\u4e2a\u65b9\u5757\u52a0\u4e00\u5206"
+      ],
+      "task_goal": "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+    },
+    "relevant_memories": [
+      {
+        "evidence_refs": [
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/3/artifacts/rework_feedback/executor.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/contract_pack.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/test_pack.json",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/intent.md",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/artifacts/executor_generation_exception.txt",
+          "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/dead_letter_snapshot.json"
+        ],
+        "linked_skill_ids": [],
+        "memory_id": "incident-run-ebebdfd9-22f8-492e-85da-b13416b764c9-5-executor",
+        "memory_type": "incident",
+        "relevance_score": 0.4833,
+        "sha256": "d3c688168f40e9bf6ffa973e266bc8987c5f2644d9d57e1fa2b34bfa87330c1d",
+        "source_phase": "executor",
+        "summary": "\u672c\u6b21\u8fd4\u5de5\u94fe\u5361\u5728\u6a21\u578b\u4f20\u8f93\u5c42\uff0c\u800c\u4e0d\u662f\u5de5\u4ef6 schema \u6821\u9a8c\u672c\u8eab\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u7ee7\u7eed\u7f29\u5c0f\u5b9e\u73b0\u8303\u56f4\u540e\u91cd\u8bd5 Executor\uff0c\u8fd8\u662f\u5148\u56de\u5230\u67b6\u6784/\u6d4b\u8bd5\u5c42\u7f29\u51cf\u4efb\u52a1\u8303\u56f4\u3002"
+      }
+    ],
+    "test_pack": {
+      "contract_test_pack": {
+        "expected_coverage": 0.8,
+        "health_check_rules": [],
+        "sha256": "09e23f836c501e43f48f8b81599d32412cab8ee9d2e1928059c5369564704281",
+        "test_commands": [
+          "pytest tests/"
+        ],
+        "test_files": [
+          "tests/test_generated_app.py"
+        ]
+      },
+      "generated_at": "2026-04-04T08:14:22.550582+00:00",
+      "intent_judge_pack": {
+        "evidence_collection_requirements": [
+          "stdout",
+          "stderr",
+          "api_probe_samples",
+          "basic_test_results"
+        ],
+        "judge_rubric_checklist": [
+          {
+            "description": "\u65b9\u5757\u586b\u6ee1\u4e00\u6574\u884c\u65f6\uff0c\u8be5\u884c\u5fc5\u987b\u6d88\u9664",
+            "item_id": "blocker-1",
+            "severity": "BLOCKER",
+            "sha256": "53e87497e717fa6be9bb530a014e493a934cbfa479d41bf948b94324ffb3f68f",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "\u5f53\u65b9\u5757\u5806\u53e0\u89e6\u9876\u65f6\uff0c\u6e38\u620f\u5fc5\u987b\u7ed3\u675f",
+            "item_id": "blocker-2",
+            "severity": "BLOCKER",
+            "sha256": "fdf2b8ec65f6ff436ac7a3023bff1b24f78fc3ccf09c54235ff9fb2048bc7e83",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "\u6bcf\u6210\u529f\u653e\u7f6e\u4e00\u4e2a\u65b9\u5757\u5fc5\u987b\u5f97\u4e00\u5206",
+            "item_id": "blocker-3",
+            "severity": "BLOCKER",
+            "sha256": "9997be42cef9a07f5ecba1abd2d5040a4bbcc933df4eb9c1decbe7fc105dc476",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "\u4e0d\u8981\u4f7f\u7528\u591a\u4f59\u7684\u6846\u67b6\uff0c\u4ec5\u4f7f\u7528 pygame \u548c pytest",
+            "item_id": "advisory-1",
+            "severity": "ADVISORY",
+            "sha256": "c674f2e45d40d32d7cbbef25387db6781eed795429a62911b44cf4ea0e5bde66",
+            "validation_method": "inspection"
+          }
+        ],
+        "sha256": "c0c8836cb02729ff5c1a9c69000c2f3cfe664180d77560b3de82d2ebea49c5d3"
+      },
+      "intent_version_id": "v-1",
+      "review_metadata": {
+        "change_necessity_explanation": "\u6839\u636e steward_rework_feedback \u4fee\u590d\u4e86 health_check_rules \u7684\u7ed3\u6784\u95ee\u9898\uff0c\u786e\u8ba4\u4e3a\u7a7a\u5217\u8868\u3002\u540c\u65f6\u7ec6\u5316\u4e86 judge_rubric_checklist \u4ee5\u8986\u76d6\u6240\u6709\u6210\u529f\u6807\u51c6\u3002",
+        "conflict_with_existing_arch": null,
+        "key_design_decisions": [
+          "health_check_rules \u8bbe\u4e3a\u7a7a\u5217\u8868\uff0c\u56e0\u4e3a\u672c\u6a21\u5757\u4e3a\u79bb\u7ebf\u6e38\u620f\uff0c\u65e0\u7f51\u7edc\u670d\u52a1\u7aef\u70b9\u6216\u6301\u4e45\u5316\u8fde\u63a5\u9700\u8981\u5065\u5eb7\u68c0\u67e5",
+          "\u5c06\u6210\u529f\u6807\u51c6\u62c6\u5206\u4e3a\u72ec\u7acb\u7684 BLOCKER \u7ea7\u522b\u68c0\u67e5\u9879\uff0c\u786e\u4fdd\u610f\u56fe\u9a8c\u8bc1\u7684\u5b8c\u6574\u6027"
+        ],
+        "main_tradeoffs": [
+          "\u4f18\u5148\u91c7\u7528\u53ef\u6267\u884c\u6d4b\u8bd5\u548c\u663e\u5f0f rubric",
+          "\u4e0d\u5f15\u5165\u4e0d\u5fc5\u8981\u7684\u5065\u5eb7\u68c0\u67e5\u89c4\u5219\u4ee5\u907f\u514d\u8fc7\u5ea6\u8bbe\u8ba1"
+        ],
+        "new_modified_unchanged_markers": {
+          "tests": "new"
+        },
+        "recommended_review_focus": [
+          "\u8986\u76d6\u7387\u9608\u503c",
+          "rubric \u68c0\u67e5\u9879\u4e0e\u6210\u529f\u6807\u51c6\u7684\u6620\u5c04\u5b8c\u6574\u6027"
+        ],
+        "sha256": "9e4f7bfa76bc54b606e8d2ff5f62e7a64e9e88e413fcc6e1c58d2dfb573cb046"
+      },
+      "sha256": "4223825512896257fd9f3d8a652e2e44ea943250c0a2097f1ffe57defcb955c5"
+    }
+  },
+  "sha256": "448bcc615574e16aeb9e0636e148b76b74c71b0bc9939ce4ac7d8b07ada63b65",
+  "summary_blocks": [],
+  "target_agent_role": "executor",
+  "token_budget": 10240,
+  "traceback_refs": {
+    "contract_pack_summary": "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/2/contract_pack.json",
+    "intent_version_summary": "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/intent.md",
+    "relevant_memories": "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/2/artifacts/skill_selection_plans/executor.json",
+    "test_pack": "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/2/test_pack.json"
+  }
+}

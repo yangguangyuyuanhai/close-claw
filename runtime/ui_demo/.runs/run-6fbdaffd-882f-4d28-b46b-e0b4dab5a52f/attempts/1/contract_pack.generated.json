@@ -1,0 +1,66 @@
+{
+  "data_constraints": {
+    "required_inputs": [
+      "python only",
+      "docker validation only"
+    ],
+    "success_criteria": [
+      "tests pass",
+      "entry point prints the expected message"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [
+    "pytest"
+  ],
+  "generated_at": "2026-03-30T11:38:19.223234+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": null,
+    "path": "/build_hello_status_service",
+    "service_name": "build_hello_status_service"
+  },
+  "module_boundaries": {
+    "build_hello_status_service": {
+      "change_type": "minimal_change",
+      "dependencies": [],
+      "responsibilities": [
+        "Build hello status service"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "Favor intent-driven boundary `build_hello_status_service`"
+    ],
+    "main_tradeoffs": [
+      "Prefer minimal change unless intent conflicts with current architecture"
+    ],
+    "new_modified_unchanged_markers": {
+      "build_hello_status_service": "modified"
+    },
+    "recommended_review_focus": [
+      "entry point output",
+      "minimal change scope"
+    ],
+    "sha256": "bb03dffe8ecb50e77c051e231795f5ec34e4409d7d7f8c70feb4a3412b8dff02"
+  },
+  "sha256": "65f708f2c15a8b67818c75e30602f862b4110f9061e59cfc54127d8aca0ddde1",
+  "startup_instructions": "python src/build_hello_status_service.py",
+  "testing_strategy": {
+    "mock_config": {
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "stub",
+    "sha256": "58552a3df29bc0875ec893db4e6a95703a58f6b71c55e3cebb48e9a9250add06",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest",
+      "hypothesis"
+    ],
+    "test_framework": "pytest"
+  }
+}

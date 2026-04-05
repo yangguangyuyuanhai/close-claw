@@ -1,0 +1,115 @@
+{
+  "attempt_no": 2,
+  "change_request": "请重新生成 `executor` 工件，并确保它完整满足持久化 schema。失败详情：ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+  "diagnostics": {
+    "detail": "expected an object, received int",
+    "failure_fingerprint": "b6e76c9542517f90",
+    "missing_fields": [
+      "patches"
+    ],
+    "normalization_applied": false,
+    "normalization_notes": [],
+    "normalized_payload": {
+      "": "n    \"\"\"俄罗斯方块类\"\"\"\n\n    def __init__(self",
+      "else": "n                y -= 1\n        self.lines_cleared += lines\n        self.score += lines * 100\n        return lines\n\n    def go_space(self):\n        \"\"\"方块直接落到底部\"\"\"\n        while not self.intersects():\n            self.figure.y += 1\n        self.figure.y -= 1\n        self.freeze()\n        self.break_lines()\n        self.new_figure()\n        if self.intersects():\n            self.state = \"gameover\"\n\n    def go_down(self):\\",
+      "enumerate(row)": "n                if cell:\n                    x = self.figure.x + j\n                    y = self.figure.y + i\n                    if 0 <= y < self.height and 0 <= x < self.width:\n                        self.field[y][x] = self.figure.color\n\n    def break_lines(self):\n        \"\"\"消除填满的行并计分\"\"\"\n        lines = 0\n        y = self.height - 1\n        while y >= 0:\n            if all(self.field[y]):\n                del self.field[y]\n                self.field.insert(0",
+      "enumerate(self.figure.image())": "n            for j",
+      "final_assertions": [
+        "必须包含 main() 函数作为入口点",
+        "使用 pygame 实现游戏窗口渲染和事件循环",
+        "实现俄罗斯方块游戏核心逻辑：方块生成、移动、旋转、下落",
+        "实现消行逻辑：当一行填满时消除该行并计分",
+        "实现游戏失败判定：当方块堆积触及顶部时游戏结束",
+        "处理用户输入：方向键控制方块移动和旋转",
+        "管理游戏状态：开始、暂停、结束状态切换",
+        "仅依赖 pygame 库，不引入多余框架"
+      ],
+      "intersects(self)": "n        \"\"\"检测方块是否与边界或其他方块碰撞\"\"\"\n        if self.figure is None:\n            return False\n        for i",
+      "operation": "add",
+      "patches": [
+        {
+          "0),": "n\n# 方块形状定义\nSHAPES = [\n    [[1",
+          "1": "",
+          "new_snippet": "\"\"\"俄罗斯方块游戏主程序模块\"\"\"\nimport random\nimport pygame\n\n# 初始化pygame\npygame.init()\n\n# 游戏常量定义\nBLOCK_SIZE = 30\nGRID_WIDTH = 10\nGRID_HEIGHT = 20\nSCREEN_WIDTH = BLOCK_SIZE * GRID_WIDTH + 200\nSCREEN_HEIGHT = BLOCK_SIZE * GRID_HEIGHT\n\n# 颜色定义\nCOLORS = [\n    (0",
+          "patch_id": "patch-1",
+          "patch_type": "replace_entire",
+          "rationale": "Patch protocol normalized `src/generated_app.py` using `replace_entire` to satisfy `俄罗斯方块游戏主程序入口，实现全部游戏逻辑` without broadening the approved implementation scope.",
+          "replace_all": false,
+          "target_snippet": ""
+        },
+        1,
+        1,
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "path": "src/generated_app.py",
+      "purpose": "俄罗斯方块游戏主程序入口，实现全部游戏逻辑",
+      "row[": "for row in SHAPES[self.shape_index]]\n        self.color = self.shape_index + 1\n        self.rotation = 0\n\n    def image(self):\n        \"\"\"获取方块形状\"\"\"\n        return self.shape\n\n    def rotate(self):\n        \"\"\"旋转方块\"\"\"\n        rows = len(self.shape)\n        cols = len(self.shape[0])\n        rotated = [[self.shape[rows - 1 - j][i] for j in range(rows)] for i in range(cols)]\n        return rotated\n\n\nclass Tetris:\n    \"\"\"俄罗斯方块游戏类\"\"\"\n\n    def __init__(self",
+      "width)": "n        self.height = height\n        self.width = width\n        self.field = [[0 for _ in range(width)] for _ in range(height)]\n        self.score = 0\n        self.state = \"start\"\n        self.figure = None\n        self.lines_cleared = 0\n\n    def new_figure(self):\n        \"\"\"生成新方块\"\"\"\n        self.figure = Tetromino(self.width // 2 - 1",
+      "y)": "n        self.x = x\n        self.y = y\n        self.shape_index = random.randint(0"
+    },
+    "patch_index": 1,
+    "path": "src/generated_app.py",
+    "raw_payload": {
+      "": "n    \"\"\"俄罗斯方块类\"\"\"\n\n    def __init__(self",
+      "else": "n                y -= 1\n        self.lines_cleared += lines\n        self.score += lines * 100\n        return lines\n\n    def go_space(self):\n        \"\"\"方块直接落到底部\"\"\"\n        while not self.intersects():\n            self.figure.y += 1\n        self.figure.y -= 1\n        self.freeze()\n        self.break_lines()\n        self.new_figure()\n        if self.intersects():\n            self.state = \"gameover\"\n\n    def go_down(self):\\",
+      "enumerate(row)": "n                if cell:\n                    x = self.figure.x + j\n                    y = self.figure.y + i\n                    if 0 <= y < self.height and 0 <= x < self.width:\n                        self.field[y][x] = self.figure.color\n\n    def break_lines(self):\n        \"\"\"消除填满的行并计分\"\"\"\n        lines = 0\n        y = self.height - 1\n        while y >= 0:\n            if all(self.field[y]):\n                del self.field[y]\n                self.field.insert(0",
+      "enumerate(self.figure.image())": "n            for j",
+      "intersects(self)": "n        \"\"\"检测方块是否与边界或其他方块碰撞\"\"\"\n        if self.figure is None:\n            return False\n        for i",
+      "operation": "add",
+      "patches": [
+        {
+          "0),": "n\n# 方块形状定义\nSHAPES = [\n    [[1",
+          "1": "",
+          "new_snippet": "\"\"\"俄罗斯方块游戏主程序模块\"\"\"\nimport random\nimport pygame\n\n# 初始化pygame\npygame.init()\n\n# 游戏常量定义\nBLOCK_SIZE = 30\nGRID_WIDTH = 10\nGRID_HEIGHT = 20\nSCREEN_WIDTH = BLOCK_SIZE * GRID_WIDTH + 200\nSCREEN_HEIGHT = BLOCK_SIZE * GRID_HEIGHT\n\n# 颜色定义\nCOLORS = [\n    (0",
+          "patch_id": "patch-1",
+          "patch_type": "replace_entire",
+          "target_snippet": ""
+        },
+        1,
+        1,
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "path": "src/generated_app.py",
+      "purpose": "俄罗斯方块游戏主程序入口，实现全部游戏逻辑",
+      "row[": "for row in SHAPES[self.shape_index]]\n        self.color = self.shape_index + 1\n        self.rotation = 0\n\n    def image(self):\n        \"\"\"获取方块形状\"\"\"\n        return self.shape\n\n    def rotate(self):\n        \"\"\"旋转方块\"\"\"\n        rows = len(self.shape)\n        cols = len(self.shape[0])\n        rotated = [[self.shape[rows - 1 - j][i] for j in range(rows)] for i in range(cols)]\n        return rotated\n\n\nclass Tetris:\n    \"\"\"俄罗斯方块游戏类\"\"\"\n\n    def __init__(self",
+      "width)": "n        self.height = height\n        self.width = width\n        self.field = [[0 for _ in range(width)] for _ in range(height)]\n        self.score = 0\n        self.state = \"start\"\n        self.figure = None\n        self.lines_cleared = 0\n\n    def new_figure(self):\n        \"\"\"生成新方块\"\"\"\n        self.figure = Tetromino(self.width // 2 - 1",
+      "y)": "n        self.x = x\n        self.y = y\n        self.shape_index = random.randint(0"
+    },
+    "shape_failure_repeat": false
+  },
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/2/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/2/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/2/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/intent.md",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/2/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/2/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/2/artifacts/executor_patch_protocol_failure.json"
+  ],
+  "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+  "generated_at": "2026-04-04T10:16:42.416283+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "executor",
+  "summary": "Steward 回流摘要：`executor` 产出的 `executor` 工件无效。必须重新生成，原因是：ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+  "target_role": "executor",
+  "token_budget_override": null
+}

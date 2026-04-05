@@ -1,0 +1,2 @@
+<!-- close_claw_artifact {"artifact_type": "intent_version", "payload": {"explicit_non_goals": ["\u4e0d\u8981\u4f7f\u7528\u591a\u4f59\u6846\u67b6"], "generated_at": "2026-04-02T19:48:40.312312+00:00", "intent_version_id": "v-1", "key_constraints": ["\u4f7f\u7528python"], "sha256": "c41f1aba9683338c7bf94e4ec4a978592d0ce895c91b0d914bd79bf88f8f66e6", "success_criteria": ["\u5b8c\u6210\u6e38\u620f\u57fa\u672c\u529f\u80fd"], "task_goal": "\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f", "version_source": "human_confirmed"}} -->
+# 写一个俄罗斯方块游戏

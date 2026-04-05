@@ -1,0 +1,11 @@
+{
+  "agent_role": "judge",
+  "budget": 4096,
+  "compression_triggered": false,
+  "input_tokens": 1765,
+  "output_tokens": 364,
+  "phase_name": "judge_context",
+  "recorded_at": "2026-03-30T12:14:16.508474+00:00",
+  "total_tokens": 2129,
+  "warning": false
+}

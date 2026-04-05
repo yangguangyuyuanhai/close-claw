@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0
+rootdir: /app
+configfile: pyproject.toml
+plugins: hypothesis-6.151.9
+collected 0 items / 1 error
+
+==================================== ERRORS ====================================
+_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/2e3dc7a0d5a2/workspace/tests/test_tetris_game.py _
+ImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/2e3dc7a0d5a2/workspace/tests/test_tetris_game.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tetris_game.py:6: in <module>
+    from src.tetris_game import TetrisGame, Tetromino, SHAPES
+src/tetris_game.py:5: in <module>
+    import pygame
+E   ModuleNotFoundError: No module named 'pygame'
+=========================== short test summary info ============================
+ERROR tests/test_tetris_game.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+=============================== 1 error in 1.84s ===============================

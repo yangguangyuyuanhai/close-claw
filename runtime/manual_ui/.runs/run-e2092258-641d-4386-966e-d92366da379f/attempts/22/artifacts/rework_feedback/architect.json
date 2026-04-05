@@ -1,0 +1,25 @@
+{
+  "attempt_no": 22,
+  "change_request": "请只重生成形状不合法的工件 payload 切片，必须补齐所有 schema 必填字段，不要扩大实现范围。 已按操作员要求修订：改为回到 architect 缩减范围。只保留最小可实现闭环：基础方块下落、左右移动、旋转、单行消除、触顶结束。不要扩展额外 UI、动画、音效、计分扩展或复杂状态管理。",
+  "diagnostics": {},
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/21/artifacts/resolution_decision.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/21/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/22/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/22/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/22/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/22/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/22/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/22/artifacts/final_recovery_decision.json"
+  ],
+  "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+  "generated_at": "2026-04-04T14:00:07.613200+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "executor",
+  "summary": "最终恢复报告已获批准，系统将沿 `architect` 继续执行。",
+  "target_role": "architect",
+  "token_budget_override": null
+}

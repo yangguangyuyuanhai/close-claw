@@ -1,0 +1,90 @@
+{
+  "detail": "expected an object, received int",
+  "failure_fingerprint": "b6e76c9542517f90",
+  "missing_fields": [
+    "patches"
+  ],
+  "normalization_applied": false,
+  "normalization_notes": [],
+  "normalized_payload": {
+    "": "n        \"\"\"\u521d\u59cb\u5316\u6e38\u620f\u3002\"\"\"\n        self.board = [[0] * self.WIDTH for _ in range(self.HEIGHT)]\n        self.current_piece = None\n        self.current_x = 0\n        self.current_y = 0\n        self.score = 0\n        self.game_over = False\n        self._spawn_piece()\n\n    def _spawn_piece(self):\n        \"\"\"\u751f\u6210\u65b0\u7684\u65b9\u5757\u3002\"\"\"\n        self.current_piece = [row[:] for row in random.choice(self.SHAPES)]\n        self.current_x = self.WIDTH // 2 - len(self.current_piece[0]) // 2\n        self.current_y = 0\n        if not self._is_valid_position(self.current_x",
+    "enumerate(piece)": "n            for col_idx",
+    "enumerate(row)": "n                    if cell:\n                        y = self.current_y + row_idx\n                        x = self.current_x + col_idx\n                        if 0 <= y < self.HEIGHT and 0 <= x < self.WIDTH:\n                            display[y][x] = 1\n        return display\n\n\ndef render(board",
+    "enumerate(self.current_piece)": "n                for col_idx",
+    "final_assertions": [
+      "Keep implementation minimal and aligned with the approved contract.",
+      "Only import third-party runtime packages declared in dependency_requirements."
+    ],
+    "game_over)": "n    \"\"\"\u6e32\u67d3\u6e38\u620f\u753b\u9762\u3002\"\"\"\n    # \u6e05\u5c4f\n    print(\"\\033[2J\\033[H\", end=\"\")\n    print(f\"\u4fc4\u7f57\u65af\u65b9\u5757 - \u5206\u6570: {score",
+    "move_left(self)": "n        \"\"\"\u5411\u5de6\u79fb\u52a8\u65b9\u5757\u3002\"\"\"\n        if self._is_valid_position(self.current_x - 1",
+    "operation": "add",
+    "patches": [
+      {
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5b9e\u73b0\u3002\n\n\u4f7f\u7528Python\u6807\u51c6\u5e93\u5b9e\u73b0\u7684\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u3002\n\u6838\u5fc3\u89c4\u5219\uff1a\u65b9\u5757\u5806\u6ee1\u4e00\u6392\u65f6\u6d88\u9664\uff0c\u89e6\u9876\u5219\u6e38\u620f\u7ed3\u675f\u3002\n\"\"\"\n\nimport random\nimport sys\nimport time\nimport tty\nimport termios\n\n\nclass Tetris:\n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7c7b\u3002\"\"\"\n\n    # \u6e38\u620f\u677f\u5c3a\u5bf8\n    WIDTH = 10\n    HEIGHT = 20\n\n    # \u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\n    SHAPES = [\n        [[1",
+        "patch_id": "patch-001",
+        "patch_type": "replace_entire",
+        "rationale": "Patch protocol normalized `src/generated_app.py` using `replace_entire` to satisfy `Implementation entrypoint or supporting source module.` without broadening the approved implementation scope.",
+        "replace_all": false,
+        "target_snippet": ""
+      },
+      1,
+      1,
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/generated_app.py",
+    "piece)": "n        \"\"\"\u68c0\u67e5\u65b9\u5757\u4f4d\u7f6e\u662f\u5426\u6709\u6548\u3002\"\"\"\n        for row_idx",
+    "purpose": "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91\uff0c\u5305\u62ec\u65b9\u5757\u751f\u6210\u3001\u79fb\u52a8\u3001\u65cb\u8f6c\u3001\u6d88\u884c\u548c\u6e38\u620f\u7ed3\u675f\u5224\u65ad\u3002",
+    "rotated)": "n            self.current_piece = rotated\n            return True\n        return False\n\n    def drop(self):\n        \"\"\"\u76f4\u63a5\u843d\u4e0b\u65b9\u5757\u3002\"\"\"\n        while self.move_down():\n            pass\n        self._lock_piece()\n\n    def _lock_piece(self):\n        \"\"\"\u9501\u5b9a\u65b9\u5757\u5230\u6e38\u620f\u677f\u3002\"\"\"\n        for row_idx",
+    "self.current_piece)": "n            self.current_y += 1\n            return True\n        return False\n\n    def rotate(self):\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\u3002\"\"\"\n        rotated = self._rotate_piece()\n        if self._is_valid_position(self.current_x",
+    "tick(self)": "n        \"\"\"\u6e38\u620f\u65f6\u949ftick\u3002\"\"\"\n        if self.game_over:\n            return False\n        if not self.move_down():\n            self._lock_piece()\n        return not self.game_over\n\n    def get_display_board(self):\n        \"\"\"\u83b7\u53d6\u7528\u4e8e\u663e\u793a\u7684\u6e38\u620f\u677f\uff08\u5305\u542b\u5f53\u524d\u65b9\u5757\uff09\u3002\"\"\"\n        display = [row[:] for row in self.board]\n        if self.current_piece:\n            for row_idx"
+  },
+  "patch_index": 1,
+  "path": "src/generated_app.py",
+  "raw_payload": {
+    "": "n        \"\"\"\u521d\u59cb\u5316\u6e38\u620f\u3002\"\"\"\n        self.board = [[0] * self.WIDTH for _ in range(self.HEIGHT)]\n        self.current_piece = None\n        self.current_x = 0\n        self.current_y = 0\n        self.score = 0\n        self.game_over = False\n        self._spawn_piece()\n\n    def _spawn_piece(self):\n        \"\"\"\u751f\u6210\u65b0\u7684\u65b9\u5757\u3002\"\"\"\n        self.current_piece = [row[:] for row in random.choice(self.SHAPES)]\n        self.current_x = self.WIDTH // 2 - len(self.current_piece[0]) // 2\n        self.current_y = 0\n        if not self._is_valid_position(self.current_x",
+    "enumerate(piece)": "n            for col_idx",
+    "enumerate(row)": "n                    if cell:\n                        y = self.current_y + row_idx\n                        x = self.current_x + col_idx\n                        if 0 <= y < self.HEIGHT and 0 <= x < self.WIDTH:\n                            display[y][x] = 1\n        return display\n\n\ndef render(board",
+    "enumerate(self.current_piece)": "n                for col_idx",
+    "game_over)": "n    \"\"\"\u6e32\u67d3\u6e38\u620f\u753b\u9762\u3002\"\"\"\n    # \u6e05\u5c4f\n    print(\"\\033[2J\\033[H\", end=\"\")\n    print(f\"\u4fc4\u7f57\u65af\u65b9\u5757 - \u5206\u6570: {score",
+    "move_left(self)": "n        \"\"\"\u5411\u5de6\u79fb\u52a8\u65b9\u5757\u3002\"\"\"\n        if self._is_valid_position(self.current_x - 1",
+    "operation": "add",
+    "patches": [
+      {
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5b9e\u73b0\u3002\n\n\u4f7f\u7528Python\u6807\u51c6\u5e93\u5b9e\u73b0\u7684\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u3002\n\u6838\u5fc3\u89c4\u5219\uff1a\u65b9\u5757\u5806\u6ee1\u4e00\u6392\u65f6\u6d88\u9664\uff0c\u89e6\u9876\u5219\u6e38\u620f\u7ed3\u675f\u3002\n\"\"\"\n\nimport random\nimport sys\nimport time\nimport tty\nimport termios\n\n\nclass Tetris:\n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7c7b\u3002\"\"\"\n\n    # \u6e38\u620f\u677f\u5c3a\u5bf8\n    WIDTH = 10\n    HEIGHT = 20\n\n    # \u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\n    SHAPES = [\n        [[1",
+        "patch_id": "patch-001",
+        "patch_type": "replace_entire",
+        "target_snippet": ""
+      },
+      1,
+      1,
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/generated_app.py",
+    "piece)": "n        \"\"\"\u68c0\u67e5\u65b9\u5757\u4f4d\u7f6e\u662f\u5426\u6709\u6548\u3002\"\"\"\n        for row_idx",
+    "purpose": "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91\uff0c\u5305\u62ec\u65b9\u5757\u751f\u6210\u3001\u79fb\u52a8\u3001\u65cb\u8f6c\u3001\u6d88\u884c\u548c\u6e38\u620f\u7ed3\u675f\u5224\u65ad\u3002",
+    "rotated)": "n            self.current_piece = rotated\n            return True\n        return False\n\n    def drop(self):\n        \"\"\"\u76f4\u63a5\u843d\u4e0b\u65b9\u5757\u3002\"\"\"\n        while self.move_down():\n            pass\n        self._lock_piece()\n\n    def _lock_piece(self):\n        \"\"\"\u9501\u5b9a\u65b9\u5757\u5230\u6e38\u620f\u677f\u3002\"\"\"\n        for row_idx",
+    "self.current_piece)": "n            self.current_y += 1\n            return True\n        return False\n\n    def rotate(self):\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\u3002\"\"\"\n        rotated = self._rotate_piece()\n        if self._is_valid_position(self.current_x",
+    "tick(self)": "n        \"\"\"\u6e38\u620f\u65f6\u949ftick\u3002\"\"\"\n        if self.game_over:\n            return False\n        if not self.move_down():\n            self._lock_piece()\n        return not self.game_over\n\n    def get_display_board(self):\n        \"\"\"\u83b7\u53d6\u7528\u4e8e\u663e\u793a\u7684\u6e38\u620f\u677f\uff08\u5305\u542b\u5f53\u524d\u65b9\u5757\uff09\u3002\"\"\"\n        display = [row[:] for row in self.board]\n        if self.current_piece:\n            for row_idx"
+  },
+  "shape_failure_repeat": false
+}

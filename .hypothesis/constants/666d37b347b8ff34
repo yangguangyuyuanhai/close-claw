@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/context_builder.py
+# hypothesis_version: 6.151.9
+
+[100, 128, 512, 4096, 6144, 8192, 10240, 'architect', 'contract_pack', 'dependency_graph', 'evidence_summary', 'execution_report', 'executor', 'explicit_non_goals', 'full', 'intent_version', 'intent_version_id', 'interfaces', 'judge', 'key_constraints', 'module_boundaries', 'snapshot_version', 'stderr_summary', 'stdout_summary', 'success_criteria', 'summary', 'task_goal', 'test_pack', 'tester', 'testing_strategy']

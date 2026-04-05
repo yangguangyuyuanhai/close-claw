@@ -1,0 +1,26 @@
+{
+  "canonical_workspace_id": "canonical-workspace",
+  "created_at": "2026-04-03T02:21:25.429805+00:00",
+  "current_attempt_no": 4,
+  "current_intent_version_id": "v-1",
+  "current_task_status": "human_intervention_required",
+  "last_dead_letter_summary": "Remote end closed connection without response",
+  "latest_successful_phase": "implementation_preflight",
+  "retry_budgets": {
+    "contract_preflight": 3,
+    "executor": 0,
+    "implementation_preflight": 3,
+    "promotion": 3,
+    "tester": 3,
+    "validator": 2
+  },
+  "run_id": "run-baac5a59-3331-4d11-8fed-f157c341fb7e",
+  "sha256": "4790b592df350ec42ee57b58768d86c2215da2de1f08dd32d380bfb32aefd9e8",
+  "total_token_consumption": {
+    "architect": 1017,
+    "executor": 13308,
+    "judge": 2486,
+    "tester": 1600
+  },
+  "updated_at": "2026-04-03T02:34:49.987606+00:00"
+}

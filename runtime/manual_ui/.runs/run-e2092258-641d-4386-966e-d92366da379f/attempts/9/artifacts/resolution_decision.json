@@ -1,0 +1,34 @@
+{
+  "carry_skill_forward": false,
+  "change_request": "\u8bf7\u91cd\u751f\u6210\u5b9e\u73b0\u5e76\u4fee\u590d\u4ee5\u4e0b\u8fd0\u884c\u65f6\u5931\u8d25\uff1a",
+  "next_attempt_no": 10,
+  "option_id": "repair_runtime_failure_via_executor",
+  "review_notes": "\u5df2\u81ea\u52a8\u5e94\u7528\u63a8\u8350\u65b9\u6848 `repair_runtime_failure_via_executor`\u3002",
+  "route_target": "executor",
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "selected_at": "2026-04-04T13:33:49.283713+00:00",
+  "selected_by": "steward_auto",
+  "sha256": "1cf16cfa0f6bda5f21239b12514f0e62471c1082353f95d8edb93c01b39410e3",
+  "skill_seed": {
+    "match_terms": [
+      "runtime error",
+      "validator",
+      "execution_report"
+    ],
+    "problem_pattern": "\u6c99\u7bb1\u6267\u884c\u6216 Validator \u8bc1\u636e\u66b4\u9732\u4e86\u5b9e\u73b0\u5c42\u9762\u7684\u8fd0\u884c\u65f6\u7f3a\u9677\u3002",
+    "resolution_pattern": "\u4ec5\u91cd\u751f\u6210\u4fee\u590d\u5f53\u524d\u8fd0\u884c\u65f6\u7f3a\u9677\u6240\u9700\u7684\u5b9e\u73b0\u5207\u7247\uff0c\u540c\u65f6\u4fdd\u6301\u5df2\u6279\u51c6\u5951\u7ea6\u548c\u6d4b\u8bd5\u4e0d\u53d8\u3002",
+    "sha256": "b62f67168c173236038efc45f5d3b371a0897c61c8b7a5c21fd646b5b4588948",
+    "skill_type": "runtime_defect_repair",
+    "success_signals": [
+      "sandbox execution passed",
+      "validator machine gate passed"
+    ],
+    "target_roles": [
+      "executor"
+    ],
+    "title": "\u6839\u636e\u6267\u884c\u8bc1\u636e\u4fee\u590d\u8fd0\u884c\u65f6\u7f3a\u9677"
+  },
+  "source_attempt_no": 9,
+  "source_phase": "validator",
+  "validator_feedback_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/validator_report.json"
+}

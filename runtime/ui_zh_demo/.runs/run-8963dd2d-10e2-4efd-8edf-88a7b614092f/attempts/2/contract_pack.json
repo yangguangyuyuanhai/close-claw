@@ -1,0 +1,63 @@
+{
+  "data_constraints": {
+    "required_inputs": [],
+    "success_criteria": [
+      "\u6d4b\u8bd5\u901a\u8fc7",
+      "\u5165\u53e3\u6253\u5370\u9884\u671f\u6d88\u606f"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [
+    "pytest"
+  ],
+  "generated_at": "2026-03-30T12:08:05.551238+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": "POST",
+    "path": "/generated_app",
+    "service_name": "generated_app"
+  },
+  "module_boundaries": {
+    "generated_app": {
+      "change_type": "minimal_change",
+      "dependencies": [],
+      "responsibilities": [
+        "\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "Favor intent-driven boundary `generated_app`",
+      "Removed HTTP interface constraints to align with 'explicit_non_goals: \u7f51\u7edc\u96c6\u6210'"
+    ],
+    "main_tradeoffs": [
+      "Prefer minimal change unless intent conflicts with current architecture"
+    ],
+    "new_modified_unchanged_markers": {
+      "generated_app": "modified"
+    },
+    "recommended_review_focus": [
+      "entry point execution",
+      "state logic"
+    ],
+    "sha256": "43e6b3a99b4dd6668b079ad9fa7645fd71b586853fbacd1ad447ed81a699717b"
+  },
+  "sha256": "91e3632ed66c2e170982f101e735a804f207f85412b2ef5e6753f187b28b0fe3",
+  "startup_instructions": "python src/generated_app.py",
+  "testing_strategy": {
+    "mock_config": {
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "stub",
+    "sha256": "fc11913bec9caf9f1673a8ff72b778d973dfca868ed7275e97e1f9f493ec3027",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest"
+    ],
+    "test_framework": "pytest"
+  }
+}

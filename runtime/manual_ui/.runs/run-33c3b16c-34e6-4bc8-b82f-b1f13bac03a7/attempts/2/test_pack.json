@@ -1,0 +1,84 @@
+{
+  "contract_test_pack": {
+    "expected_coverage": 0.8,
+    "health_check_rules": [],
+    "sha256": "53c1713f71b486aa9480af1634a80ae50dcfaebd5f040f15d63c8ada3b30cb66",
+    "test_commands": [
+      "pytest tests/"
+    ],
+    "test_files": [
+      "tests/test_tetris_game.py"
+    ]
+  },
+  "generated_at": "2026-04-04T09:03:05.307228+00:00",
+  "intent_judge_pack": {
+    "evidence_collection_requirements": [
+      "stdout",
+      "stderr",
+      "api_probe_samples",
+      "basic_test_results"
+    ],
+    "judge_rubric_checklist": [
+      {
+        "description": "\u65b9\u5757\u5806\u53e0\u89e6\u9876\u65f6\u6e38\u620f\u5fc5\u987b\u7ed3\u675f",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "a168a682414b4352e4da8b6f7effcb38b1fee58dcbc4f79f8c6b4b92b2864530",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u5f53\u65b9\u5757\u7ec4\u6210\u5b8c\u6574\u4e00\u6a2a\u6392\u65f6\u5fc5\u987b\u81ea\u52a8\u6d88\u9664\u8be5\u884c",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "6dd929e875a3afc1e7803d827b846c97f2105d474c6a19cd23b25c5220d7ac88",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u5fc5\u987b\u4f7f\u7528pygame\u5e93\u8fdb\u884c\u6e38\u620f\u5f00\u53d1",
+        "item_id": "blocker-3",
+        "severity": "BLOCKER",
+        "sha256": "092362ac0dd3e27c1ce3d62f49cca36c5712f995f7c46f45df1ece0febbebeaf",
+        "validation_method": "inspection"
+      },
+      {
+        "description": "Python\u7248\u672c\u9700\u4e0epygame\u517c\u5bb9",
+        "item_id": "blocker-4",
+        "severity": "BLOCKER",
+        "sha256": "1469d18f6ba4bb3cecb5d69bdf62cc5e591cec965807f81c9683ec1acf3c0cf2",
+        "validation_method": "inspection"
+      },
+      {
+        "description": "\u4e0d\u8981\u4f7f\u7528\u591a\u4f59\u6846\u67b6",
+        "item_id": "advisory-1",
+        "severity": "ADVISORY",
+        "sha256": "02b596fd05a92df8db830e91293c30f9c59582a39ed9cb607f507df607f67529",
+        "validation_method": "inspection"
+      }
+    ],
+    "sha256": "27257733a19ac330efe499cdadf17ad5addbcba09500cbb28558acd61a00d4f6"
+  },
+  "intent_version_id": "v-1",
+  "review_metadata": {
+    "change_necessity_explanation": "\u6839\u636eContextPack\u7ec6\u5316\u6d4b\u8bd5\u8303\u56f4\uff0c\u5c06\u6570\u636e\u7ea6\u675f\u8f6c\u5316\u4e3a\u5177\u4f53\u7684\u5951\u7ea6\u6d4b\u8bd5\u8303\u56f4\uff0c\u5e76\u5c06\u5173\u952e\u7ea6\u675f\u63d0\u5347\u4e3a\u72ec\u7acb\u7684\u8bc4\u5ba1\u68c0\u67e5\u9879\u3002",
+    "conflict_with_existing_arch": false,
+    "key_design_decisions": [
+      "\u4f7f\u7528 testing_strategy \u4e2d\u5b9a\u4e49\u7684\u5951\u7ea6\u6d4b\u8bd5\u547d\u4ee4",
+      "\u5c06\u6210\u529f\u6807\u51c6\u6620\u5c04\u4e3a\u5177\u4f53\u7684\u6d4b\u8bd5\u8303\u56f4 (Test Scopes)",
+      "\u5c06\u8f93\u5165\u7ea6\u675f\u548c\u6210\u529f\u6807\u51c6\u6620\u5c04\u4e3a\u610f\u56fe\u8bc4\u5ba1\u68c0\u67e5\u6e05\u5355"
+    ],
+    "main_tradeoffs": [
+      "\u4f18\u5148\u91c7\u7528\u53ef\u6267\u884c\u6d4b\u8bd5\u548c\u663e\u5f0f rubric",
+      "\u589e\u52a0\u5177\u4f53\u7684\u6d4b\u8bd5\u8303\u56f4\u5b9a\u4e49\u4ee5\u63d0\u9ad8\u6d4b\u8bd5\u9488\u5bf9\u6027"
+    ],
+    "new_modified_unchanged_markers": {
+      "tests": "modified"
+    },
+    "recommended_review_focus": [
+      "\u6e38\u620f\u7ed3\u675f\u903b\u8f91\u7684\u6d4b\u8bd5\u8986\u76d6",
+      "\u884c\u6d88\u9664\u7b97\u6cd5\u7684\u6d4b\u8bd5\u8986\u76d6",
+      "\u4f9d\u8d56\u5e93\u7248\u672c\u7684\u517c\u5bb9\u6027\u68c0\u67e5"
+    ],
+    "sha256": "ad65031fd8332a7f6c8c267ff72cc77e1849578a8657338490234db865e651be"
+  },
+  "sha256": "574fb463f41f889e332abfccfd115b9333e4ee52895d3dce607f3c958d1a01f6"
+}

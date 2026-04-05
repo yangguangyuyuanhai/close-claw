@@ -1,0 +1,12 @@
+{
+  "approved_artifact_ref": "",
+  "attempt_no": 23,
+  "decided_at": "2026-04-04T14:02:01.958767+00:00",
+  "decision": "reject_for_regen",
+  "gate_name": "architect_gate",
+  "input_artifact_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/23/contract_pack.generated.json",
+  "review_notes": "\u9700\u8981\u518d\u6b21\u4fee\u8ba2",
+  "reviewed_by": "human",
+  "route_target": "architect",
+  "sha256": "e25d56729acb3d2bbc803f58adf338b1cd7765b6d55094cc7bb5a15e4254d9eb"
+}

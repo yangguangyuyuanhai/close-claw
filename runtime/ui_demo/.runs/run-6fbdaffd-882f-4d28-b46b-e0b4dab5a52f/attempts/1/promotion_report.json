@@ -1,0 +1,26 @@
+{
+  "apply_success": true,
+  "attempt_no": 1,
+  "baseline_check_pass": true,
+  "conflict_detected": false,
+  "conflict_summary": null,
+  "dry_run_result": {
+    "passed": true,
+    "planned_changes": [
+      "src/__init__.py",
+      "src/build_hello_status_service.py",
+      "tests/test_build_hello_status_service.py"
+    ]
+  },
+  "generated_at": "2026-03-30T11:39:24.869186+00:00",
+  "next_state": "completed",
+  "post_apply_validation": {
+    "passed": true,
+    "snapshot_ref": "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/architecture_snapshots/v-1.json",
+    "snapshot_version": "v-1"
+  },
+  "rollback_success": null,
+  "rollback_triggered": false,
+  "sha256": "c3e1a888c2e58b09c4a85a04268269062e7b768d030a26bb4cbdc9433a7ef6c8",
+  "side_effect_markers_ref": "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/side_effect_markers.json"
+}

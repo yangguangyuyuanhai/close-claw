@@ -1,0 +1,68 @@
+{
+  "data_constraints": {
+    "required_inputs": [
+      "python only",
+      "docker validation only"
+    ],
+    "success_criteria": [
+      "tests pass",
+      "entry point prints the expected message"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [
+    "pytest"
+  ],
+  "generated_at": "2026-03-30T11:50:08.771827+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": null,
+    "path": "/build_dashboard_status_service",
+    "service_name": "build_dashboard_status_service"
+  },
+  "module_boundaries": {
+    "build_dashboard_status_service": {
+      "change_type": "minimal_change",
+      "dependencies": [],
+      "responsibilities": [
+        "Build dashboard status service"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "Favor intent-driven boundary `build_dashboard_status_service`"
+    ],
+    "main_tradeoffs": [
+      "Prefer minimal change unless intent conflicts with current architecture"
+    ],
+    "new_modified_unchanged_markers": {
+      "build_dashboard_status_service": "modified"
+    },
+    "recommended_review_focus": [
+      "API path",
+      "data mapping",
+      "mock boundaries"
+    ],
+    "sha256": "35870381032ce704ab4bcf8e2281ba7efab88974016b9729e2ac7f1ce820ba2d"
+  },
+  "sha256": "4866e4ff5a1d4010e0dd149898bfebb971d913e5d33bb281ac94a40a588c28e4",
+  "startup_instructions": "python src/build_dashboard_status_service.py",
+  "testing_strategy": {
+    "mock_config": {
+      "external_interactions_policy": "deny_undeclared",
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "stub",
+    "sha256": "bdd08f5bcc48698be414f82f77cd6228ad0eeaaafd328a699a063767bf253cf9",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest",
+      "hypothesis"
+    ],
+    "test_framework": "pytest"
+  }
+}

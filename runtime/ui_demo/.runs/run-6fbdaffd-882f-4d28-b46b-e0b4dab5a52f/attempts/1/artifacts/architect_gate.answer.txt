@@ -1,0 +1,9 @@
+This path `/build_hello_status_service` was chosen for three reasons:
+
+1. **Intent alignment** — The service name and responsibility ("Build hello status service") map directly to the path, keeping the contract self-describing.
+
+2. **Minimal change** — The `change_type: "minimal_change"` and tradeoff note indicate this path fits the existing architecture without requiring structural expansion.
+
+3. **Boundary isolation** — The module has no dependencies (`"dependencies": []`), so a dedicated path avoids coupling with other services.
+
+The key design decision explicitly favors intent-driven boundaries, and the review metadata confirms no conflict with existing architecture.

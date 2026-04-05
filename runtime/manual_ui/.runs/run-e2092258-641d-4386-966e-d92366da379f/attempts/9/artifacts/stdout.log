@@ -1,0 +1,25 @@
+俄罗斯方块游戏已初始化，游戏逻辑实现完成
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0
+rootdir: /app
+configfile: pyproject.toml
+plugins: hypothesis-6.151.10
+collected 1 item
+
+tests/test_generated_app.py F                                            [100%]
+
+=================================== FAILURES ===================================
+_________________________ test_main_returns_task_goal __________________________
+
+    def test_main_returns_task_goal() -> None:
+>       assert main() == '帮我写一个俄罗斯方块游戏'
+E       AssertionError: assert '俄罗斯方块游戏已初始化，游戏逻辑实现完成' == '帮我写一个俄罗斯方块游戏'
+E         
+E         - 帮我写一个俄罗斯方块游戏
+E         + 俄罗斯方块游戏已初始化，游戏逻辑实现完成
+
+tests/test_generated_app.py:6: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...
+============================== 1 failed in 1.10s ===============================

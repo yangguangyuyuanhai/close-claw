@@ -1,0 +1,25 @@
+{
+  "attempt_no": 20,
+  "change_request": "请只重生成形状不合法的工件 payload 切片，必须补齐所有 schema 必填字段，不要扩大实现范围。 已按操作员要求修订：只允许重生成出错的 payload 切片，禁止新增文件、禁止扩大功能范围，必须补齐 patches 等所有 schema 必填字段",
+  "diagnostics": {},
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/artifacts/resolution_decision.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/17/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/20/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/20/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/20/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/20/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/20/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/20/artifacts/final_recovery_decision.json"
+  ],
+  "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+  "generated_at": "2026-04-04T13:54:46.860263+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "executor",
+  "summary": "最终恢复报告已获批准，系统将沿 `executor` 继续执行。",
+  "target_role": "executor",
+  "token_budget_override": null
+}

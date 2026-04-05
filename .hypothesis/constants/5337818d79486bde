@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/promotion_layer.py
+# hypothesis_version: 6.151.9
+
+['*', '*.py', '.', '.git', '.py', '/', 'HEAD', 'add', 'api_call', 'blocked_by_validator', 'compensatable', 'compensation_results', 'completed', 'delete', 'error', 'failed', 'failed_paths', 'git', 'idempotent_only', 'invalid_class', 'invalid_classes', 'irreversible_manual', 'manual', 'manual_required', 'modify', 'name', 'not_applicable', 'not_needed', 'passed', 'path', 'planned_changes', 'promoted source', 'promotion_id', 'promotion_report', 'promotion_success', 'python module', 'reason', 'removed_files', 'repo_drift', 'restored_files', 'results', 'return_to_executor', 'rev-parse', 'reversible', 'rollback_audit', 'side_effect_classes', 'side_effect_handling', 'side_effect_id', 'simulated_success', 'snapshot_ref', 'snapshot_version', 'source-discovered', 'status', 'succeeded', 'success', 'utf-8', 'v-*.json', 'workspace-no-git']

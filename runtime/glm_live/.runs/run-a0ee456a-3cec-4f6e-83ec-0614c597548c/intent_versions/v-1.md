@@ -1,0 +1,2 @@
+<!-- close_claw_artifact {"artifact_type": "intent_version", "payload": {"explicit_non_goals": ["network integrations"], "generated_at": "2026-03-30T11:22:37.346368+00:00", "intent_version_id": "v-1", "key_constraints": ["python only", "docker validation only"], "sha256": "249a9c127f553938cdaca36e62a3b5efe24e6883dd2748fed7d6aaa72c144293", "success_criteria": ["tests pass", "entry point prints the expected message"], "task_goal": "Build hello status service", "version_source": "human_confirmed"}} -->
+# Build hello status service

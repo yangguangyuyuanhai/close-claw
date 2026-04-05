@@ -1,0 +1,65 @@
+{
+  "data_constraints": {
+    "required_inputs": [
+      "\u4f7f\u7528python"
+    ],
+    "success_criteria": [
+      "\u4e00\u6392\u65b9\u5757\u5373\u6d88\u9664\uff0c\u89e6\u78b0\u5230\u9876\u90e8\u6e38\u620f\u7ed3\u675f"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [
+    "pytest"
+  ],
+  "generated_at": "2026-04-05T02:57:07.928393+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": "POST",
+    "path": "/generated_app",
+    "service_name": "generated_app"
+  },
+  "module_boundaries": {
+    "generated_app": {
+      "change_type": "minimal_change",
+      "dependencies": [],
+      "responsibilities": [
+        "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "\u73b0\u6709\u67b6\u6784\u53ef\u4ee5\u4ee5\u6700\u5c0f\u7ed3\u6784\u5f71\u54cd\u5438\u6536\u8be5\u53d8\u66f4\u3002",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "\u4f18\u5148\u91c7\u7528\u610f\u56fe\u9a71\u52a8\u7684\u8fb9\u754c `generated_app`"
+    ],
+    "main_tradeoffs": [
+      "\u9664\u975e\u610f\u56fe\u4e0e\u5f53\u524d\u67b6\u6784\u51b2\u7a81\uff0c\u5426\u5219\u4f18\u5148\u6700\u5c0f\u5316\u6539\u52a8"
+    ],
+    "new_modified_unchanged_markers": {
+      "generated_app": "modified"
+    },
+    "recommended_review_focus": [
+      "\u63a5\u53e3\u8def\u5f84",
+      "\u6570\u636e\u6620\u5c04",
+      "Mock \u8fb9\u754c"
+    ],
+    "sha256": "fe3eb8e00fb468b380c6b1fd8e4fe5afabf5e5207cec1e6c2ffd2dc09547a806"
+  },
+  "sha256": "f69d75bd9d5bfbb5700b405321760252721f9c04df789f21a41fdbebb37fb4b1",
+  "startup_instructions": "python src/generated_app.py",
+  "testing_strategy": {
+    "mock_config": {
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "stub",
+    "sha256": "58552a3df29bc0875ec893db4e6a95703a58f6b71c55e3cebb48e9a9250add06",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest",
+      "hypothesis"
+    ],
+    "test_framework": "pytest"
+  }
+}

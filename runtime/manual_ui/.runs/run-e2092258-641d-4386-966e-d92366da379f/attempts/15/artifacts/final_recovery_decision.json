@@ -1,0 +1,11 @@
+{
+  "attempt_no": 15,
+  "change_request": "\u8bf7\u53ea\u91cd\u751f\u6210\u5f62\u72b6\u4e0d\u5408\u6cd5\u7684\u5de5\u4ef6 payload \u5207\u7247\uff0c\u5fc5\u987b\u8865\u9f50\u6240\u6709 schema \u5fc5\u586b\u5b57\u6bb5\uff0c\u4e0d\u8981\u6269\u5927\u5b9e\u73b0\u8303\u56f4\u3002",
+  "decided_at": "2026-04-04T13:42:20.857046+00:00",
+  "decision": "approved",
+  "review_notes": "approved from full-screen tui",
+  "reviewed_by": "human",
+  "route_target": "executor",
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "sha256": "0b923fb9749818555e37a976603eff44b238e9b81fcec07da8e28c4b4a507a47"
+}

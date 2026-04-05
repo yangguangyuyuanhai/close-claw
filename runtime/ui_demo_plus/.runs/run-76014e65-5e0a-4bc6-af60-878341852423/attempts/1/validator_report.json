@@ -1,0 +1,50 @@
+{
+  "advisory_flags": [],
+  "attempt_no": 1,
+  "blocker_failures": [],
+  "checklist_results": [
+    {
+      "evidence_refs": [
+        "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/test_pack."
+      ],
+      "item_id": "blocker-1",
+      "passed": true,
+      "reasoning": "Contract test results confirm '1 passed' with exit code 0.",
+      "severity": "BLOCKER",
+      "sha256": "4504bde98b003c04003636d5443bc1adcfbefd817992b40d0ece8416d065ec30"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/execution_report."
+      ],
+      "item_id": "blocker-2",
+      "passed": true,
+      "reasoning": "Stdout contains 'Build dashboard status service' matching the expected entry point message.",
+      "severity": "BLOCKER",
+      "sha256": "e345cc95eb03e6a77659b2e7a48df69a23ec99f256b84a63e5f0fb8f265e9e67"
+    },
+    {
+      "evidence_refs": [],
+      "item_id": "advisory-1",
+      "passed": true,
+      "reasoning": "No network integrations observed in evidence; aligns with explicit non-goals.",
+      "severity": "ADVISORY",
+      "sha256": "b6a5943b595473528332caf7ac8c35aee862a7c0fad417fb9df1386b8f832114"
+    }
+  ],
+  "conflict_detected": false,
+  "consistency_check_status": "consistent",
+  "evidence_refs": [
+    "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/execution_report.",
+    "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/test_pack."
+  ],
+  "failure_attribution": null,
+  "generated_at": "2026-03-30T11:51:02.031386+00:00",
+  "intent_version_id": "v-1",
+  "judge_abstained": false,
+  "judge_confidence": 1.0,
+  "machine_gate_pass": true,
+  "route_target": null,
+  "sha256": "9cd1c566dffe98d2e329d59b5ec4320b7e0f75e955b30f863d3c3cbab8b6dffa",
+  "suggested_rework": "none"
+}

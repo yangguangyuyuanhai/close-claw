@@ -1,0 +1,55 @@
+{
+  "advisory_flags": [],
+  "attempt_no": 2,
+  "blocker_failures": [],
+  "checklist_results": [
+    {
+      "evidence_refs": [
+        "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/execution_report.",
+        "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/test_pack."
+      ],
+      "item_id": "blocker-1",
+      "passed": true,
+      "reasoning": "Contract test results confirm '2 passed' with exit code 0, satisfying the 'Tests pass' criterion.",
+      "severity": "BLOCKER",
+      "sha256": "7ece3a6de4430c09b3cab1d9fe8faa5d4f6307a467a91c969a3a960dfc35dc80"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/execution_report.",
+        "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/test_pack."
+      ],
+      "item_id": "blocker-2",
+      "passed": true,
+      "reasoning": "Test execution successful (2 passed), implying the entry point behaves as expected and prints the anticipated message.",
+      "severity": "BLOCKER",
+      "sha256": "cbe3d9a24ba11140a05f1bbf245810f1a8c9c6e6a694c7d0e9376dc93b8e44a9"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/intent.md"
+      ],
+      "item_id": "advisory-1",
+      "passed": true,
+      "reasoning": "No network integration errors or stack traces detected in evidence. Constraints 'Python only' and 'Docker validation only' appear respected.",
+      "severity": "ADVISORY",
+      "sha256": "f00b493a403a4a101232f8c4c19bc3031b082f68bb77b615f0d6208723684885"
+    }
+  ],
+  "conflict_detected": false,
+  "consistency_check_status": "consistent",
+  "evidence_refs": [
+    "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/execution_report.",
+    "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/test_pack.",
+    "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/intent.md"
+  ],
+  "failure_attribution": null,
+  "generated_at": "2026-03-30T12:09:11.967533+00:00",
+  "intent_version_id": "v-1",
+  "judge_abstained": false,
+  "judge_confidence": 0.98,
+  "machine_gate_pass": true,
+  "route_target": null,
+  "sha256": "25b10a35ba79acc8f5d40140def4499353533a9c3fa6d02ebccd463df3ac326e",
+  "suggested_rework": "none"
+}

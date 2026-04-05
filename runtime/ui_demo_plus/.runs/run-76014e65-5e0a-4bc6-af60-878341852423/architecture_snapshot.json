@@ -1,0 +1,86 @@
+{
+  "data_models": {},
+  "dependency_graph": {
+    "src.__init__": [],
+    "src.build_dashboard_status_service": [],
+    "tests.test_build_dashboard_status_service": [
+      "src.build_dashboard_status_service"
+    ]
+  },
+  "directory_structure": {
+    "src": [
+      "__init__.py",
+      "build_dashboard_status_service.py"
+    ],
+    "tests": [
+      "test_build_dashboard_status_service.py"
+    ]
+  },
+  "external_interactions": [],
+  "generated_at": "2026-03-30T11:51:02.588690+00:00",
+  "generated_by": "promotion_success",
+  "interface_definitions": [
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.__init__",
+      "methods": [],
+      "sha256": "b6597eb0e0d6662c237a9693deef4a22b1c3b46cf00330cda85e213a702d1a1f"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.build_dashboard_status_service",
+      "methods": [
+        {
+          "name": "main"
+        }
+      ],
+      "sha256": "fad87f8c39aea07e05ea312c75dc03e54ac2405a2dc7c1a3dab87c2bbce2eada"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "tests.test_build_dashboard_status_service",
+      "methods": [
+        {
+          "name": "test_main_returns_task_goal"
+        }
+      ],
+      "sha256": "6b81ce053db117cc3917d4393e7f712a9035433cd598999995ff87454d9ac71b"
+    }
+  ],
+  "module_boundaries": [
+    {
+      "dependencies": [],
+      "module_name": "src.__init__",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "c64fe53ab57bd797ca7bbc651db2462dd44cacf55100dadfd3165d7ccff6ee29"
+    },
+    {
+      "dependencies": [],
+      "module_name": "src.build_dashboard_status_service",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "2be9cebf13d05837e1ca64023d72336e385cafa958ee59ac98801f0799d8a97f"
+    },
+    {
+      "dependencies": [
+        "src.build_dashboard_status_service"
+      ],
+      "module_name": "tests.test_build_dashboard_status_service",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "45555ec6e01c9893b679852b892b6aa2ea9bd2de20a0a9bfcc5272dd04a43302"
+    }
+  ],
+  "sha256": "2ae256bb4f79adcf88e5dea353e96129b690f00512de6ae57393f903a30aacf8",
+  "snapshot_version": "v-1"
+}

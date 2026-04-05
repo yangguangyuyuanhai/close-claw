@@ -1,0 +1,2 @@
+<!-- close_claw_artifact {"artifact_type": "intent_version", "payload": {"explicit_non_goals": ["\u7f51\u7edc\u96c6\u6210"], "generated_at": "2026-03-30T12:07:56.033307+00:00", "intent_version_id": "v-1", "key_constraints": ["\u4ec5 Python", "\u4ec5 Docker \u9a8c\u8bc1"], "sha256": "cd7277af0ba1b11c42c9118bc8b1a4e4483b32b9ef4bea19328b7163bfa83003", "success_criteria": ["\u6d4b\u8bd5\u901a\u8fc7", "\u5165\u53e3\u6253\u5370\u9884\u671f\u6d88\u606f"], "task_goal": "\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1", "version_source": "human_confirmed"}} -->
+# 构建问候状态服务

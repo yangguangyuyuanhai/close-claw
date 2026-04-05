@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-04-04T11:28:23.244862+00:00",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/intent.md",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/dead_letter_snapshot.json"
+  ],
+  "keywords": [
+    "architect",
+    "closed",
+    "connection",
+    "end",
+    "executor",
+    "remote",
+    "response",
+    "schema",
+    "without"
+  ],
+  "linked_skill_ids": [],
+  "memory_id": "incident-run-fe4ed033-8714-4f39-887c-fbe6d8a71d78-2-executor",
+  "memory_type": "incident",
+  "outcome": "human_intervention_required",
+  "problem_pattern": "Remote end closed connection without response",
+  "resolution_summary": "Human review required. See intervention options for bounded remediation paths.",
+  "sha256": "b47e4a9a3aa824e66ceac774ccbd1bd0a8fd5466c6455c6a310dfecd5618f2d5",
+  "source_attempt_no": 2,
+  "source_phase": "executor",
+  "source_run_id": "run-fe4ed033-8714-4f39-887c-fbe6d8a71d78",
+  "summary": "\u672c\u6b21\u8fd4\u5de5\u94fe\u5361\u5728\u6a21\u578b\u4f20\u8f93\u5c42\uff0c\u800c\u4e0d\u662f\u5de5\u4ef6 schema \u6821\u9a8c\u672c\u8eab\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u7ee7\u7eed\u7f29\u5c0f\u5b9e\u73b0\u8303\u56f4\u540e\u91cd\u8bd5 Executor\uff0c\u8fd8\u662f\u5148\u56de\u5230\u67b6\u6784/\u6d4b\u8bd5\u5c42\u7f29\u51cf\u4efb\u52a1\u8303\u56f4\u3002 \u5df2\u89c2\u5bdf\u5230\u8fde\u7eed\u4f20\u8f93\u5931\u8d25\u6b21\u6570\uff1a1\u3002",
+  "target_roles": [
+    "architect",
+    "executor"
+  ]
+}

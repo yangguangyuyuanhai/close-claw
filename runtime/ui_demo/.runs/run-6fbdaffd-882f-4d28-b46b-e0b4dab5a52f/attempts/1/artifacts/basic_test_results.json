@@ -1,0 +1,14 @@
+{
+  "combined_stderr": "",
+  "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 4 items\n\ntests/test_build_hello_status_service.py ....                            [100%]\n\n============================== 4 passed in 1.07s ===============================\n",
+  "commands": [
+    {
+      "command": "pytest tests/",
+      "duration_ms": 2302,
+      "exit_code": 0,
+      "timed_out": false
+    }
+  ],
+  "passed": true,
+  "timed_out": false
+}

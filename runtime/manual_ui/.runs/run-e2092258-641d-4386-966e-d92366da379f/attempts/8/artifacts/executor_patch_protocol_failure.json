@@ -1,0 +1,64 @@
+{
+  "detail": "expected an object, received str",
+  "failure_fingerprint": "4e75585d3e3a5450",
+  "missing_fields": [
+    "patches"
+  ],
+  "normalization_applied": false,
+  "normalization_notes": [],
+  "normalized_payload": {
+    "": "n        \"\"\"Test that game ends when blocks reach the top.\n        \n        This verifies: \u89e6\u9876\u5219\u6e38\u620f\u7ed3\u675f\n        \"\"\"\n        if TetrisGame is None:\n            pytest.skip(\"TetrisGame class not implemented\")\n        \n        game = TetrisGame()\n        \n        # Simulate blocks reaching the top\n        for col in range(game.width):\n            game.board[0][col] = 1  # Fill top row\n        \n        # Game should detect game over condition\n        assert game.is_game_over()",
+    "Game should be over when blocks reach top\"\n    \n    @pytest.mark.skipif(TetrisGame is None, reason=\"TetrisGame class not yet implemented\")\n    def test_score_increases_on_row_clear(self)": "n        \"\"\"Test that score increases when a row is cleared.\"\"\"\n        if TetrisGame is None:\n            pytest.skip(\"TetrisGame class not implemented\")\n        \n        game = TetrisGame()\n        initial_score = game.score\n        \n        # Fill and clear a row\n        for col in range(game.width):\n            game.board[game.height - 1][col] = 1\n        \n        game.clear_completed_rows()\n        \n        assert game.score > initial_score",
+    "Score should increase after clearing a row\"\n\n\nclass TestGameBoardIntegrity": "n    \"\"\"Test game board state management.\"\"\"\n    \n    @pytest.mark.skipif(TetrisGame is None",
+    "final_assertions": [
+      "Follow the approved testing_strategy and contract_test_pack.",
+      "Only import third-party test packages declared in testing_strategy.test_dependencies."
+    ],
+    "operation": "add",
+    "patches": [
+      {
+        "ImportError": "n    # Fallback for partial implementation\n    try:\n        from src.generated_app import main\n        TetrisGame = None\n    except ImportError:\n        main = None\n        TetrisGame = None\n\n\nclass TestPythonImplementation:\n    \"\"\"Verify the implementation uses Python as required.\"\"\"\n    \n    def test_main_function_exists(self):\n        \"\"\"Verify main entry function exists.\"\"\"\n        assert main is not None",
+        "interface_constraints\ntry": "n    from src.generated_app import main",
+        "main must be a callable function\"\n\n\nclass TestCoreGameLogic": "n    \"\"\"Test core Tetris game mechanics.\n    \n    Success criteria from intent:\n    - \u65b9\u5757\u5806\u6210\u4e00\u6392\u65f6\u5219\u6d88\u9664\n    - \u89e6\u9876\u5219\u6e38\u620f\u7ed3\u675f\n    \"\"\"\n    \n    @pytest.mark.skipif(TetrisGame is None",
+        "main() function must be defined\"\n    \n    def test_main_is_callable(self)": "n        \"\"\"Verify main is callable.\"\"\"\n        assert callable(main)",
+        "new_snippet": "\"\"\"Contract tests for generated_app (Tetris game).\n\nThis module tests the core game logic constraints:\n- Row clearing when a row is completely filled\n- Game over when blocks reach the top\n- Python implementation constraint\n\"\"\"\n\nimport pytest\nfrom hypothesis import given",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "rationale": "Patch protocol normalized `tests/test_generated_app.py` using `replace_entire` to satisfy `Executable contract test file.` without broadening the approved implementation scope.",
+        "replace_all": false,
+        "target_snippet": "",
+        "test_row_clearing_when_row_is_full(self)": "n        \"\"\"Test that a completely filled row is cleared.\n        \n        This verifies: \u65b9\u5757\u5806\u6210\u4e00\u6392\u65f6\u5219\u6d88\u9664\n        \"\"\"\n        if TetrisGame is None:\n            pytest.skip(\"TetrisGame class not implemented\")\n        \n        game = TetrisGame()\n        # Fill a complete row\n        for col in range(game.width):\n            game.board[game.height - 1"
+      },
+      "col"
+    ],
+    "path": "tests/test_generated_app.py",
+    "purpose": "\u4e3a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u751f\u6210\u5951\u7ea6\u6d4b\u8bd5\u6587\u4ef6\uff0c\u9a8c\u8bc1\u6838\u5fc3\u6e38\u620f\u903b\u8f91\uff08\u6d88\u9664\u4e0e\u89e6\u9876\uff09\u548cPython\u8bed\u8a00\u7ea6\u675f\u3002",
+    "test_board_has_valid_dimensions(self)": "n        \"\"\"Test that game board has standard Tetris dimensions.\"\"\"\n        if TetrisGame is None:\n            pytest.skip(\"TetrisGame"
+  },
+  "patch_index": 1,
+  "path": "tests/test_generated_app.py",
+  "raw_payload": {
+    "": "n        \"\"\"Test that game ends when blocks reach the top.\n        \n        This verifies: \u89e6\u9876\u5219\u6e38\u620f\u7ed3\u675f\n        \"\"\"\n        if TetrisGame is None:\n            pytest.skip(\"TetrisGame class not implemented\")\n        \n        game = TetrisGame()\n        \n        # Simulate blocks reaching the top\n        for col in range(game.width):\n            game.board[0][col] = 1  # Fill top row\n        \n        # Game should detect game over condition\n        assert game.is_game_over()",
+    "Game should be over when blocks reach top\"\n    \n    @pytest.mark.skipif(TetrisGame is None, reason=\"TetrisGame class not yet implemented\")\n    def test_score_increases_on_row_clear(self)": "n        \"\"\"Test that score increases when a row is cleared.\"\"\"\n        if TetrisGame is None:\n            pytest.skip(\"TetrisGame class not implemented\")\n        \n        game = TetrisGame()\n        initial_score = game.score\n        \n        # Fill and clear a row\n        for col in range(game.width):\n            game.board[game.height - 1][col] = 1\n        \n        game.clear_completed_rows()\n        \n        assert game.score > initial_score",
+    "Score should increase after clearing a row\"\n\n\nclass TestGameBoardIntegrity": "n    \"\"\"Test game board state management.\"\"\"\n    \n    @pytest.mark.skipif(TetrisGame is None",
+    "operation": "add",
+    "patches": [
+      {
+        "ImportError": "n    # Fallback for partial implementation\n    try:\n        from src.generated_app import main\n        TetrisGame = None\n    except ImportError:\n        main = None\n        TetrisGame = None\n\n\nclass TestPythonImplementation:\n    \"\"\"Verify the implementation uses Python as required.\"\"\"\n    \n    def test_main_function_exists(self):\n        \"\"\"Verify main entry function exists.\"\"\"\n        assert main is not None",
+        "interface_constraints\ntry": "n    from src.generated_app import main",
+        "main must be a callable function\"\n\n\nclass TestCoreGameLogic": "n    \"\"\"Test core Tetris game mechanics.\n    \n    Success criteria from intent:\n    - \u65b9\u5757\u5806\u6210\u4e00\u6392\u65f6\u5219\u6d88\u9664\n    - \u89e6\u9876\u5219\u6e38\u620f\u7ed3\u675f\n    \"\"\"\n    \n    @pytest.mark.skipif(TetrisGame is None",
+        "main() function must be defined\"\n    \n    def test_main_is_callable(self)": "n        \"\"\"Verify main is callable.\"\"\"\n        assert callable(main)",
+        "new_snippet": "\"\"\"Contract tests for generated_app (Tetris game).\n\nThis module tests the core game logic constraints:\n- Row clearing when a row is completely filled\n- Game over when blocks reach the top\n- Python implementation constraint\n\"\"\"\n\nimport pytest\nfrom hypothesis import given",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "target_snippet": "",
+        "test_row_clearing_when_row_is_full(self)": "n        \"\"\"Test that a completely filled row is cleared.\n        \n        This verifies: \u65b9\u5757\u5806\u6210\u4e00\u6392\u65f6\u5219\u6d88\u9664\n        \"\"\"\n        if TetrisGame is None:\n            pytest.skip(\"TetrisGame class not implemented\")\n        \n        game = TetrisGame()\n        # Fill a complete row\n        for col in range(game.width):\n            game.board[game.height - 1"
+      },
+      "col"
+    ],
+    "path": "tests/test_generated_app.py",
+    "purpose": "\u4e3a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u751f\u6210\u5951\u7ea6\u6d4b\u8bd5\u6587\u4ef6\uff0c\u9a8c\u8bc1\u6838\u5fc3\u6e38\u620f\u903b\u8f91\uff08\u6d88\u9664\u4e0e\u89e6\u9876\uff09\u548cPython\u8bed\u8a00\u7ea6\u675f\u3002",
+    "test_board_has_valid_dimensions(self)": "n        \"\"\"Test that game board has standard Tetris dimensions.\"\"\"\n        if TetrisGame is None:\n            pytest.skip(\"TetrisGame"
+  },
+  "shape_failure_repeat": false
+}

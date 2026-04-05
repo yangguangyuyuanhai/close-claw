@@ -1,0 +1,24 @@
+{
+  "canonical_workspace_id": "canonical-workspace",
+  "created_at": "2026-03-30T11:22:37.287515+00:00",
+  "current_attempt_no": 1,
+  "current_intent_version_id": "v-1",
+  "current_task_status": "succeeded",
+  "last_dead_letter_summary": null,
+  "latest_successful_phase": "promotion",
+  "retry_budgets": {
+    "contract_preflight": 3,
+    "implementation_preflight": 3,
+    "promotion": 3,
+    "validator": 3
+  },
+  "run_id": "run-a0ee456a-3cec-4f6e-83ec-0614c597548c",
+  "sha256": "790c08e07d1a9ff568bea1265a6d22f8c10d156150f51819974ebed93e86bc17",
+  "total_token_consumption": {
+    "architect": 843,
+    "executor": 1696,
+    "judge": 2513,
+    "tester": 1549
+  },
+  "updated_at": "2026-03-30T11:23:35.365497+00:00"
+}

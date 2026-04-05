@@ -1,0 +1,12 @@
+{
+  "approved_artifact_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/20/test_pack.json",
+  "attempt_no": 20,
+  "decided_at": "2026-04-04T13:52:03.833134+00:00",
+  "decision": "approve_as_is",
+  "gate_name": "tester_gate",
+  "input_artifact_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/20/test_pack.generated.json",
+  "review_notes": "Steward \u5efa\u8bae\u5728 `tester_gate` \u6267\u884c `approve_as_is`\u3002\u5f53\u524d\u8349\u6848\u805a\u7126\u4e8e\uff1aTester \u5f53\u524d\u65b9\u6848\u4e3a\u5df2\u6279\u51c6\u5951\u7ea6\u8bbe\u8ba1\u4e86 1 \u4e2a\u53ef\u6267\u884c\u6d4b\u8bd5\u6587\u4ef6\u30011 \u6761\u6d4b\u8bd5\u547d\u4ee4\u30010 \u4e2a\u5065\u5eb7\u68c0\u67e5\u4ee5\u53ca 4 \u6761\u610f\u56fe\u9a8c\u6536 rubric\u3002",
+  "reviewed_by": "steward_auto",
+  "route_target": "executor",
+  "sha256": "c0384393750a6abd5eac5912ac64f482f4db91481145ef8f0a21a872a468cf7a"
+}

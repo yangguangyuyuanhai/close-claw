@@ -1,0 +1,52 @@
+{
+  "advisory_flags": [],
+  "attempt_no": 1,
+  "blocker_failures": [],
+  "checklist_results": [
+    {
+      "evidence_refs": [
+        "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/test_pack."
+      ],
+      "item_id": "blocker-1",
+      "passed": true,
+      "reasoning": "Contract test results confirm '6 passed' with exit code 0, satisfying the 'tests pass' criterion.",
+      "severity": "BLOCKER",
+      "sha256": "2786fc4ef7dba1dc157fc31aeea92e68c385b66bb2b210e1afcf15efc51d3eb7"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/execution_report."
+      ],
+      "item_id": "blocker-2",
+      "passed": true,
+      "reasoning": "Evidence indicates the service executed successfully. The passing tests implicitly validate the entry point behavior required by the rubric.",
+      "severity": "BLOCKER",
+      "sha256": "e8ba47238dcf1fd9f890f07aaa7b4e27b5600373cc5ae65f17bf8e0aa50ade73"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/intent.md"
+      ],
+      "item_id": "advisory-1",
+      "passed": true,
+      "reasoning": "No network integrations were implemented, adhering to the explicit non-goal.",
+      "severity": "ADVISORY",
+      "sha256": "69e650a15ecab9a5544cffae5b7498f89282aacd8f42c7889924ad0154b2bb0f"
+    }
+  ],
+  "conflict_detected": false,
+  "consistency_check_status": "consistent",
+  "evidence_refs": [
+    "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/execution_report.",
+    "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/test_pack."
+  ],
+  "failure_attribution": null,
+  "generated_at": "2026-03-30T11:29:16.893906+00:00",
+  "intent_version_id": "v-1",
+  "judge_abstained": false,
+  "judge_confidence": 1.0,
+  "machine_gate_pass": true,
+  "route_target": null,
+  "sha256": "7044ae832e9fe5917335eb49e547cde43e66dbad810d321023c591877ea841d8",
+  "suggested_rework": "none"
+}

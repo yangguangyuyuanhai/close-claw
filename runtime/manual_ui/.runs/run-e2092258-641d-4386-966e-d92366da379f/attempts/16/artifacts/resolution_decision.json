@@ -1,0 +1,35 @@
+{
+  "carry_skill_forward": false,
+  "change_request": "\u8bf7\u4ee5\u66f4\u5c0f\u7684\u6539\u52a8\u9762\u91cd\u751f\u6210\u5b9e\u73b0\uff0c\u4f18\u5148\u4ea4\u4ed8\u6700\u5c0f\u53ef\u8fd0\u884c\u6838\u5fc3\uff0c\u800c\u4e0d\u662f\u53ef\u9009\u6da6\u8272\u3002",
+  "next_attempt_no": 17,
+  "option_id": "retry_executor_with_narrower_scope",
+  "review_notes": "\u5df2\u81ea\u52a8\u5e94\u7528\u63a8\u8350\u65b9\u6848 `retry_executor_with_narrower_scope`\u3002",
+  "route_target": "executor",
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "selected_at": "2026-04-04T13:42:23.190817+00:00",
+  "selected_by": "steward_auto",
+  "sha256": "bfd087c34ec0cf47c228a1b8fc502b62c7713838f805ff2732dc98c9cc3be780",
+  "skill_seed": {
+    "match_terms": [
+      "timeout",
+      "RemoteDisconnected",
+      "executor",
+      "transport"
+    ],
+    "problem_pattern": "Executor \u5728\u5927\u8f93\u51fa\u6216\u4e0d\u7a33\u5b9a\u751f\u6210\u65f6\u906d\u9047\u6a21\u578b\u4f20\u8f93\u5931\u8d25\u3002",
+    "resolution_pattern": "\u91cd\u8bd5\u751f\u6210\u524d\u5148\u628a\u5b9e\u73b0\u8303\u56f4\u6536\u7f29\u5230\u6700\u5c0f\u53ef\u8fd0\u884c\u5207\u7247\u3002",
+    "sha256": "30ca4d17305ef5bbaa710f230a2bd3ba7741ef48be01dfe0dbdf9aedbd4c2c4a",
+    "skill_type": "executor_scope_reduction",
+    "success_signals": [
+      "executor generation succeeded",
+      "implementation preflight passed"
+    ],
+    "target_roles": [
+      "executor"
+    ],
+    "title": "\u5728\u4f20\u8f93\u4e0d\u7a33\u5b9a\u540e\u7f29\u5c0f Executor \u751f\u6210\u8303\u56f4"
+  },
+  "source_attempt_no": 16,
+  "source_phase": "executor",
+  "validator_feedback_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/validator_report.json"
+}

@@ -1,0 +1,96 @@
+{
+  "actual_token_count": 1590,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/execution_report.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md"
+  ],
+  "compression_ratio": 1.0551,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-04T13:33:48.876570+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_test_results_summary": {
+      "combined_stderr": "",
+      "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 1 item\n\ntests/test_generated_app.py F                                            [100%]\n\n=================================== FAILURES ===================================\n_________________________ test_main_returns_task_goal __________________________\n\n    def test_main_returns_task_goal() -> None:\n>       assert main() == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE       AssertionError: assert '\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210' == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE         \nE         - \u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\nE         + \u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ===============================\n",
+      "commands": [
+        {
+          "command": "pytest tests/",
+          "duration_ms": 2241,
+          "exit_code": 1,
+          "timed_out": false
+        }
+      ],
+      "passed": false,
+      "timed_out": false
+    },
+    "evidence_summary": {
+      "error_fingerprints": {
+        "4aa469a4cc55": 1,
+        "5d9b4ee55e94": 1,
+        "7968eee4aef2": 1,
+        "7ba59548e130": 1
+      },
+      "exception_types": [
+        "AssertionError"
+      ],
+      "exit_codes": [
+        0
+      ],
+      "key_error_contexts": [
+        "tests/test_generated_app.py F                                            [100%]\n\n=================================== FAILURES ===================================\n_________________________ test_main_returns_task_goal __________________________",
+        "def test_main_returns_task_goal() -> None:\n>       assert main() == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE       AssertionError: assert '\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210' == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE         \nE         - \u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f",
+        "E         + \u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...",
+        "tests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ===============================",
+        "=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ==============================="
+      ],
+      "probe_failures": [],
+      "sha256": "4363652f5d317f3581d25e20ce21d7c8b1c633347ea5e048e278964b0ca673ac",
+      "stack_traces": [],
+      "startup_failures": []
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "\u6682\u65e0"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528python"
+      ],
+      "success_criteria": [
+        "\u65b9\u5757\u5806\u6210\u4e00\u6392\u65f6\u5219\u6d88\u9664\uff0c\u89e6\u9876\u5219\u6e38\u620f\u7ed3\u675f"
+      ],
+      "task_goal": "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+    },
+    "judge_rubric_checklist": [
+      {
+        "description": "\u9a8c\u8bc1\u6838\u5fc3\u6e38\u620f\u903b\u8f91\uff1a\u5f53\u65b9\u5757\u5806\u6ee1\u4e00\u6392\u65f6\u5fc5\u987b\u80fd\u591f\u6d88\u9664\uff1b\u5f53\u65b9\u5757\u5806\u53e0\u89e6\u9876\u65f6\uff0c\u6e38\u620f\u5fc5\u987b\u7ed3\u675f\u3002",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "cb55a4e524fe364ea3ea732e9b965646f6f6331bd7c8ac3407ee5716d546c9e0",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u9a8c\u8bc1\u5f00\u53d1\u8bed\u8a00\u7ea6\u675f\uff1a\u5b9e\u73b0\u4ee3\u7801\u5fc5\u987b\u4f7f\u7528 Python \u7f16\u5199\u3002",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "d4498f7c9028999bb3c76099112f10233de914686e5ea61543ea333d4715afdf",
+        "validation_method": "inspection"
+      }
+    ],
+    "stderr_summary": "",
+    "stdout_summary": "tests/test_generated_app.py F                                            [100%]\n\n=================================== FAILURES ===================================\n_________________________ test_main_returns_task_goal __________________________\n\ndef test_main_returns_task_goal() -> None:\n>       assert main() == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE       AssertionError: assert '\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210' == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE         \nE         - \u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\n\nE         + \u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ===============================\n\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ==============================="
+  },
+  "sha256": "3cdfd37a955f164d46036f1b6148408e7bc527782d03298f1d8afb03e047cf0f",
+  "summary_blocks": [],
+  "target_agent_role": "judge",
+  "token_budget": 4096,
+  "traceback_refs": {
+    "contract_test_results_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/execution_report.json",
+    "evidence_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/execution_report.json",
+    "intent_version_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+    "judge_rubric_checklist": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/test_pack.json",
+    "stderr_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/execution_report.json",
+    "stdout_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/execution_report.json"
+  }
+}

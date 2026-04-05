@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/validation_layer.py
+# hypothesis_version: 6.151.9
+
+[0.0, 0.1, 0.4, 0.55, 0.7, 0.8, 0.95, 100, 2200, 'ADVISORY', 'BLOCKER', '[a-zA-Z0-9_]+', '_', 'and', 'architect', 'build', 'consistent', 'content', 'contract_chain', 'contract_defect', 'deliver', 'description', 'error', 'evidence_summary', 'exception_types', 'executor', 'exit_codes', 'failures', 'for', 'from', 'have', 'human', 'inconsistent', 'intent', 'into', 'invalid', 'item_id', 'judge', 'must', 'none', 'not_checked', 'passed', 'reason', 'return', 'role', 'severity', 'sha256', 'should', 'system', 'test_defect', 'tester', 'that', 'the', 'this', 'timed_out', 'unknown-item', 'user', 'verify', 'with']

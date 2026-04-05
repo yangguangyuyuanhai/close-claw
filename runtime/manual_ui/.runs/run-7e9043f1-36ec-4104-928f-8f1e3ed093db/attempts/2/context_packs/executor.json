@@ -1,0 +1,161 @@
+{
+  "actual_token_count": 1162,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/2/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/2/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/intent.md"
+  ],
+  "compression_ratio": 0.8897,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-05T03:00:29.917493+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_pack": {
+      "data_constraints": {
+        "required_inputs": [
+          "\u4f7f\u7528python"
+        ],
+        "success_criteria": [
+          "\u4e00\u6392\u65b9\u5757\u5373\u6d88\u9664\uff0c\u89e6\u78b0\u5230\u9876\u90e8\u6e38\u620f\u7ed3\u675f"
+        ]
+      },
+      "declared_external_interactions": [],
+      "dependency_requirements": [
+        "pytest"
+      ],
+      "generated_at": "2026-04-05T02:57:07.928393+00:00",
+      "intent_version_id": "v-1",
+      "interface_constraints": {
+        "entry_function": "main",
+        "method": "POST",
+        "path": "/generated_app",
+        "service_name": "generated_app"
+      },
+      "module_boundaries": {
+        "generated_app": {
+          "change_type": "minimal_change",
+          "dependencies": [],
+          "responsibilities": [
+            "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+          ]
+        }
+      },
+      "review_metadata": {
+        "change_necessity_explanation": "\u73b0\u6709\u67b6\u6784\u53ef\u4ee5\u4ee5\u6700\u5c0f\u7ed3\u6784\u5f71\u54cd\u5438\u6536\u8be5\u53d8\u66f4\u3002",
+        "conflict_with_existing_arch": null,
+        "key_design_decisions": [
+          "\u4f18\u5148\u91c7\u7528\u610f\u56fe\u9a71\u52a8\u7684\u8fb9\u754c `generated_app`"
+        ],
+        "main_tradeoffs": [
+          "\u9664\u975e\u610f\u56fe\u4e0e\u5f53\u524d\u67b6\u6784\u51b2\u7a81\uff0c\u5426\u5219\u4f18\u5148\u6700\u5c0f\u5316\u6539\u52a8"
+        ],
+        "new_modified_unchanged_markers": {
+          "generated_app": "modified"
+        },
+        "recommended_review_focus": [
+          "\u63a5\u53e3\u8def\u5f84",
+          "\u6570\u636e\u6620\u5c04",
+          "Mock \u8fb9\u754c"
+        ],
+        "sha256": "fe3eb8e00fb468b380c6b1fd8e4fe5afabf5e5207cec1e6c2ffd2dc09547a806"
+      },
+      "sha256": "f69d75bd9d5bfbb5700b405321760252721f9c04df789f21a41fdbebb37fb4b1",
+      "startup_instructions": "python src/generated_app.py",
+      "testing_strategy": {
+        "mock_config": {
+          "network_policy": "deny_by_default"
+        },
+        "mock_strategy": "stub",
+        "sha256": "58552a3df29bc0875ec893db4e6a95703a58f6b71c55e3cebb48e9a9250add06",
+        "test_command": "pytest tests/",
+        "test_dependencies": [
+          "pytest",
+          "hypothesis"
+        ],
+        "test_framework": "pytest"
+      }
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "\u6682\u65e0"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528python"
+      ],
+      "success_criteria": [
+        "\u4e00\u6392\u65b9\u5757\u5373\u6d88\u9664\uff0c\u89e6\u78b0\u5230\u9876\u90e8\u6e38\u620f\u7ed3\u675f"
+      ],
+      "task_goal": "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+    },
+    "test_pack": {
+      "contract_test_pack": {
+        "expected_coverage": 0.8,
+        "health_check_rules": [],
+        "sha256": "09e23f836c501e43f48f8b81599d32412cab8ee9d2e1928059c5369564704281",
+        "test_commands": [
+          "pytest tests/"
+        ],
+        "test_files": [
+          "tests/test_generated_app.py"
+        ]
+      },
+      "generated_at": "2026-04-05T02:58:04.596445+00:00",
+      "intent_judge_pack": {
+        "evidence_collection_requirements": [
+          "stdout",
+          "stderr",
+          "api_probe_samples",
+          "basic_test_results"
+        ],
+        "judge_rubric_checklist": [
+          {
+            "description": "\u9a8c\u8bc1\u6e38\u620f\u6838\u5fc3\u903b\u8f91\uff1a\u5f53\u4e00\u884c\u88ab\u586b\u6ee1\u65f6\u5fc5\u987b\u6d88\u9664\uff0c\u4e14\u65b9\u5757\u5806\u53e0\u89e6\u78b0\u5230\u9876\u90e8\u8fb9\u754c\u65f6\u6e38\u620f\u5fc5\u987b\u7ed3\u675f\u3002",
+            "item_id": "blocker-1",
+            "severity": "BLOCKER",
+            "sha256": "653452dff98f8c602d04095a6ddd43829bdd3dea3f0a70675fc83aa10c81f2be",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "\u9a8c\u8bc1\u4ee3\u7801\u5b9e\u73b0\u5fc5\u987b\u4f7f\u7528 Python \u8bed\u8a00\u7f16\u5199\u3002",
+            "item_id": "blocker-2",
+            "severity": "BLOCKER",
+            "sha256": "b737832a79f2efaf13408508762ba8b6b76cbe3d0ee361ab0b26de246f2a210a",
+            "validation_method": "inspection"
+          }
+        ],
+        "sha256": "772c0d63dc446e574298202e50033992b3dcc3f8aa85f8ca4e2512f56209b201"
+      },
+      "intent_version_id": "v-1",
+      "review_metadata": {
+        "change_necessity_explanation": "\u6839\u636e approved_contract \u66f4\u65b0\u4e86\u6d4b\u8bd5\u5305\uff0c\u786e\u4fdd\u6d4b\u8bd5\u8986\u76d6\u4e86\u663e\u5f0f\u58f0\u660e\u7684\u6210\u529f\u6807\u51c6\u548c\u6280\u672f\u7ea6\u675f\u3002",
+        "conflict_with_existing_arch": null,
+        "key_design_decisions": [
+          "\u4f9d\u636e approved_contract.testing_strategy \u9501\u5b9a pytest \u4e3a\u6d4b\u8bd5\u6846\u67b6",
+          "\u5c06 approved_contract.data_constraints.success_criteria \u6620\u5c04\u4e3a\u610f\u56fe\u5224\u65ad\u7684\u963b\u65ad\u6027\u68c0\u67e5\u9879"
+        ],
+        "main_tradeoffs": [
+          "\u4f18\u5148\u4fdd\u8bc1\u6838\u5fc3\u6e38\u620f\u903b\u8f91\uff08\u6d88\u9664\u4e0e\u7ed3\u675f\uff09\u7684\u9a8c\u8bc1\uff0c\u6682\u4e0d\u8986\u76d6\u975e\u529f\u80fd\u6027\u9700\u6c42"
+        ],
+        "new_modified_unchanged_markers": {
+          "tests": "modified"
+        },
+        "recommended_review_focus": [
+          "\u6e38\u620f\u7ed3\u675f\u5224\u5b9a\u903b\u8f91\u7684\u6d4b\u8bd5\u7528\u4f8b\u6709\u6548\u6027",
+          "Python \u8bed\u8a00\u7ea6\u675f\u7684\u9759\u6001\u68c0\u67e5"
+        ],
+        "sha256": "3b8b4a8afc3bdd36848ce990d09904002f17a907b1ac7f8e51ec595e2001adfa"
+      },
+      "sha256": "739ec1507dada3be8b242c4d0a7482348c5ec75e72451e85b0d69e7984b93df5"
+    }
+  },
+  "sha256": "2d4e143fd0ba0ad948752061e05aac52bcf7c8c019846632590a80b4af69dd59",
+  "summary_blocks": [],
+  "target_agent_role": "executor",
+  "token_budget": 10240,
+  "traceback_refs": {
+    "contract_pack": "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/2/contract_pack.json",
+    "intent_version_summary": "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/intent.md",
+    "test_pack": "/app/runtime/manual_ui/.runs/run-7e9043f1-36ec-4104-928f-8f1e3ed093db/attempts/2/test_pack.json"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "attempt_no": 30,
+  "auto_recovery_summary": "\u81ea\u52a8\u6062\u590d\u5df2\u8017\u5c3d\u6709\u754c\u6539\u9053\u7b56\u7565\uff0c\u7cfb\u7edf\u5728\u91cd\u590d\u76f8\u540c\u6062\u590d\u5faa\u73af\u524d\u4e3b\u52a8\u505c\u6b62\u3002",
+  "diagnosis_summary": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/30/artifacts/rework_feedback/tester.json"
+  ],
+  "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "generated_at": "2026-04-04T14:18:13.880964+00:00",
+  "generated_by": "steward",
+  "recommended_change_request": "\u8bf7\u91cd\u65b0\u751f\u6210 `tester` \u5de5\u4ef6\uff0c\u5e76\u786e\u4fdd\u5b83\u5b8c\u6574\u6ee1\u8db3\u6301\u4e45\u5316 schema\u3002\u5931\u8d25\u8be6\u60c5\uff1aLLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "recommended_option_id": null,
+  "recommended_route_target": "tester",
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "sha256": "a5c6881bf19ea733d787328331378076e397e20129fac085c266636bc3e6145d",
+  "source_phase": "tester",
+  "stop_reason": "Tester \u5728\u91cd\u751f\u6210 test pack \u65f6\u5df2\u8017\u5c3d\u91cd\u8bd5\u9884\u7b97\u3002"
+}

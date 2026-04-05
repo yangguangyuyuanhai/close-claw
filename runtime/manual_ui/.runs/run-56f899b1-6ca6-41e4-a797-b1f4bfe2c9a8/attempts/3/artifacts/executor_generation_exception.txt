@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/app/src/close_claw/pipeline.py", line 766, in _run_executor_flow
+    merge_candidate = self.executor.generate_implementation(context_pack)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1161, in generate_implementation
+    return self._generate_implementation_with_backend(context_pack, baseline, validator_feedback=None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1379, in _generate_implementation_with_backend
+    changed_files, file_patch_plans, file_generation_report = self._generate_changed_files_from_blueprint(
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1611, in _generate_changed_files_from_blueprint
+    changed_file, patch_plan, file_report = self._generate_single_changed_file(
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1668, in _generate_single_changed_file
+    patch_plan = self._merge_and_validate_patch_plan_payload(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1846, in _merge_and_validate_patch_plan_payload
+    _validate_patch_plan_payload_shape(merged_payload)
+  File "/app/src/close_claw/execution_layer.py", line 255, in _validate_patch_plan_payload_shape
+    raise ArtifactShapeError(
+close_claw.execution_layer.ArtifactShapeError: ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.

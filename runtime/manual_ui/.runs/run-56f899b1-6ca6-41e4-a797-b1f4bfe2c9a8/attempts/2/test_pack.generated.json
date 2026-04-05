@@ -1,0 +1,75 @@
+{
+  "contract_test_pack": {
+    "expected_coverage": 0.8,
+    "health_check_rules": [],
+    "sha256": "09e23f836c501e43f48f8b81599d32412cab8ee9d2e1928059c5369564704281",
+    "test_commands": [
+      "pytest tests/"
+    ],
+    "test_files": [
+      "tests/test_generated_app.py"
+    ]
+  },
+  "generated_at": "2026-04-04T08:14:22.550582+00:00",
+  "intent_judge_pack": {
+    "evidence_collection_requirements": [
+      "stdout",
+      "stderr",
+      "api_probe_samples",
+      "basic_test_results"
+    ],
+    "judge_rubric_checklist": [
+      {
+        "description": "\u65b9\u5757\u586b\u6ee1\u4e00\u6574\u884c\u65f6\uff0c\u8be5\u884c\u5fc5\u987b\u6d88\u9664",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "53e87497e717fa6be9bb530a014e493a934cbfa479d41bf948b94324ffb3f68f",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u5f53\u65b9\u5757\u5806\u53e0\u89e6\u9876\u65f6\uff0c\u6e38\u620f\u5fc5\u987b\u7ed3\u675f",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "fdf2b8ec65f6ff436ac7a3023bff1b24f78fc3ccf09c54235ff9fb2048bc7e83",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u6bcf\u6210\u529f\u653e\u7f6e\u4e00\u4e2a\u65b9\u5757\u5fc5\u987b\u5f97\u4e00\u5206",
+        "item_id": "blocker-3",
+        "severity": "BLOCKER",
+        "sha256": "9997be42cef9a07f5ecba1abd2d5040a4bbcc933df4eb9c1decbe7fc105dc476",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u4e0d\u8981\u4f7f\u7528\u591a\u4f59\u7684\u6846\u67b6\uff0c\u4ec5\u4f7f\u7528 pygame \u548c pytest",
+        "item_id": "advisory-1",
+        "severity": "ADVISORY",
+        "sha256": "c674f2e45d40d32d7cbbef25387db6781eed795429a62911b44cf4ea0e5bde66",
+        "validation_method": "inspection"
+      }
+    ],
+    "sha256": "c0c8836cb02729ff5c1a9c69000c2f3cfe664180d77560b3de82d2ebea49c5d3"
+  },
+  "intent_version_id": "v-1",
+  "review_metadata": {
+    "change_necessity_explanation": "\u6839\u636e steward_rework_feedback \u4fee\u590d\u4e86 health_check_rules \u7684\u7ed3\u6784\u95ee\u9898\uff0c\u786e\u8ba4\u4e3a\u7a7a\u5217\u8868\u3002\u540c\u65f6\u7ec6\u5316\u4e86 judge_rubric_checklist \u4ee5\u8986\u76d6\u6240\u6709\u6210\u529f\u6807\u51c6\u3002",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "health_check_rules \u8bbe\u4e3a\u7a7a\u5217\u8868\uff0c\u56e0\u4e3a\u672c\u6a21\u5757\u4e3a\u79bb\u7ebf\u6e38\u620f\uff0c\u65e0\u7f51\u7edc\u670d\u52a1\u7aef\u70b9\u6216\u6301\u4e45\u5316\u8fde\u63a5\u9700\u8981\u5065\u5eb7\u68c0\u67e5",
+      "\u5c06\u6210\u529f\u6807\u51c6\u62c6\u5206\u4e3a\u72ec\u7acb\u7684 BLOCKER \u7ea7\u522b\u68c0\u67e5\u9879\uff0c\u786e\u4fdd\u610f\u56fe\u9a8c\u8bc1\u7684\u5b8c\u6574\u6027"
+    ],
+    "main_tradeoffs": [
+      "\u4f18\u5148\u91c7\u7528\u53ef\u6267\u884c\u6d4b\u8bd5\u548c\u663e\u5f0f rubric",
+      "\u4e0d\u5f15\u5165\u4e0d\u5fc5\u8981\u7684\u5065\u5eb7\u68c0\u67e5\u89c4\u5219\u4ee5\u907f\u514d\u8fc7\u5ea6\u8bbe\u8ba1"
+    ],
+    "new_modified_unchanged_markers": {
+      "tests": "new"
+    },
+    "recommended_review_focus": [
+      "\u8986\u76d6\u7387\u9608\u503c",
+      "rubric \u68c0\u67e5\u9879\u4e0e\u6210\u529f\u6807\u51c6\u7684\u6620\u5c04\u5b8c\u6574\u6027"
+    ],
+    "sha256": "9e4f7bfa76bc54b606e8d2ff5f62e7a64e9e88e413fcc6e1c58d2dfb573cb046"
+  },
+  "sha256": "4223825512896257fd9f3d8a652e2e44ea943250c0a2097f1ffe57defcb955c5"
+}

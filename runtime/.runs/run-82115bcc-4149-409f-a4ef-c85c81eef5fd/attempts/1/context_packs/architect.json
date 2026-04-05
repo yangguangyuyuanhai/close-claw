@@ -1,0 +1,36 @@
+{
+  "actual_token_count": 101,
+  "artifact_refs": [
+    "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+  ],
+  "compression_ratio": 0.9352,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-20T13:46:11.765223+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "intent_version": {
+      "explicit_non_goals": [
+        "distributed orchestration"
+      ],
+      "generated_at": "2026-03-20T13:46:11.567981+00:00",
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "python only",
+        "docker validation only"
+      ],
+      "sha256": "d8b4c871ac47f51d96778646e94f32cccfdbadd0cc5fcf90605dec2bbae21493",
+      "success_criteria": [
+        "tests pass"
+      ],
+      "task_goal": "Build payment service",
+      "version_source": "human_confirmed"
+    }
+  },
+  "sha256": "83113140b10f7f78b817d75d9144b4003cf0bb1ee58929c258708d4cb418a6e6",
+  "summary_blocks": [],
+  "target_agent_role": "architect",
+  "token_budget": 8192,
+  "traceback_refs": {
+    "intent_version": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+  }
+}

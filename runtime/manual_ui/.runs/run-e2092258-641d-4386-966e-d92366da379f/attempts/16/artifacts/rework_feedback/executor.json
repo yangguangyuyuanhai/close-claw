@@ -1,0 +1,55 @@
+{
+  "attempt_no": 16,
+  "change_request": "请以更小的改动面重生成实现，优先交付最小可运行核心，而不是可选润色。",
+  "diagnostics": {
+    "approval_required": true,
+    "auto_scope_reduction_applied": false,
+    "consecutive_transport_failures": 1,
+    "failure_fingerprint": null,
+    "missing_fields": [],
+    "normalization_applied": null,
+    "patch_index": null,
+    "path": null,
+    "repair_stage": true
+  },
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/14/artifacts/resolution_decision.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/15/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/16/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/16/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/16/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/16/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/16/artifacts/resolution_decision.json"
+  ],
+  "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "generated_at": "2026-04-04T13:42:23.206566+00:00",
+  "generated_by": "steward",
+  "selected_skills": [
+    {
+      "match_terms": [
+        "timeout",
+        "RemoteDisconnected",
+        "executor",
+        "transport"
+      ],
+      "problem_pattern": "Executor 在大输出或不稳定生成时遭遇模型传输失败。",
+      "resolution_pattern": "重试生成前先把实现范围收缩到最小可运行切片。",
+      "sha256": "30ca4d17305ef5bbaa710f230a2bd3ba7741ef48be01dfe0dbdf9aedbd4c2c4a",
+      "skill_type": "executor_scope_reduction",
+      "success_signals": [
+        "executor generation succeeded",
+        "implementation preflight passed"
+      ],
+      "target_roles": [
+        "executor"
+      ],
+      "title": "在传输不稳定后缩小 Executor 生成范围"
+    }
+  ],
+  "source_phase": "executor",
+  "summary": "Steward 已记录人工选择的干预方案 `retry_executor_with_narrower_scope`，目标角色为 `executor`。",
+  "target_role": "executor",
+  "token_budget_override": null
+}

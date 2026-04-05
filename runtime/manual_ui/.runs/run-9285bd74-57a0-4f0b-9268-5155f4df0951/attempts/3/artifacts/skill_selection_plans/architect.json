@@ -1,0 +1,88 @@
+{
+  "attempt_no": 3,
+  "combination_strategy": "Prefer top scored skills, diversify by skill_type, exclude retired skills, and cap the bundle at 3 items.",
+  "generated_at": "2026-04-04T11:18:41.580469+00:00",
+  "generated_by": "steward",
+  "retrieved_memories": [
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/3/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/artifacts/skill_selection_plans/executor.json",
+        "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/intent.md",
+        "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/artifacts/llm_calls/executor_context_failed.json",
+        "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-29370c84-8f0e-4209-a219-bf19753909dc-4-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.8571,
+      "sha256": "e9a004bdf147736e68bc4a1aafb95a5100f1e54b1ca07028387a93e081f27bff",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u8fd4\u5de5\u94fe\u5361\u5728\u6a21\u578b\u4f20\u8f93\u5c42\uff0c\u800c\u4e0d\u662f\u5de5\u4ef6 schema \u6821\u9a8c\u672c\u8eab\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u7ee7\u7eed\u7f29\u5c0f\u5b9e\u73b0\u8303\u56f4\u540e\u91cd\u8bd5 Executor\uff0c\u8fd8\u662f\u5148\u56de\u5230\u67b6\u6784/\u6d4b\u8bd5\u5c42\u7f29\u51cf\u4efb\u52a1\u8303\u56f4\u3002"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/3/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/4/artifacts/skill_selection_plans/executor.json",
+        "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/4/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/4/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/intent.md",
+        "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/4/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/attempts/4/artifacts/llm_calls/executor_context_failed.json",
+        "/app/runtime/manual_ui/.runs/run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8-4-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.7619,
+      "sha256": "5870a88a0979e83123f220e450ba2f7553813041fc6807ef6290dc6eab4deba7",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u8fd0\u884c\u51fa\u73b0\u4e86\u81ea\u52a8\u5316\u65e0\u6cd5\u5b89\u5168\u95ed\u73af\u7684\u8fd0\u884c\u65f6/\u9a8c\u8bc1\u5931\u8d25\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u76f4\u63a5\u4fee\u590d\u5b9e\u73b0\uff0c\u8fd8\u662f\u56de\u5230\u4e0a\u6e38\u5951\u7ea6\u91cd\u65b0\u7ea6\u675f\u8fd0\u884c\u5047\u8bbe\u3002"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7/attempts/2/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7/attempts/3/artifacts/skill_selection_plans/executor.json",
+        "/app/runtime/manual_ui/.runs/run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7/attempts/3/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7/attempts/3/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7/intent.md",
+        "/app/runtime/manual_ui/.runs/run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7/attempts/3/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7/attempts/3/artifacts/llm_calls/executor_context_failed.json",
+        "/app/runtime/manual_ui/.runs/run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7-3-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.0952,
+      "sha256": "7ca5d76c46b53d33f4163efe00f71cad80138af3dd6a2774c5cb3b5f1f53a029",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u5931\u8d25\u662f\u56e0\u4e3a AI \u4ea7\u51fa\u4e86\u4e0d\u5b8c\u6574\u6216\u4e0d\u7b26\u5408 schema \u7684\u5de5\u4ef6 payload\u3002\u8fd9\u5c5e\u4e8e\u63a7\u5236\u94fe\u5de5\u4ef6\u5f62\u72b6\u9519\u8bef\uff0c\u4e0d\u662f\u7a0b\u5e8f\u8fd0\u884c\u65f6\u7f3a\u9677\u3002"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/3/artifacts/rework_feedback/executor.json",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/contract_pack.json",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/test_pack.json",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/intent.md",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/attempts/5/artifacts/executor_generation_exception.txt",
+        "/app/runtime/manual_ui/.runs/run-ebebdfd9-22f8-492e-85da-b13416b764c9/dead_letter_snapshot.json"
+      ],
+      "linked_skill_ids": [],
+      "memory_id": "incident-run-ebebdfd9-22f8-492e-85da-b13416b764c9-5-executor",
+      "memory_type": "incident",
+      "relevance_score": 0.0952,
+      "sha256": "4b39bf95e8f977b3101b20990a97b1bfd2deb1e687eace8d019bc39aa6454fce",
+      "source_phase": "executor",
+      "summary": "\u672c\u6b21\u8fd4\u5de5\u94fe\u5361\u5728\u6a21\u578b\u4f20\u8f93\u5c42\uff0c\u800c\u4e0d\u662f\u5de5\u4ef6 schema \u6821\u9a8c\u672c\u8eab\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u7ee7\u7eed\u7f29\u5c0f\u5b9e\u73b0\u8303\u56f4\u540e\u91cd\u8bd5 Executor\uff0c\u8fd8\u662f\u5148\u56de\u5230\u67b6\u6784/\u6d4b\u8bd5\u5c42\u7f29\u51cf\u4efb\u52a1\u8303\u56f4\u3002"
+    }
+  ],
+  "run_id": "run-9285bd74-57a0-4f0b-9268-5155f4df0951",
+  "selected_skills": [],
+  "selection_basis": "Steward selected skills using current intent, role-specific relevance, governance scorecards, and long-term memory retrieval.",
+  "sha256": "7fd8d013db7f370236c468e126f63f27e5baa758fcd001cc1ab0321a4baab230",
+  "source_phase": "architect",
+  "target_role": "architect"
+}

@@ -1,0 +1,68 @@
+{
+  "api_probe_samples": [],
+  "artifact_index": {
+    "api_probe_samples": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/api_probe_samples.json",
+    "basic_test_results": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/basic_test_results.json",
+    "sandbox_manifest": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/sandbox_manifest.json",
+    "stderr_log": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/stderr.log",
+    "stdout_log": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/stdout.log",
+    "syntax_check_results": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/artifacts/syntax_check_results.json"
+  },
+  "attempt_no": 9,
+  "basic_test_results": {
+    "combined_stderr": "",
+    "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 1 item\n\ntests/test_generated_app.py F                                            [100%]\n\n=================================== FAILURES ===================================\n_________________________ test_main_returns_task_goal __________________________\n\n    def test_main_returns_task_goal() -> None:\n>       assert main() == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE       AssertionError: assert '\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210' == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE         \nE         - \u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\nE         + \u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ===============================\n",
+    "commands": [
+      {
+        "command": "pytest tests/",
+        "duration_ms": 2241,
+        "exit_code": 1,
+        "timed_out": false
+      }
+    ],
+    "passed": false,
+    "timed_out": false
+  },
+  "cache_hit": true,
+  "cold_start_ms": 78,
+  "evidence_summary": {
+    "error_fingerprints": {
+      "4aa469a4cc55": 1,
+      "5d9b4ee55e94": 1,
+      "7968eee4aef2": 1,
+      "7ba59548e130": 1
+    },
+    "exception_types": [
+      "AssertionError"
+    ],
+    "exit_codes": [
+      0
+    ],
+    "key_error_contexts": [
+      "tests/test_generated_app.py F                                            [100%]\n\n=================================== FAILURES ===================================\n_________________________ test_main_returns_task_goal __________________________",
+      "def test_main_returns_task_goal() -> None:\n>       assert main() == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE       AssertionError: assert '\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210' == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE         \nE         - \u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f",
+      "E         + \u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...",
+      "tests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ===============================",
+      "=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ==============================="
+    ],
+    "probe_failures": [],
+    "sha256": "4363652f5d317f3581d25e20ce21d7c8b1c633347ea5e048e278964b0ca673ac",
+    "stack_traces": [],
+    "startup_failures": []
+  },
+  "generated_at": "2026-04-04T13:33:48.755695+00:00",
+  "health_check_pass": false,
+  "sha256": "ef40a809c339bdd45f2b202f01a0ad3f69ad0da54e298425ee0d48aedf376d97",
+  "startup_success": true,
+  "stderr_summary": "",
+  "stdout_summary": "tests/test_generated_app.py F                                            [100%]\n\n=================================== FAILURES ===================================\n_________________________ test_main_returns_task_goal __________________________\n\ndef test_main_returns_task_goal() -> None:\n>       assert main() == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE       AssertionError: assert '\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210' == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE         \nE         - \u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\n\nE         + \u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ===============================\n\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ===============================",
+  "syntax_check_results": {
+    "checked_files": [
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/__init__.py",
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py",
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/tests/test_generated_app.py"
+    ],
+    "failures": [],
+    "passed": true
+  }
+}

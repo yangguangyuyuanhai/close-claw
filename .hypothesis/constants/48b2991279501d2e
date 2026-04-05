@@ -1,0 +1,4 @@
+# file: /work/src/close_claw/generation_layer.py
+# hypothesis_version: 6.151.10
+
+['-', '.', '.py', '; ', '[<>=!\\[]', '_', '__future__', 'attempt_index', 'attempts', 'blueprint', 'candidate_summary', 'en', 'failure_fingerprint', 'file_patch_plans', 'final_status', 'issue_count', 'issues', 'normalization_notes', 'operation', 'patch_count', 'path', 'raw_patch_payload', 'requested_max_tokens', 'src', 'src/', 'stdlib_module_names', 'test_dependencies', 'testing_strategy', 'tests', 'tests/', 'unknown', 'zh']

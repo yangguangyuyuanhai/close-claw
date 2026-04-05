@@ -1,0 +1,2 @@
+<!-- close_claw_artifact {"artifact_type": "intent_version", "payload": {"explicit_non_goals": ["distributed orchestration"], "generated_at": "2026-03-20T13:46:11.567981+00:00", "intent_version_id": "v-1", "key_constraints": ["python only", "docker validation only"], "sha256": "d8b4c871ac47f51d96778646e94f32cccfdbadd0cc5fcf90605dec2bbae21493", "success_criteria": ["tests pass"], "task_goal": "Build payment service", "version_source": "human_confirmed"}} -->
+# Build payment service

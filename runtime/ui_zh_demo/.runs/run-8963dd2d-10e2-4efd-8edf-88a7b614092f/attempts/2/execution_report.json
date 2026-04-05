@@ -1,0 +1,58 @@
+{
+  "api_probe_samples": [],
+  "artifact_index": {
+    "api_probe_samples": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/artifacts/api_probe_samples.json",
+    "basic_test_results": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/artifacts/basic_test_results.json",
+    "sandbox_manifest": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/artifacts/sandbox_manifest.json",
+    "stderr_log": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/artifacts/stderr.log",
+    "stdout_log": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/artifacts/stdout.log",
+    "syntax_check_results": "/app/runtime/ui_zh_demo/.runs/run-8963dd2d-10e2-4efd-8edf-88a7b614092f/attempts/2/artifacts/syntax_check_results.json"
+  },
+  "attempt_no": 2,
+  "basic_test_results": {
+    "combined_stderr": "",
+    "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 2 items\n\ntests/test_generated_app.py ..                                           [100%]\n\n============================== 2 passed in 1.08s ===============================\n",
+    "commands": [
+      {
+        "command": "pytest tests/",
+        "duration_ms": 2332,
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ],
+    "passed": true,
+    "timed_out": false
+  },
+  "cache_hit": false,
+  "cold_start_ms": 29,
+  "evidence_summary": {
+    "error_fingerprints": {},
+    "exception_types": [],
+    "exit_codes": [
+      0
+    ],
+    "key_error_contexts": [
+      "RAW_HEAD:\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 2 items\n\ntests/test_generated_app.py ..                                           [100%]\n\n============================== 2 passed in 1.08s ===============================\n",
+      "RAW_TAIL:\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 2 items\n\ntests/test_generated_app.py ..                                           [100%]\n\n============================== 2 passed in 1.08s ===============================\n"
+    ],
+    "probe_failures": [],
+    "sha256": "9651064f96d51dca39409a4c50ec02d5cdde0cb7329e0523ba3da250a05040dc",
+    "stack_traces": [],
+    "startup_failures": []
+  },
+  "generated_at": "2026-03-30T12:08:58.375794+00:00",
+  "health_check_pass": true,
+  "sha256": "18df17dd95c70155126a8fc544f6d98221faa732ea4223874c57876cb654cdb2",
+  "startup_success": true,
+  "stderr_summary": "",
+  "stdout_summary": "RAW_HEAD:\n\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 2 items\n\ntests/test_generated_app.py ..                                           [100%]\n\n============================== 2 passed in 1.08s ===============================\n\n\nRAW_TAIL:",
+  "syntax_check_results": {
+    "checked_files": [
+      "/app/runtime/ui_zh_demo/.sandbox_cache/environments/eef9beaff94f/workspace/src/__init__.py",
+      "/app/runtime/ui_zh_demo/.sandbox_cache/environments/eef9beaff94f/workspace/src/generated_app.py",
+      "/app/runtime/ui_zh_demo/.sandbox_cache/environments/eef9beaff94f/workspace/tests/test_generated_app.py"
+    ],
+    "failures": [],
+    "passed": true
+  }
+}

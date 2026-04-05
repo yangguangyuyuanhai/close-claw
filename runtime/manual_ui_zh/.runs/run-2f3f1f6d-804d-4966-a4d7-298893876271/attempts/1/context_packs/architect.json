@@ -1,0 +1,35 @@
+{
+  "actual_token_count": 197,
+  "artifact_refs": [
+    "/app/runtime/manual_ui_zh/.runs/run-2f3f1f6d-804d-4966-a4d7-298893876271/intent.md"
+  ],
+  "compression_ratio": 0.9752,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T12:20:15.074895+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "intent_version": {
+      "explicit_non_goals": [
+        "\u4e0d\u9664\u4e86\u8be5\u6709\u7684\u524d\u7aef\u63ed\udce7\u754c\u9762\uff0c\u4e0d\u8981\u4f7f\u7528\u591a\u4f59\u7684\u6846\u67b6\u548c\u540e\u7aef\u63a5\u53e3"
+      ],
+      "generated_at": "2026-03-30T12:20:14.862050+00:00",
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528python\u8bed\u8a00\u5b9e\u73b0\uff0c\udce4\udcb8"
+      ],
+      "sha256": "c17e0a8715755c147be2fc073478c5f9de990b78a5a586bcc3d56d51887563de",
+      "success_criteria": [
+        "\u65b9\u5757\u9632\u653e\u7f6e\u5728\u4e00\u6392\u65f6\u5019\u53ef\u4ee5\u6d88\u9664\uff0c\u6709\u524d\u7aef\u754c\u9762\uff0c\udce6\udc9c\u540e\u7aef\u94fe\udce9\u63a5\u53e3\u6b63\u5e38"
+      ],
+      "task_goal": "\u5f00\u53d1\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f",
+      "version_source": "human_confirmed"
+    }
+  },
+  "sha256": "2f0b4c74278079cbd8dbc3280f4d90e6018192b2d3daa405b94da71379e1b390",
+  "summary_blocks": [],
+  "target_agent_role": "architect",
+  "token_budget": 8192,
+  "traceback_refs": {
+    "intent_version": "/app/runtime/manual_ui_zh/.runs/run-2f3f1f6d-804d-4966-a4d7-298893876271/intent.md"
+  }
+}

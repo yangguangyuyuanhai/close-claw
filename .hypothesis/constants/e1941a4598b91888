@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/serialization.py
+# hypothesis_version: 6.151.9
+
+[',', ':', 'T', 'sha256', 'utf-8']

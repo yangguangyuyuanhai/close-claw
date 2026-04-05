@@ -1,0 +1,26 @@
+{
+  "canonical_workspace_id": "canonical-workspace",
+  "created_at": "2026-04-04T09:01:38.951896+00:00",
+  "current_attempt_no": 3,
+  "current_intent_version_id": "v-1",
+  "current_task_status": "human_intervention_required",
+  "last_dead_letter_summary": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+  "latest_successful_phase": "tester_gate",
+  "retry_budgets": {
+    "architect": 3,
+    "contract_preflight": 3,
+    "executor": 0,
+    "implementation_preflight": 3,
+    "promotion": 3,
+    "tester": 3,
+    "validator": 3
+  },
+  "run_id": "run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7",
+  "sha256": "6b8d51b223e2735abc89ce99291ae6d912551724f2b95b76f854c586c4e79ae0",
+  "total_token_consumption": {
+    "architect": 1615,
+    "executor": 22499,
+    "tester": 1841
+  },
+  "updated_at": "2026-04-04T09:06:27.695497+00:00"
+}

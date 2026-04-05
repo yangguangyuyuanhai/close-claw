@@ -1,0 +1,9 @@
+{
+  "failures": [
+    "\u672a\u58f0\u660e\u7b2c\u4e09\u65b9\u4f9d\u8d56\uff1atests/test_tetris_game.py -> pytest\u3002\u8bf7\u5148\u5728 ContractPack.dependency_requirements \u4e2d\u58f0\u660e\uff0c\u6216\u4ece\u5b9e\u73b0\u4e2d\u79fb\u9664\u3002"
+  ],
+  "generated_at": "2026-04-03T04:29:37.136377+00:00",
+  "passed": false,
+  "sha256": "2ed469cd0849c616437a9d487292d69ad0b9b3c56165e41b706388c104b6343c",
+  "warnings": []
+}

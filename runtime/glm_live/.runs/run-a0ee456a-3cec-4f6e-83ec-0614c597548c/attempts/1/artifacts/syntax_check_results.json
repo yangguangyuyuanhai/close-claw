@@ -1,0 +1,9 @@
+{
+  "checked_files": [
+    "/app/runtime/glm_live/.sandbox_cache/environments/db8910f4744e/workspace/src/__init__.py",
+    "/app/runtime/glm_live/.sandbox_cache/environments/db8910f4744e/workspace/src/hello_status_service.py",
+    "/app/runtime/glm_live/.sandbox_cache/environments/db8910f4744e/workspace/tests/test_hello_status_service.py"
+  ],
+  "failures": [],
+  "passed": true
+}

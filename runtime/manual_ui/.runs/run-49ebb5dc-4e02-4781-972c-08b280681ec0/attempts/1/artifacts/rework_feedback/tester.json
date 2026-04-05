@@ -1,0 +1,16 @@
+{
+  "attempt_no": 1,
+  "change_request": "请重新生成 `tester` 工件，并确保它完整满足持久化 schema。失败详情：Generated TestPack contains incomplete `contract_test_pack.health_check_rules` items. Each HealthCheckRule must include `name`, `check_type`, `target`, and `expectation`.",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/attempts/1/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/intent.md",
+    "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/attempts/1/artifacts/tester_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-49ebb5dc-4e02-4781-972c-08b280681ec0/attempts/1/artifacts/llm_calls/tester_context_failed.json"
+  ],
+  "failure_reason": "Generated TestPack contains incomplete `contract_test_pack.health_check_rules` items. Each HealthCheckRule must include `name`, `check_type`, `target`, and `expectation`.",
+  "generated_at": "2026-04-02T18:41:19.560451+00:00",
+  "generated_by": "steward",
+  "source_phase": "tester",
+  "summary": "Steward 回流摘要：`tester` 产出的 `tester` 工件无效。必须重新生成，原因是：Generated TestPack contains incomplete `contract_test_pack.health_check_rules` items. Each HealthCheckRule must include `name`, `check_type`, `target`, and `expectation`.",
+  "target_role": "tester"
+}

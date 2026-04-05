@@ -1,0 +1,101 @@
+{
+  "data_models": {},
+  "dependency_graph": {
+    "src.__init__": [],
+    "src.build_hello_status_service": [],
+    "tests.test_build_hello_status_service": [
+      "subprocess",
+      "sys",
+      "pathlib",
+      "src.build_hello_status_service"
+    ]
+  },
+  "directory_structure": {
+    "src": [
+      "__init__.py",
+      "build_hello_status_service.py"
+    ],
+    "tests": [
+      "test_build_hello_status_service.py"
+    ]
+  },
+  "external_interactions": [],
+  "generated_at": "2026-03-30T11:39:24.824346+00:00",
+  "generated_by": "promotion_success",
+  "interface_definitions": [
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.__init__",
+      "methods": [],
+      "sha256": "b6597eb0e0d6662c237a9693deef4a22b1c3b46cf00330cda85e213a702d1a1f"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.build_hello_status_service",
+      "methods": [
+        {
+          "name": "main"
+        }
+      ],
+      "sha256": "9bd8049fe5a2ad7a4832be10a65c4e5dd34aff344ef6bdeda3808c599e7da12e"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "tests.test_build_hello_status_service",
+      "methods": [
+        {
+          "name": "test_main_returns_task_goal"
+        },
+        {
+          "name": "test_main_returns_string"
+        },
+        {
+          "name": "test_main_is_callable"
+        },
+        {
+          "name": "test_entry_point_prints_expected_message"
+        }
+      ],
+      "sha256": "2367e37b9c5221c0195f204996c3572290f6f2ae66a4a72e42b566b2dafec37e"
+    }
+  ],
+  "module_boundaries": [
+    {
+      "dependencies": [],
+      "module_name": "src.__init__",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "c64fe53ab57bd797ca7bbc651db2462dd44cacf55100dadfd3165d7ccff6ee29"
+    },
+    {
+      "dependencies": [],
+      "module_name": "src.build_hello_status_service",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "6e51b2ce2ed7534854c6678f884c4de777b1260d5e71461793df45d57aff88d6"
+    },
+    {
+      "dependencies": [
+        "subprocess",
+        "sys",
+        "pathlib",
+        "src.build_hello_status_service"
+      ],
+      "module_name": "tests.test_build_hello_status_service",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "eece21aacb157d2b83f2052cb941679d4094af7b92d03c6a7466997ad80ec77d"
+    }
+  ],
+  "sha256": "a6af9149beeedbfd7ea44669dbc8443f33b3de276bc81c884324195645084286",
+  "snapshot_version": "v-1"
+}

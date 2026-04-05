@@ -1,0 +1,54 @@
+{
+  "advisory_flags": [],
+  "attempt_no": 1,
+  "blocker_failures": [],
+  "checklist_results": [
+    {
+      "evidence_refs": [
+        "contract_test_results_summary"
+      ],
+      "item_id": "blocker-1",
+      "passed": true,
+      "reasoning": "Pytest execution confirmed 4 passed in 1.07s with exit code 0.",
+      "severity": "BLOCKER",
+      "sha256": "e058854c9dd5685d67161379237e3bd5d251cb987a435d886d9187b3623ee3f8"
+    },
+    {
+      "evidence_refs": [
+        "contract_test_results_summary",
+        "intent_version_summary"
+      ],
+      "item_id": "blocker-2",
+      "passed": true,
+      "reasoning": "Test suite execution passed, validating the entry point message output.",
+      "severity": "BLOCKER",
+      "sha256": "efe6474d8a5abf3edf1f09748b9be53ecbb97954c068534d13dcc61f290b0272"
+    },
+    {
+      "evidence_refs": [
+        "intent_version_summary"
+      ],
+      "item_id": "advisory-1",
+      "passed": true,
+      "reasoning": "No network integrations indicated in test execution or error logs; explicit non-goal respected.",
+      "severity": "ADVISORY",
+      "sha256": "3c3c73c08e5a738365e49bb99c28b8e83203f27c114fdba0195422eebe2b5186"
+    }
+  ],
+  "conflict_detected": false,
+  "consistency_check_status": "consistent",
+  "evidence_refs": [
+    "contract_test_results_summary",
+    "evidence_summary",
+    "intent_version_summary"
+  ],
+  "failure_attribution": null,
+  "generated_at": "2026-03-30T11:39:24.193643+00:00",
+  "intent_version_id": "v-1",
+  "judge_abstained": false,
+  "judge_confidence": 1.0,
+  "machine_gate_pass": true,
+  "route_target": null,
+  "sha256": "57f8ae7e0e741ba835f37d7677f08268c09f9a61dee75edfd026143e3f85ce81",
+  "suggested_rework": "none"
+}

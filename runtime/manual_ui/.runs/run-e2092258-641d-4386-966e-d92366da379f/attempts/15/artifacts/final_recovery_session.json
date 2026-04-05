@@ -1,0 +1,24 @@
+{
+  "attempt_no": 15,
+  "command_history": [
+    "\u7b80\u5355\u63cf\u8ff0\u4e00\u4e0b\u8fd9\u6b21\u751f\u6210\u9047\u5230\u4e86\u4ec0\u4e48\u95ee\u9898\uff0c\u4ee5\u53ca\u4f60\u7684\u89e3\u51b3\u65b9\u6cd5",
+    "/approve approved from full-screen tui"
+  ],
+  "created_at": "2026-04-04T13:41:03.566950+00:00",
+  "last_agent_response_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/15/artifacts/final_recovery.answer.txt",
+  "question_answer_log": [
+    {
+      "answer": "\u5f53\u524d\u95ee\u9898\uff1aExecutor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.\n\u505c\u6b62\u539f\u56e0\uff1a\u7cfb\u7edf\u68c0\u6d4b\u5230\u6062\u590d\u94fe\u8def\u5f00\u59cb\u91cd\u590d\u5faa\u73af\uff0c\u56e0\u6b64\u5728\u518d\u6b21\u91cd\u653e\u524d\u505c\u6b62\u3002\n\u5efa\u8bae\u8def\u7531\uff1aexecutor\n\u5efa\u8bae\u53d8\u66f4\u8bf7\u6c42\uff1a\u8bf7\u53ea\u91cd\u751f\u6210\u5f62\u72b6\u4e0d\u5408\u6cd5\u7684\u5de5\u4ef6 payload \u5207\u7247\uff0c\u5fc5\u987b\u8865\u9f50\u6240\u6709 schema \u5fc5\u586b\u5b57\u6bb5\uff0c\u4e0d\u8981\u6269\u5927\u5b9e\u73b0\u8303\u56f4\u3002",
+      "question": "\u7b80\u5355\u63cf\u8ff0\u4e00\u4e0b\u8fd9\u6b21\u751f\u6210\u9047\u5230\u4e86\u4ec0\u4e48\u95ee\u9898\uff0c\u4ee5\u53ca\u4f60\u7684\u89e3\u51b3\u65b9\u6cd5",
+      "sha256": "00ea6cabe6b6be9963c2b9749efa9f7cb26e3a8d51067f1fa496d520e7ad6fbb",
+      "timestamp": "2026-04-04T13:42:12.242417+00:00"
+    }
+  ],
+  "report_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/15/artifacts/final_recovery_report.json",
+  "resolved_by": "human",
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "sha256": "cf640a8850279670748e7ed0f3d5dc2c800087e55477baae5bf3ca96fc109624",
+  "status": "approved",
+  "supported_commands": [],
+  "updated_at": "2026-04-04T13:42:20.857041+00:00"
+}

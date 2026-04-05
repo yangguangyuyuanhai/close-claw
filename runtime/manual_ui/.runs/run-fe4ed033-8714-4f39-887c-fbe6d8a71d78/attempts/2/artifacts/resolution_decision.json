@@ -1,0 +1,16 @@
+{
+  "carry_skill_forward": true,
+  "change_request": "\u8bf7\u628a\u5951\u7ea6\u4fee\u8ba2\u4e3a\u66f4\u5c0f\u7684\u4ea4\u4ed8\u5207\u7247\uff0c\u786e\u4fdd\u4e0b\u6e38\u5b9e\u73b0\u751f\u6210\u4fdd\u6301\u7a33\u5b9a\u3002",
+  "next_attempt_no": 3,
+  "option_id": "reduce_scope_via_architect",
+  "review_notes": "selected from interactive TUI",
+  "route_target": "architect",
+  "run_id": "run-fe4ed033-8714-4f39-887c-fbe6d8a71d78",
+  "selected_at": "2026-04-04T11:28:50.995442+00:00",
+  "selected_by": "human_operator",
+  "sha256": "2a7f2a202f565aaaff8114d1971aa6fb95f5aa3d866c17ef6140f0f6caecfbde",
+  "skill_seed": null,
+  "source_attempt_no": 2,
+  "source_phase": "executor",
+  "validator_feedback_ref": null
+}

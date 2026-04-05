@@ -1,0 +1,13 @@
+{
+  "attempt_no": 2,
+  "combination_strategy": "Prefer top scored skills, diversify by skill_type, exclude retired skills, and cap the bundle at 3 items.",
+  "generated_at": "2026-04-04T11:26:09.389531+00:00",
+  "generated_by": "steward",
+  "retrieved_memories": [],
+  "run_id": "run-fe4ed033-8714-4f39-887c-fbe6d8a71d78",
+  "selected_skills": [],
+  "selection_basis": "Steward selected skills using current intent, role-specific relevance, governance scorecards, and long-term memory retrieval.",
+  "sha256": "b9fbcd5087e382ec6e7d65ed89bceba971f776633959ec4d8c0112c8cccb89c5",
+  "source_phase": "tester",
+  "target_role": "tester"
+}

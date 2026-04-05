@@ -1,0 +1,58 @@
+{
+  "api_probe_samples": [],
+  "artifact_index": {
+    "api_probe_samples": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/artifacts/api_probe_samples.json",
+    "basic_test_results": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/artifacts/basic_test_results.json",
+    "sandbox_manifest": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/artifacts/sandbox_manifest.json",
+    "stderr_log": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/artifacts/stderr.log",
+    "stdout_log": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/artifacts/stdout.log",
+    "syntax_check_results": "/app/runtime/ui_demo_plus/.runs/run-76014e65-5e0a-4bc6-af60-878341852423/attempts/1/artifacts/syntax_check_results.json"
+  },
+  "attempt_no": 1,
+  "basic_test_results": {
+    "combined_stderr": "",
+    "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_build_dashboard_status_service.py .                           [100%]\n\n============================== 1 passed in 0.98s ===============================\n",
+    "commands": [
+      {
+        "command": "pytest tests/",
+        "duration_ms": 2175,
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ],
+    "passed": true,
+    "timed_out": false
+  },
+  "cache_hit": false,
+  "cold_start_ms": 33,
+  "evidence_summary": {
+    "error_fingerprints": {},
+    "exception_types": [],
+    "exit_codes": [
+      0
+    ],
+    "key_error_contexts": [
+      "RAW_HEAD:Build dashboard status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_build_dashboard_status_service.py .                           [100%]\n\n============================== 1 passed in 0.98s ===============================\n",
+      "RAW_TAIL:Build dashboard status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_build_dashboard_status_service.py .                           [100%]\n\n============================== 1 passed in 0.98s ===============================\n"
+    ],
+    "probe_failures": [],
+    "sha256": "97691cb7cef2bd622b7cf9a49ea1acb0df3a9c301c1183c4d1149742556ee5f9",
+    "stack_traces": [],
+    "startup_failures": []
+  },
+  "generated_at": "2026-03-30T11:50:51.287292+00:00",
+  "health_check_pass": true,
+  "sha256": "0daf782d8710de814389abf887790dee3b79c66ac10338155caee161232d2f53",
+  "startup_success": true,
+  "stderr_summary": "",
+  "stdout_summary": "RAW_HEAD:\nBuild dashboard status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 1 item\n\ntests/test_build_dashboard_status_service.py .                           [100%]\n\n============================== 1 passed in 0.98s ===============================\n\n\nRAW_TAIL:",
+  "syntax_check_results": {
+    "checked_files": [
+      "/app/runtime/ui_demo_plus/.sandbox_cache/environments/090dc658b0a2/workspace/src/__init__.py",
+      "/app/runtime/ui_demo_plus/.sandbox_cache/environments/090dc658b0a2/workspace/src/build_dashboard_status_service.py",
+      "/app/runtime/ui_demo_plus/.sandbox_cache/environments/090dc658b0a2/workspace/tests/test_build_dashboard_status_service.py"
+    ],
+    "failures": [],
+    "passed": true
+  }
+}

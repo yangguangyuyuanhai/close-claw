@@ -1,0 +1,4 @@
+# file: /work/src/close_claw/patch_layer.py
+# hypothesis_version: 6.151.10
+
+['"', ', ', '-', '/', '\\', 'add', 'append_after', 'append_after 锚点未找到', 'container_depth', 'delete', 'detail', 'escape_next', 'find_replace', 'in_string', 'kind', 'missing_fields', 'new_snippet', 'object_started', 'op', 'operation', 'partial_buffer', 'patch_id', 'patch_index', 'patch_type', 'patches', 'path', 'prepend_before', 'prepend_before 锚点未找到', 'rationale', 'remove', 'replace', 'replace_all', 'replace_entire', 'target_snippet', 'target_snippet 不能为空', 'unknown_patch', 'utf-8', 'value', 'zh', '{', '{[', '}]', '~', '~0', '~1']

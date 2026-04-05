@@ -1,0 +1,94 @@
+{
+  "detail": "expected an object, received int",
+  "failure_fingerprint": "b6e76c9542517f90",
+  "missing_fields": [
+    "patches"
+  ],
+  "normalization_applied": false,
+  "normalization_notes": [],
+  "normalized_payload": {
+    "": "n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u7c7b\u3002\"\"\"\n    \n    def __init__(self",
+    "1)": "n            self.current_piece.y += 1\n            return True\n        \n        self._lock_piece()\n        self._clear_lines()\n        self.spawn_piece()\n        return False\n    \n    def rotate_piece(self) -> bool:\n        \"\"\"\u65cb\u8f6c\u5f53\u524d\u65b9\u5757\u3002\"\"\"\n        if not self.current_piece or self.game_over:\n            return False\n        \n        rotated_shape = self.current_piece.rotate()\n        old_shape = self.current_piece.shape\n        self.current_piece.shape = rotated_shape\n        \n        if self._can_place(self.current_piece",
+    "bool": "n        \"\"\"\u68c0\u67e5\u6e38\u620f\u662f\u5426\u7ed3\u675f\u3002\"\"\"\n        return self.game_over\n    \n    def get_board(self) -> List[List[int]]:\n        \"\"\"\u83b7\u53d6\u5f53\u524d\u6e38\u620f\u677f\u72b6\u6001\u3002\"\"\"\n        return [row[:] for row in self.board]\n    \n    def get_score(self) -> int:\n        \"\"\"\u83b7\u53d6\u5f53\u524d\u5206\u6570\u3002\"\"\"\n        return self.score\n\n\ndef main() -> str:\n    \"\"\"\u6e38\u620f\u5165\u53e3\u51fd\u6570",
+    "enumerate(piece.shape)": "n            for col_idx",
+    "enumerate(row)": "n                if cell:\n                    board_y = self.current_piece.y + row_idx\n                    board_x = self.current_piece.x + col_idx\n                    if 0 <= board_y < BOARD_HEIGHT and 0 <= board_x < BOARD_WIDTH:\n                        self.board[board_y][board_x] = 1\n    \n    def _clear_lines(self) -> int:\n        \"\"\"\u6d88\u9664\u5df2\u586b\u6ee1\u7684\u884c\u5e76\u8fd4\u56de\u6d88\u9664\u7684\u884c\u6570\u3002\"\"\"\n        lines_cleared = 0\n        new_board = []\n        \n        for row in self.board:\n            if not all(row):\n                new_board.append(row)\n            else:\n                lines_cleared += 1\n        \n        while len(new_board) < BOARD_HEIGHT:\n            new_board.insert(0",
+    "enumerate(self.current_piece.shape)": "n            for col_idx",
+    "final_assertions": [
+      "Keep implementation minimal and aligned with the approved contract.",
+      "Only import third-party runtime packages declared in dependency_requirements."
+    ],
+    "operation": "add",
+    "patches": [
+      {
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5b9e\u73b0\u6a21\u5757\u3002\n\n\u4f7f\u7528 Python \u6807\u51c6\u5e93\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91\u3002\n\"\"\"\n\nimport random\nimport sys\nfrom collections import namedtuple\nfrom typing import List",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "rationale": "Patch protocol normalized `src/generated_app.py` using `replace_entire` to satisfy `Implementation entrypoint or supporting source module.` without broadening the approved implementation scope.",
+        "replace_all": false,
+        "target_snippet": ""
+      },
+      1,
+      1,
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/generated_app.py",
+    "piece": "Tetromino",
+    "piece.y)": "n            self.current_piece = piece\n            return True\n        self.game_over = True\n        return False\n    \n    def _can_place(self",
+    "purpose": "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91\uff0c\u5305\u62ec\u65b9\u5757\u751f\u6210\u3001\u79fb\u52a8\u3001\u65cb\u8f6c\u3001\u6d88\u884c\u548c\u6e38\u620f\u7ed3\u675f\u5224\u65ad\u3002",
+    "self.current_piece.y)": "n            return True\n        \n        self.current_piece.shape = old_shape\n        return False\n    \n    def _lock_piece(self) -> None:\n        \"\"\"\u5c06\u5f53\u524d\u65b9\u5757\u56fa\u5b9a\u5230\u6e38\u620f\u677f\u4e0a\u3002\"\"\"\n        if not self.current_piece:\n            return\n        \n        for row_idx",
+    "shape": "Optional[List[List[int]]] = None):\n        self.shape = shape if shape else random.choice(SHAPES)\n        self.x = BOARD_WIDTH // 2 - len(self.shape[0]) // 2\n        self.y = 0\n    \n    def rotate(self) -> List[List[int]]:\n        \"\"\"\u8fd4\u56de\u65cb\u8f6c\u540e\u7684\u5f62\u72b6\u3002\"\"\"\n        rows = len(self.shape)\n        cols = len(self.shape[0])\n        return [[self.shape[rows - 1 - j][i] for j in range(rows)] for i in range(cols)]\n\n\nclass TetrisGame:\n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7c7b\u3002\"\"\"\n    \n    def __init__(self):\n        self.board = [[0] * BOARD_WIDTH for _ in range(BOARD_HEIGHT)]\n        self.current_piece: Optional[Tetromino] = None\n        self.game_over = False\n        self.score = 0\n        self.spawn_piece()\n    \n    def spawn_piece(self) -> bool:\n        \"\"\"\u751f\u6210\u65b0\u65b9\u5757\uff0c\u5982\u679c\u65e0\u6cd5\u751f\u6210\u5219\u6e38\u620f\u7ed3\u675f\u3002\"\"\"\n        piece = Tetromino()\n        if self._can_place(piece",
+    "x": "int",
+    "y": "int) -> bool:\n        \"\"\"\u68c0\u67e5\u65b9\u5757\u662f\u5426\u53ef\u4ee5\u653e\u7f6e\u5728\u6307\u5b9a\u4f4d\u7f6e\u3002\"\"\"\n        for row_idx"
+  },
+  "patch_index": 1,
+  "path": "src/generated_app.py",
+  "raw_payload": {
+    "": "n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u7c7b\u3002\"\"\"\n    \n    def __init__(self",
+    "1)": "n            self.current_piece.y += 1\n            return True\n        \n        self._lock_piece()\n        self._clear_lines()\n        self.spawn_piece()\n        return False\n    \n    def rotate_piece(self) -> bool:\n        \"\"\"\u65cb\u8f6c\u5f53\u524d\u65b9\u5757\u3002\"\"\"\n        if not self.current_piece or self.game_over:\n            return False\n        \n        rotated_shape = self.current_piece.rotate()\n        old_shape = self.current_piece.shape\n        self.current_piece.shape = rotated_shape\n        \n        if self._can_place(self.current_piece",
+    "bool": "n        \"\"\"\u68c0\u67e5\u6e38\u620f\u662f\u5426\u7ed3\u675f\u3002\"\"\"\n        return self.game_over\n    \n    def get_board(self) -> List[List[int]]:\n        \"\"\"\u83b7\u53d6\u5f53\u524d\u6e38\u620f\u677f\u72b6\u6001\u3002\"\"\"\n        return [row[:] for row in self.board]\n    \n    def get_score(self) -> int:\n        \"\"\"\u83b7\u53d6\u5f53\u524d\u5206\u6570\u3002\"\"\"\n        return self.score\n\n\ndef main() -> str:\n    \"\"\"\u6e38\u620f\u5165\u53e3\u51fd\u6570",
+    "enumerate(piece.shape)": "n            for col_idx",
+    "enumerate(row)": "n                if cell:\n                    board_y = self.current_piece.y + row_idx\n                    board_x = self.current_piece.x + col_idx\n                    if 0 <= board_y < BOARD_HEIGHT and 0 <= board_x < BOARD_WIDTH:\n                        self.board[board_y][board_x] = 1\n    \n    def _clear_lines(self) -> int:\n        \"\"\"\u6d88\u9664\u5df2\u586b\u6ee1\u7684\u884c\u5e76\u8fd4\u56de\u6d88\u9664\u7684\u884c\u6570\u3002\"\"\"\n        lines_cleared = 0\n        new_board = []\n        \n        for row in self.board:\n            if not all(row):\n                new_board.append(row)\n            else:\n                lines_cleared += 1\n        \n        while len(new_board) < BOARD_HEIGHT:\n            new_board.insert(0",
+    "enumerate(self.current_piece.shape)": "n            for col_idx",
+    "operation": "add",
+    "patches": [
+      {
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5b9e\u73b0\u6a21\u5757\u3002\n\n\u4f7f\u7528 Python \u6807\u51c6\u5e93\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91\u3002\n\"\"\"\n\nimport random\nimport sys\nfrom collections import namedtuple\nfrom typing import List",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "target_snippet": ""
+      },
+      1,
+      1,
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/generated_app.py",
+    "piece": "Tetromino",
+    "piece.y)": "n            self.current_piece = piece\n            return True\n        self.game_over = True\n        return False\n    \n    def _can_place(self",
+    "purpose": "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91\uff0c\u5305\u62ec\u65b9\u5757\u751f\u6210\u3001\u79fb\u52a8\u3001\u65cb\u8f6c\u3001\u6d88\u884c\u548c\u6e38\u620f\u7ed3\u675f\u5224\u65ad\u3002",
+    "self.current_piece.y)": "n            return True\n        \n        self.current_piece.shape = old_shape\n        return False\n    \n    def _lock_piece(self) -> None:\n        \"\"\"\u5c06\u5f53\u524d\u65b9\u5757\u56fa\u5b9a\u5230\u6e38\u620f\u677f\u4e0a\u3002\"\"\"\n        if not self.current_piece:\n            return\n        \n        for row_idx",
+    "shape": "Optional[List[List[int]]] = None):\n        self.shape = shape if shape else random.choice(SHAPES)\n        self.x = BOARD_WIDTH // 2 - len(self.shape[0]) // 2\n        self.y = 0\n    \n    def rotate(self) -> List[List[int]]:\n        \"\"\"\u8fd4\u56de\u65cb\u8f6c\u540e\u7684\u5f62\u72b6\u3002\"\"\"\n        rows = len(self.shape)\n        cols = len(self.shape[0])\n        return [[self.shape[rows - 1 - j][i] for j in range(rows)] for i in range(cols)]\n\n\nclass TetrisGame:\n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7c7b\u3002\"\"\"\n    \n    def __init__(self):\n        self.board = [[0] * BOARD_WIDTH for _ in range(BOARD_HEIGHT)]\n        self.current_piece: Optional[Tetromino] = None\n        self.game_over = False\n        self.score = 0\n        self.spawn_piece()\n    \n    def spawn_piece(self) -> bool:\n        \"\"\"\u751f\u6210\u65b0\u65b9\u5757\uff0c\u5982\u679c\u65e0\u6cd5\u751f\u6210\u5219\u6e38\u620f\u7ed3\u675f\u3002\"\"\"\n        piece = Tetromino()\n        if self._can_place(piece",
+    "x": "int",
+    "y": "int) -> bool:\n        \"\"\"\u68c0\u67e5\u65b9\u5757\u662f\u5426\u53ef\u4ee5\u653e\u7f6e\u5728\u6307\u5b9a\u4f4d\u7f6e\u3002\"\"\"\n        for row_idx"
+  },
+  "shape_failure_repeat": true
+}

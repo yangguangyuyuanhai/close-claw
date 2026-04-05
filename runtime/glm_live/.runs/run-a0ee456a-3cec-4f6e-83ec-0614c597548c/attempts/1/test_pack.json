@@ -1,0 +1,73 @@
+{
+  "contract_test_pack": {
+    "expected_coverage": 0.8,
+    "health_check_rules": [],
+    "sha256": "dd4a9789fc17b3d424db8db0ea717d43887c89c01e3c61fcbbfe662382121731",
+    "test_commands": [
+      "pytest tests/"
+    ],
+    "test_files": [
+      "tests/test_hello_status_service.py"
+    ]
+  },
+  "generated_at": "2026-03-30T11:22:54.568243+00:00",
+  "intent_judge_pack": {
+    "evidence_collection_requirements": [
+      "stdout",
+      "stderr",
+      "api_probe_samples",
+      "basic_test_results"
+    ],
+    "judge_rubric_checklist": [
+      {
+        "description": "tests pass",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "28e1cd6d858ad282643e78cbaa1ab9173ffa504e876f1dbbcc37077833aa2c2f",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "entry point prints the expected message",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "af46487f5c5ca129522fb329d241e6a66bc81cefd38ce8c8c900f9ae958d4d4f",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "network integrations",
+        "item_id": "advisory-1",
+        "severity": "ADVISORY",
+        "sha256": "4b461c68d130a5410cf7319499e99833adf0eaeb3649c3e9919ede8b606572ad",
+        "validation_method": "inspection"
+      }
+    ],
+    "sha256": "c6c11170d1a622590967eaddb1429fdf57749229783ffc4b7b02e9f0d3b33612"
+  },
+  "intent_version_id": "v-1",
+  "review_metadata": {
+    "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "Use the contract test command from testing_strategy",
+      "Favor intent-driven boundary `build_hello_status_service`"
+    ],
+    "main_tradeoffs": [
+      "Bias toward executable tests and explicit rubrics",
+      "Prefer minimal change unless intent conflicts with current architecture"
+    ],
+    "new_modified_unchanged_markers": {
+      "build_hello_status_service": "modified",
+      "tests": "new"
+    },
+    "recommended_review_focus": [
+      "coverage threshold",
+      "rubric severities",
+      "probe targets",
+      "API path",
+      "data mapping",
+      "mock boundaries"
+    ],
+    "sha256": "c33b5dfbc2b061967e8f4063a95c0e9748196b6b0760c4ba09482ff8cf983efb"
+  },
+  "sha256": "d70fcb2fa018be7a8dcb1a3fd1b0fd2685e145937cbcdc867cd2ffa7fedf3a88"
+}

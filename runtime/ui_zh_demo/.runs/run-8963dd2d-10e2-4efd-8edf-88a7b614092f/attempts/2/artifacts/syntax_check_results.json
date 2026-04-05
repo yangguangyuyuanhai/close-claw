@@ -1,0 +1,9 @@
+{
+  "checked_files": [
+    "/app/runtime/ui_zh_demo/.sandbox_cache/environments/eef9beaff94f/workspace/src/__init__.py",
+    "/app/runtime/ui_zh_demo/.sandbox_cache/environments/eef9beaff94f/workspace/src/generated_app.py",
+    "/app/runtime/ui_zh_demo/.sandbox_cache/environments/eef9beaff94f/workspace/tests/test_generated_app.py"
+  ],
+  "failures": [],
+  "passed": true
+}

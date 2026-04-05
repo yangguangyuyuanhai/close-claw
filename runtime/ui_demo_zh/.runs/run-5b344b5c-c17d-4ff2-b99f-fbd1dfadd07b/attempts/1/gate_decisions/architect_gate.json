@@ -1,0 +1,12 @@
+{
+  "approved_artifact_ref": "/app/runtime/ui_demo_zh/.runs/run-5b344b5c-c17d-4ff2-b99f-fbd1dfadd07b/attempts/1/contract_pack.json",
+  "attempt_no": 1,
+  "decided_at": "2026-03-30T12:13:42.357282+00:00",
+  "decision": "approve_as_is",
+  "gate_name": "architect_gate",
+  "input_artifact_ref": "/app/runtime/ui_demo_zh/.runs/run-5b344b5c-c17d-4ff2-b99f-fbd1dfadd07b/attempts/1/contract_pack.generated.json",
+  "review_notes": "architect approved",
+  "reviewed_by": "human",
+  "route_target": "tester",
+  "sha256": "19ffb8e5529fe8a0d1fdbe51a4efac92071f8ca43cb07ef00c5bdee206312e69"
+}

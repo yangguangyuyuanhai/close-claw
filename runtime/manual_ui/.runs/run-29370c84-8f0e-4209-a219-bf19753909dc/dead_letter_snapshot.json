@@ -1,0 +1,99 @@
+{
+  "attempt_no": 4,
+  "created_at": "2026-04-04T10:17:55.066119+00:00",
+  "current_phase": "executor",
+  "failure_fingerprint": null,
+  "intent_version_id": "v-1",
+  "key_log_summary": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "last_failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "loop_trace": [
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.",
+      "phase": "tester_skill_outcome",
+      "sha256": "2ad8f6ffaa32e82020803e3a6b55d856f9eca3cc95376cc6b9902bd672bb2669",
+      "timestamp": "2026-04-04T10:15:25.535910+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.",
+      "phase": "tester_rework_feedback",
+      "sha256": "4cacbdb97978ac54d01f4bd6adff106e28eb206d17e67cbcc34dc8810dfada74",
+      "timestamp": "2026-04-04T10:15:25.570319+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.",
+      "phase": "tester",
+      "sha256": "aafcac218256dd1aec524ac98ba2a47c5db0c6122dd06aa4219e9f715db74163",
+      "timestamp": "2026-04-04T10:15:25.593986+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_skill_outcome",
+      "sha256": "599e6b2d4fd8ee8c32fafac18a485efe71d699e8a2a8073945f51f2716467606",
+      "timestamp": "2026-04-04T10:16:42.410363+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_rework_feedback",
+      "sha256": "0da2a9c647a09b45bcfb6f7bbbd0c8c7272d42fda227d18856a7f591f262ed9c",
+      "timestamp": "2026-04-04T10:16:42.432072+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor",
+      "sha256": "4b1a427b38cee29ad3e9c407db3c7a80c7890c88f6ec4623ea43973fe90c5042",
+      "timestamp": "2026-04-04T10:16:42.446707+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_skill_outcome",
+      "sha256": "3af896458f7fa5a83da5d8dd26b759bff613691e173b6403a12b36d63e12e23e",
+      "timestamp": "2026-04-04T10:17:17.978312+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_rework_feedback",
+      "sha256": "a33cc9799cc6a0554218286a4523081ad21ebdc3a09ac03c099e2c85d3017394",
+      "timestamp": "2026-04-04T10:17:18.006383+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor",
+      "sha256": "907ad0312fcf65c575bdd341eb795788c2d9736bee87b61f0de078120b85a187",
+      "timestamp": "2026-04-04T10:17:18.017810+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor_skill_outcome",
+      "sha256": "924a1684d014e3fe4fda41a8cf2a129e7480618440111b2d794d78ee0bc566f3",
+      "timestamp": "2026-04-04T10:17:54.985945+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor_rework_feedback",
+      "sha256": "6bb8a3977d8bd516d7282cbd7119815283ed96880a7ba2abb941d79b5f65bc55",
+      "timestamp": "2026-04-04T10:17:55.008199+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor",
+      "sha256": "95b925adccac62b94cb8cd4f8dabf53419b97caf2bd8498120e4baba6300da20",
+      "timestamp": "2026-04-04T10:17:55.022424+00:00"
+    }
+  ],
+  "recommended_intervention_point": "executor",
+  "retry_count": 12,
+  "run_id": "run-29370c84-8f0e-4209-a219-bf19753909dc",
+  "sha256": "d0e1942ddb34fe8e135974d7de6b11d037f842795b77c3216d2726698dd7af96"
+}

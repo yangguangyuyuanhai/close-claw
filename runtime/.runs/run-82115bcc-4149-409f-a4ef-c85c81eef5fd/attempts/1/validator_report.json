@@ -1,0 +1,47 @@
+{
+  "advisory_flags": [],
+  "attempt_no": 1,
+  "blocker_failures": [],
+  "checklist_results": [
+    {
+      "evidence_refs": [
+        "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/execution_report.json",
+        "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/test_pack.json",
+        "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+      ],
+      "item_id": "blocker-1",
+      "passed": true,
+      "reasoning": "Evidence matches the rubric item.",
+      "severity": "BLOCKER",
+      "sha256": "1e00e757b578797a210e1da9b4bb06262b17a83a3f9341fe8a3dbac58a4c8e00"
+    },
+    {
+      "evidence_refs": [
+        "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/execution_report.json",
+        "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/test_pack.json",
+        "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+      ],
+      "item_id": "advisory-1",
+      "passed": true,
+      "reasoning": "Evidence matches the rubric item.",
+      "severity": "ADVISORY",
+      "sha256": "515537fdf93449aa4da7021aea0b883f0d47ceb8ca99c8cdafbee19b2233e0cd"
+    }
+  ],
+  "conflict_detected": false,
+  "consistency_check_status": "consistent",
+  "evidence_refs": [
+    "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/execution_report.json",
+    "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/attempts/1/test_pack.json",
+    "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/intent.md"
+  ],
+  "failure_attribution": null,
+  "generated_at": "2026-03-20T13:46:15.252180+00:00",
+  "intent_version_id": "v-1",
+  "judge_abstained": false,
+  "judge_confidence": 0.95,
+  "machine_gate_pass": true,
+  "route_target": null,
+  "sha256": "aef854756d59eca92fa46d92ab404b6d10ec721bd65607a224f6dd0eef5fc607",
+  "suggested_rework": "none"
+}

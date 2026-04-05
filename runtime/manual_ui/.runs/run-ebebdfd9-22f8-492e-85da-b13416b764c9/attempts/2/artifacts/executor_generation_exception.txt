@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/app/src/close_claw/pipeline.py", line 668, in _run_executor_flow
+    merge_candidate = self.executor.generate_implementation(context_pack)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 887, in generate_implementation
+    return self._generate_implementation_with_backend(context_pack, baseline, validator_feedback=None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 990, in _generate_implementation_with_backend
+    return from_dict(MergeCandidate, merged_payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 123, in from_dict
+    kwargs[field_info.name] = _convert_value(
+                              ^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 86, in _convert_value
+    return [_convert_value(inner_type, item) for item in value]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 111, in _convert_value
+    return from_dict(expected_type, value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 127, in from_dict
+    return cls(**kwargs)
+           ^^^^^^^^^^^^^
+TypeError: ChangedFile.__init__() missing 2 required positional arguments: 'path' and 'operation'

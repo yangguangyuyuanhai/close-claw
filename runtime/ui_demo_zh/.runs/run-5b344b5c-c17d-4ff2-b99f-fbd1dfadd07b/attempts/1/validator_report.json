@@ -1,0 +1,53 @@
+{
+  "advisory_flags": [],
+  "attempt_no": 1,
+  "blocker_failures": [],
+  "checklist_results": [
+    {
+      "evidence_refs": [
+        "contract_test_results_summary"
+      ],
+      "item_id": "blocker-1",
+      "passed": true,
+      "reasoning": "Pytest execution confirmed: 1 passed in 0.97s with exit code 0. No errors detected in stderr.",
+      "severity": "BLOCKER",
+      "sha256": "68152dd3dfe0c3d26c111c58f3bb0c0759dba3583aa9bac80101d55908b566ba"
+    },
+    {
+      "evidence_refs": [
+        "stdout_summary"
+      ],
+      "item_id": "blocker-2",
+      "passed": true,
+      "reasoning": "Standard output contains the expected message 'Build dashboard status service' matching the task goal.",
+      "severity": "BLOCKER",
+      "sha256": "c03a77f62d0b0e13f568f04faa43324e53ec6536d48ae50cdfa6d74c98a63bf6"
+    },
+    {
+      "evidence_refs": [
+        "intent_version_summary"
+      ],
+      "item_id": "advisory-1",
+      "passed": true,
+      "reasoning": "Explicit non-goal 'network integrations' was respected; no network integration errors or stack traces found in evidence.",
+      "severity": "ADVISORY",
+      "sha256": "fbf4f3b8744e9e3f13babc51f9b164ed4a8866dd639e6c45e2f4bef57771eafa"
+    }
+  ],
+  "conflict_detected": false,
+  "consistency_check_status": "consistent",
+  "evidence_refs": [
+    "contract_test_results_summary",
+    "evidence_summary",
+    "intent_version_summary"
+  ],
+  "failure_attribution": null,
+  "generated_at": "2026-03-30T12:14:16.467288+00:00",
+  "intent_version_id": "v-1",
+  "judge_abstained": false,
+  "judge_confidence": 1.0,
+  "machine_gate_pass": true,
+  "route_target": null,
+  "sha256": "50fc4c7a412972fae47bdfc2dfe4bad017c10fb70ea8a0239ee0e148e1d604c3",
+  "suggested_rework": "none"
+}

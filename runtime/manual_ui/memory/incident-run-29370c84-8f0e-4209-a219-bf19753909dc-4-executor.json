@@ -1,0 +1,49 @@
+{
+  "created_at": "2026-04-04T10:17:55.122076+00:00",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/3/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/intent.md",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/4/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/dead_letter_snapshot.json"
+  ],
+  "keywords": [
+    "1010",
+    "_ssl",
+    "architect",
+    "backend",
+    "connection",
+    "eof",
+    "error",
+    "executor",
+    "failed",
+    "glm",
+    "in",
+    "occurred",
+    "of",
+    "protocol",
+    "schema",
+    "ssl",
+    "unexpected_eof_while_reading",
+    "urlopen",
+    "violation"
+  ],
+  "linked_skill_ids": [],
+  "memory_id": "incident-run-29370c84-8f0e-4209-a219-bf19753909dc-4-executor",
+  "memory_type": "incident",
+  "outcome": "human_intervention_required",
+  "problem_pattern": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "resolution_summary": "Human review required. See intervention options for bounded remediation paths.",
+  "sha256": "7dfca5d842d0cef1d3cc62c7085f8369b9bb36f0dcffd8692ad3bdfe9b294b7b",
+  "source_attempt_no": 4,
+  "source_phase": "executor",
+  "source_run_id": "run-29370c84-8f0e-4209-a219-bf19753909dc",
+  "summary": "\u672c\u6b21\u8fd4\u5de5\u94fe\u5361\u5728\u6a21\u578b\u4f20\u8f93\u5c42\uff0c\u800c\u4e0d\u662f\u5de5\u4ef6 schema \u6821\u9a8c\u672c\u8eab\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u7ee7\u7eed\u7f29\u5c0f\u5b9e\u73b0\u8303\u56f4\u540e\u91cd\u8bd5 Executor\uff0c\u8fd8\u662f\u5148\u56de\u5230\u67b6\u6784/\u6d4b\u8bd5\u5c42\u7f29\u51cf\u4efb\u52a1\u8303\u56f4\u3002",
+  "target_roles": [
+    "architect",
+    "executor"
+  ]
+}

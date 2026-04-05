@@ -1,0 +1,46 @@
+Traceback (most recent call last):
+  File "/app/src/close_claw/patch_layer.py", line 216, in decode_json_object_stream_chunk
+    payload = json.loads(partial_buffer)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 1 column 4249 (char 4248)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/src/close_claw/execution_layer.py", line 2707, in _complete_patch_protocol_iteration
+    operations, next_stream_state = decode_json_object_stream_chunk(
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/patch_layer.py", line 218, in decode_json_object_stream_chunk
+    raise PatchStreamProtocolError(f"could not parse a completed JSON object: {exc}") from exc
+close_claw.patch_layer.PatchStreamProtocolError: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/src/close_claw/pipeline.py", line 1285, in _run_executor_continuation_flow
+    merge_candidate = self.executor.continue_implementation(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1434, in continue_implementation
+    return self._continue_implementation_with_backend(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1721, in _continue_implementation_with_backend
+    changed_file, patch_plan, protocol_records, file_report = self._generate_single_changed_file_from_state(
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 1780, in _generate_single_changed_file_from_state
+    return self._generate_single_changed_file_from_state_streaming(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 2327, in _generate_single_changed_file_from_state_streaming
+    iteration = self._complete_patch_protocol_iteration(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 2713, in _complete_patch_protocol_iteration
+    raise ArtifactShapeError(
+close_claw.execution_layer.ArtifactShapeError: ChangedFilePatchProtocol has an invalid `operations` value: ChangedFilePatchPlan JSONL patch protocol is invalid: could not parse a completed JSON object: Invalid control character at: line 1 column 4249 (char 4248)

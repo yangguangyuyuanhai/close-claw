@@ -1,0 +1,2 @@
+<!-- close_claw_artifact {"artifact_type": "intent_version", "payload": {"explicit_non_goals": ["www"], "generated_at": "2026-03-30T12:16:44.659283+00:00", "intent_version_id": "v-1", "key_constraints": ["ceshi"], "sha256": "429394de7506e5ad55284bb1151aada057b4d878f85ddc7cbf1ae165f8951c10", "success_criteria": ["/approve", "/"], "task_goal": "/diff", "version_source": "human_confirmed"}} -->
+# /diff

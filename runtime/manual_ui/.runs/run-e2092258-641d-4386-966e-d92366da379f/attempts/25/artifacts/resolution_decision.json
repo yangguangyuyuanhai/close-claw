@@ -1,0 +1,35 @@
+{
+  "carry_skill_forward": false,
+  "change_request": "\u8bf7\u53ea\u91cd\u751f\u6210\u5f62\u72b6\u4e0d\u5408\u6cd5\u7684\u5de5\u4ef6 payload \u5207\u7247\uff0c\u5fc5\u987b\u8865\u9f50\u6240\u6709 schema \u5fc5\u586b\u5b57\u6bb5\uff0c\u4e0d\u8981\u6269\u5927\u5b9e\u73b0\u8303\u56f4\u3002",
+  "next_attempt_no": 26,
+  "option_id": "repair_executor_payload_shape",
+  "review_notes": "\u5df2\u81ea\u52a8\u5e94\u7528\u63a8\u8350\u65b9\u6848 `repair_executor_payload_shape`\u3002",
+  "route_target": "executor",
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "selected_at": "2026-04-04T14:08:34.277956+00:00",
+  "selected_by": "steward_auto",
+  "sha256": "fe91ffdc712db7826c3027a1fde38671408b49390d73ea8949293cb062a17454",
+  "skill_seed": {
+    "match_terms": [
+      "artifact shape",
+      "schema",
+      "incomplete",
+      "patch plan"
+    ],
+    "problem_pattern": "\u751f\u6210\u94fe\u5728\u8fdb\u5165\u6267\u884c\u524d\u4ea7\u51fa\u4e86\u4e0d\u5408\u6cd5\u6216\u4e0d\u5b8c\u6574\u7684\u5de5\u4ef6 payload\u3002",
+    "resolution_pattern": "\u4ec5\u91cd\u751f\u6210\u4e0d\u5408\u6cd5\u7684 payload \u5207\u7247\uff0c\u5e76\u5148\u5b8c\u6574\u6ee1\u8db3 schema\uff0c\u518d\u7ee7\u7eed\u8fdb\u5165\u4e0b\u6e38\u3002",
+    "sha256": "8876ce99278ca56299777c56a27615b046d3f4f653f3f78ddec737642367f2f1",
+    "skill_type": "artifact_shape_repair",
+    "success_signals": [
+      "shape validation passed",
+      "executor generation succeeded"
+    ],
+    "target_roles": [
+      "executor"
+    ],
+    "title": "\u5728\u4e0d\u6269\u8303\u56f4\u7684\u524d\u63d0\u4e0b\u4fee\u590d\u4e0d\u5408\u6cd5\u7684\u751f\u6210 payload"
+  },
+  "source_attempt_no": 25,
+  "source_phase": "executor",
+  "validator_feedback_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/validator_report.json"
+}

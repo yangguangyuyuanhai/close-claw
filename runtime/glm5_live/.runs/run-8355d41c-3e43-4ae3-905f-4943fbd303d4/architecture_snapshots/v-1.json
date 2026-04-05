@@ -1,0 +1,101 @@
+{
+  "data_models": {},
+  "dependency_graph": {
+    "src.__init__": [],
+    "src.hello_status_service": [],
+    "tests.test_hello_status_service": [
+      "src.hello_status_service"
+    ]
+  },
+  "directory_structure": {
+    "src": [
+      "__init__.py",
+      "hello_status_service.py"
+    ],
+    "tests": [
+      "test_hello_status_service.py"
+    ]
+  },
+  "external_interactions": [],
+  "generated_at": "2026-03-30T11:29:17.396827+00:00",
+  "generated_by": "promotion_success",
+  "interface_definitions": [
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.__init__",
+      "methods": [],
+      "sha256": "b6597eb0e0d6662c237a9693deef4a22b1c3b46cf00330cda85e213a702d1a1f"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "src.hello_status_service",
+      "methods": [
+        {
+          "name": "main"
+        }
+      ],
+      "sha256": "00e4924fa71f2f03fa8b7175ffebbdec6b0cbfc3718478a27ef62455d1f010eb"
+    },
+    {
+      "contracts": [
+        "promoted source"
+      ],
+      "interface_name": "tests.test_hello_status_service",
+      "methods": [
+        {
+          "name": "test_main_returns_task_goal"
+        },
+        {
+          "name": "test_main_returns_string"
+        },
+        {
+          "name": "test_main_output_not_empty"
+        },
+        {
+          "name": "test_service_name_defined"
+        },
+        {
+          "name": "test_endpoint_path_defined"
+        },
+        {
+          "name": "test_http_method_defined"
+        }
+      ],
+      "sha256": "58d7fedcfac34fc083057f26745e23dae09e5eade0be9710bd0ef3f573d52b4f"
+    }
+  ],
+  "module_boundaries": [
+    {
+      "dependencies": [],
+      "module_name": "src.__init__",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "c64fe53ab57bd797ca7bbc651db2462dd44cacf55100dadfd3165d7ccff6ee29"
+    },
+    {
+      "dependencies": [],
+      "module_name": "src.hello_status_service",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "f369723522a627dcd606c606d88fcd2bcf1433b5b012c647809b77ac727f301b"
+    },
+    {
+      "dependencies": [
+        "src.hello_status_service"
+      ],
+      "module_name": "tests.test_hello_status_service",
+      "responsibilities": [
+        "python module"
+      ],
+      "sha256": "496017c64ad18dc074433a54be9b0062501fa1716cb162fff6e3f447abdaa5d1"
+    }
+  ],
+  "sha256": "b102c6482de0236d40fde3918764b0d05c90f4f6831cdcbb6638fa74bfcbaf0f",
+  "snapshot_version": "v-1"
+}

@@ -1,0 +1,98 @@
+{
+  "attempt_no": 4,
+  "created_at": "2026-04-04T08:18:32.595508+00:00",
+  "current_phase": "executor",
+  "intent_version_id": "v-1",
+  "key_log_summary": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "last_failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "loop_trace": [
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `expectation`.",
+      "phase": "tester_skill_outcome",
+      "sha256": "aeaebcc955f0751f6e46332bbf37829736172f77eadc6428707e3159550f99dc",
+      "timestamp": "2026-04-04T08:14:22.098320+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `expectation`.",
+      "phase": "tester_rework_feedback",
+      "sha256": "46fce9df45c45de5eb194de14ea363b490bcc07a7f2d510fe50a6ce13146340e",
+      "timestamp": "2026-04-04T08:14:22.121092+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `expectation`.",
+      "phase": "tester",
+      "sha256": "9bad791e09e3a9adf182dcb5e7cb01a215086d81bd7f8c7e0fa019b6dc95c40a",
+      "timestamp": "2026-04-04T08:14:22.132872+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_skill_outcome",
+      "sha256": "7f809ae24c376eab9ac66f726f4e701156afa94fa58ab420e6fc6fce3de80d13",
+      "timestamp": "2026-04-04T08:17:12.553311+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_rework_feedback",
+      "sha256": "e0904aa57f840362c7d1b7c98e2be8c908a624d8e991e08db5b02164189c55d8",
+      "timestamp": "2026-04-04T08:17:12.582782+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor",
+      "sha256": "e84e703e39b4580364cb08f9571c73661764c92ab3bb339df000002651483a41",
+      "timestamp": "2026-04-04T08:17:12.596925+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_skill_outcome",
+      "sha256": "49a02d2bbbad58be91e527aa0f9fef17d22072ff1f7aaf8e55d9bc39b9ac7a6e",
+      "timestamp": "2026-04-04T08:17:58.120802+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_rework_feedback",
+      "sha256": "edbccba72b500f749b720447273dcf9aee280266af6b1d26b07dbde691d6a473",
+      "timestamp": "2026-04-04T08:17:58.136055+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor",
+      "sha256": "92c2cdf8bc9a185dbf4bde0f3a0946555f588092bb06c33a18db2620b1ff8375",
+      "timestamp": "2026-04-04T08:17:58.147968+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor_skill_outcome",
+      "sha256": "f1b76ca51a8aac16777ca5448973d9c64b33b0b6b4a998cc69ac34c80345c9da",
+      "timestamp": "2026-04-04T08:18:32.508072+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor_rework_feedback",
+      "sha256": "d314e2a64a44686376c171810f9b47c9a79f0d69f317b8e7c8f0ecd42c10f69e",
+      "timestamp": "2026-04-04T08:18:32.535427+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor",
+      "sha256": "62f9c1daad65e0192b1a3495cda9809b1ca2013edace353b3d19ef83066f9f56",
+      "timestamp": "2026-04-04T08:18:32.548673+00:00"
+    }
+  ],
+  "recommended_intervention_point": "executor",
+  "retry_count": 12,
+  "run_id": "run-56f899b1-6ca6-41e4-a797-b1f4bfe2c9a8",
+  "sha256": "9218d9a355b282751276c94c2fd77f93e11ee1055b7e1b4f77b57d42185bd823"
+}

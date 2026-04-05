@@ -1,0 +1,76 @@
+{
+  "contract_test_pack": {
+    "expected_coverage": 0.8,
+    "health_check_rules": [],
+    "sha256": "53c1713f71b486aa9480af1634a80ae50dcfaebd5f040f15d63c8ada3b30cb66",
+    "test_commands": [
+      "pytest tests/"
+    ],
+    "test_files": [
+      "tests/test_tetris_game.py"
+    ]
+  },
+  "generated_at": "2026-04-02T19:13:43.074334+00:00",
+  "intent_judge_pack": {
+    "evidence_collection_requirements": [
+      "stdout",
+      "stderr",
+      "api_probe_samples",
+      "basic_test_results"
+    ],
+    "judge_rubric_checklist": [
+      {
+        "description": "\u5fc5\u987b\u4f7f\u7528Python\u8bed\u8a00\u5b9e\u73b0",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "9142c2ef71732a4456e540117f3a80669114b5673dc7b13f4f064e113f4837cc",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u5fc5\u987b\u4f7f\u7528pygame\u5e93\u5b9e\u73b0\u56fe\u5f62\u754c\u9762",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "17a8562a88e5616231264ab4527e59857ca01f9afc888497879fd3a70b728ea5",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91",
+        "item_id": "critical-1",
+        "severity": "CRITICAL",
+        "sha256": "acddd0349e57897c8bbce9749a2dba830649bb09d43ad222d8357edc0ee2d11b",
+        "validation_method": "inspection"
+      },
+      {
+        "description": "\u5982\u65e0\u5fc5\u8981\uff0c\u4e0d\u8981\u589e\u52a0\u5176\u4ed6\u7684\u8bed\u8a00\u548c\u6846\u67b6",
+        "item_id": "advisory-1",
+        "severity": "ADVISORY",
+        "sha256": "16fbfce30695baa71dc13cfe1c2accdda16eb6afdfd56f2793d405f17d11d0db",
+        "validation_method": "inspection"
+      }
+    ],
+    "sha256": "de254056e956d6594439e3f9fc7b6c06f794058f3d48239dd636e632a343b71d"
+  },
+  "intent_version_id": "v-1",
+  "review_metadata": {
+    "change_necessity_explanation": "\u6839\u636eContextPack\u7ec6\u5316\u4e86\u6d4b\u8bd5\u5305\uff0c\u589e\u52a0\u4e86\u5bf9pygame\u4f9d\u8d56\u548c\u6838\u5fc3\u6e38\u620f\u903b\u8f91\u7684\u9a8c\u8bc1\u9879\u3002",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "\u6cbf\u7528testing_strategy\u4e2d\u5b9a\u4e49\u7684pytest\u547d\u4ee4",
+      "\u5728rubric\u4e2d\u663e\u5f0f\u589e\u52a0pygame\u4f9d\u8d56\u68c0\u67e5\u9879",
+      "\u5c06\u6838\u5fc3\u903b\u8f91\u5b9e\u73b0\u5217\u4e3aCRITICAL\u7ea7\u522b\u68c0\u67e5"
+    ],
+    "main_tradeoffs": [
+      "\u4f18\u5148\u4fdd\u8bc1\u6838\u5fc3\u610f\u56fe\uff08pygame\u4f7f\u7528\uff09\u7684\u9a8c\u8bc1\uff0c\u5176\u6b21\u624d\u662f\u67b6\u6784\u7b80\u6d01\u6027"
+    ],
+    "new_modified_unchanged_markers": {
+      "tests": "new"
+    },
+    "recommended_review_focus": [
+      "pygame\u4f9d\u8d56\u662f\u5426\u6b63\u786e\u5b89\u88c5",
+      "\u6e38\u620f\u5faa\u73af\u5165\u53e3\u70b9\u662f\u5426\u88ab\u6d4b\u8bd5\u8986\u76d6",
+      "\u6838\u5fc3\u903b\u8f91\u68c0\u67e5\u9879\u7684\u9a8c\u8bc1\u65b9\u6cd5\u662f\u5426\u5408\u7406"
+    ],
+    "sha256": "4d090a0e500e6aba1788075ed164e4ea0aeceb11e57fc2a428e63581c5863b0d"
+  },
+  "sha256": "222674ff48534af62003c7cb16c1866f8034cb9692403fd4e466dfa38e0ca1c7"
+}

@@ -1,0 +1,109 @@
+{
+  "actual_token_count": 510,
+  "artifact_refs": [
+    "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/contract_pack.json",
+    "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/intent.md"
+  ],
+  "compression_ratio": 0.86,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T11:28:29.784230+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_pack": {
+      "data_constraints": {
+        "required_inputs": [
+          "python only",
+          "docker validation only"
+        ],
+        "success_criteria": [
+          "tests pass",
+          "entry point prints the expected message"
+        ]
+      },
+      "declared_external_interactions": [],
+      "dependency_requirements": [
+        "pytest"
+      ],
+      "generated_at": "2026-03-30T11:27:59.501115+00:00",
+      "intent_version_id": "v-1",
+      "interface_constraints": {
+        "entry_function": "main",
+        "method": "GET",
+        "path": "/status",
+        "service_name": "hello_status_service"
+      },
+      "module_boundaries": {
+        "build_hello_status_service": {
+          "change_type": "minimal_change",
+          "dependencies": [],
+          "responsibilities": [
+            "Build hello status service"
+          ]
+        },
+        "hello_status_service": {
+          "change_type": "create",
+          "dependencies": [],
+          "responsibilities": [
+            "Provide hello status service"
+          ]
+        }
+      },
+      "review_metadata": {
+        "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+        "conflict_with_existing_arch": null,
+        "key_design_decisions": [
+          "Favor intent-driven boundary `build_hello_status_service`"
+        ],
+        "main_tradeoffs": [
+          "Prefer minimal change unless intent conflicts with current architecture"
+        ],
+        "new_modified_unchanged_markers": {
+          "build_hello_status_service": "modified"
+        },
+        "recommended_review_focus": [
+          "API path",
+          "data mapping",
+          "mock boundaries"
+        ],
+        "sha256": "060c123a604547dd27f8bbdd84c120fba00580431a7291c042e25a010eaab022"
+      },
+      "sha256": "0b2d88ddf6c51abe482a4d4d7600337fc23bd8517660b932ba4df861ae000994",
+      "startup_instructions": "python src/hello_status_service.py",
+      "testing_strategy": {
+        "mock_config": {
+          "network_policy": "deny_by_default"
+        },
+        "mock_strategy": "stub",
+        "sha256": "fc11913bec9caf9f1673a8ff72b778d973dfca868ed7275e97e1f9f493ec3027",
+        "test_command": "pytest tests/",
+        "test_dependencies": [
+          "pytest"
+        ],
+        "test_framework": "pytest"
+      }
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "network integrations"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "python only",
+        "docker validation only"
+      ],
+      "success_criteria": [
+        "tests pass",
+        "entry point prints the expected message"
+      ],
+      "task_goal": "Build hello status service"
+    }
+  },
+  "sha256": "2e3e2b86fa4bccdeba5871357a757edb58b54aed53f78435685b50e5fc14b4e9",
+  "summary_blocks": [],
+  "target_agent_role": "tester",
+  "token_budget": 6144,
+  "traceback_refs": {
+    "contract_pack": "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/contract_pack.json",
+    "intent_version_summary": "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/intent.md"
+  }
+}

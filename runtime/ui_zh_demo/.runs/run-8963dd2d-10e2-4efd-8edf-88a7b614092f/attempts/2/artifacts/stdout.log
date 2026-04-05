@@ -1,0 +1,12 @@
+构建问候状态服务
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0
+rootdir: /app
+configfile: pyproject.toml
+plugins: hypothesis-6.151.9
+collected 2 items
+
+tests/test_generated_app.py ..                                           [100%]
+
+============================== 2 passed in 1.08s ===============================

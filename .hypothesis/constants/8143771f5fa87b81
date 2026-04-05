@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/memory_layer.py
+# hypothesis_version: 6.151.9
+
+[0.15, 0.2, 1.0, '-', '[^a-z0-9]+', '[a-z0-9_]{2,}', 'all', 'architect', 'executor', 'from', 'incident', 'into', 'memory', 'must', 'only', 'resolution_success', 'should', 'succeeded', 'tester', 'that', 'this', 'with']

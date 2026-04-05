@@ -1,0 +1,131 @@
+{
+  "artifact_paths": {
+    "architecture_snapshot": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/architecture_snapshot.json",
+    "dead_letter_snapshot": null,
+    "intent": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/intent.md",
+    "manifest": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/run_manifest.json",
+    "phase_journal": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/phase_journal.jsonl"
+  },
+  "attempts": [
+    1
+  ],
+  "current_attempt_no": 1,
+  "current_intent_version_id": "v-1",
+  "current_task_status": "succeeded",
+  "dead_letter_snapshot": null,
+  "final_attempt_no": 1,
+  "latest_successful_phase": "promotion",
+  "promotion_report": {
+    "apply_success": true,
+    "attempt_no": 1,
+    "baseline_check_pass": true,
+    "conflict_detected": false,
+    "conflict_summary": null,
+    "dry_run_result": {
+      "passed": true,
+      "planned_changes": [
+        "src/__init__.py",
+        "src/hello_status_service.py",
+        "tests/test_hello_status_service.py"
+      ]
+    },
+    "generated_at": "2026-03-30T11:23:35.315923+00:00",
+    "next_state": "completed",
+    "post_apply_validation": {
+      "passed": true,
+      "snapshot_ref": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/architecture_snapshots/v-1.json",
+      "snapshot_version": "v-1"
+    },
+    "rollback_success": null,
+    "rollback_triggered": false,
+    "sha256": "f5b081dad0b6cfeb5ef161055f5e059b3869acc411e911e72e633ecd8d57b4fc",
+    "side_effect_markers_ref": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/side_effect_markers.json"
+  },
+  "retry_budgets": {
+    "contract_preflight": 3,
+    "implementation_preflight": 3,
+    "promotion": 3,
+    "validator": 3
+  },
+  "route_history": [
+    {
+      "attempt_no": 1,
+      "route_target": "architect",
+      "source_phase": "intent_confirmation"
+    },
+    {
+      "attempt_no": 1,
+      "route_target": "tester",
+      "source_phase": "architect_gate"
+    },
+    {
+      "attempt_no": 1,
+      "route_target": "executor",
+      "source_phase": "tester_gate"
+    }
+  ],
+  "run_dir": "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c",
+  "run_id": "run-a0ee456a-3cec-4f6e-83ec-0614c597548c",
+  "total_token_consumption": {
+    "architect": 843,
+    "executor": 1696,
+    "judge": 2513,
+    "tester": 1549
+  },
+  "validator_report": {
+    "advisory_flags": [],
+    "attempt_no": 1,
+    "blocker_failures": [],
+    "checklist_results": [
+      {
+        "evidence_refs": [
+          "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/execution_report.",
+          "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/test_pack."
+        ],
+        "item_id": "blocker-1",
+        "passed": true,
+        "reasoning": "Contract test results confirm '1 passed' with exit code 0. The test session for 'tests/test_hello_status_service.py' completed successfully in 0.91s.",
+        "severity": "BLOCKER",
+        "sha256": "14643e087ac4cbd2e58c2c664db844f994be9c860578cab29c17d340fac8b16f"
+      },
+      {
+        "evidence_refs": [
+          "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/execution_report.",
+          "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/test_pack."
+        ],
+        "item_id": "blocker-2",
+        "passed": true,
+        "reasoning": "Validated via successful test execution. The test 'test_hello_status_service.py' passing provides evidence that the entry point behaves as expected and prints the correct message.",
+        "severity": "BLOCKER",
+        "sha256": "31471543701fee6ddfc99f0be3299ef5fd275d232defb5ba6fa63d053c0a2a0e"
+      },
+      {
+        "evidence_refs": [
+          "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/intent.md"
+        ],
+        "item_id": "advisory-1",
+        "passed": true,
+        "reasoning": "No network integrations were implemented or tested, consistent with the explicit non-goal.",
+        "severity": "ADVISORY",
+        "sha256": "1dc404d95a12d4a37464f4e9d00830d21a9be48779e80bbca68ddc833f5fc8b0"
+      }
+    ],
+    "conflict_detected": false,
+    "consistency_check_status": "consistent",
+    "evidence_refs": [
+      "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/execution_report.",
+      "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/attempts/1/test_pack.",
+      "/app/runtime/glm_live/.runs/run-a0ee456a-3cec-4f6e-83ec-0614c597548c/intent.md"
+    ],
+    "failure_attribution": null,
+    "generated_at": "2026-03-30T11:23:34.741577+00:00",
+    "intent_version_id": "v-1",
+    "judge_abstained": false,
+    "judge_confidence": 0.98,
+    "machine_gate_pass": true,
+    "route_target": null,
+    "sha256": "ea23b7cba3c1c5abf57f92a5acd921fdcdf522f53064ddd5a45151b005bbe054",
+    "suggested_rework": "none"
+  },
+  "workspace_root": "/app/runtime/glm_live"
+}

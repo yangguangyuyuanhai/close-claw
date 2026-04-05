@@ -1,0 +1,80 @@
+{
+  "data_constraints": {
+    "required_inputs": [
+      "\u952e\u76d8\u8f93\u5165\u4e8b\u4ef6\uff08\u5de6\u79fb\u3001\u53f3\u79fb\u3001\u65cb\u8f6c\u3001\u52a0\u901f\u4e0b\u843d\uff09"
+    ],
+    "success_criteria": [
+      "\u65b9\u5757\u89e6\u78b0\u5230\u9876\u90e8\u533a\u57df\u65f6\u6e38\u620f\u7ed3\u675f",
+      "\u65b9\u5757\u586b\u6ee1\u4e00\u6574\u884c\u65f6\u81ea\u52a8\u6d88\u9664\u8be5\u884c\u5e76\u8ba1\u5206",
+      "\u65b9\u5757\u80fd\u591f\u6b63\u5e38\u4e0b\u843d\u3001\u5de6\u53f3\u79fb\u52a8\u548c\u65cb\u8f6c"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [
+    "pygame"
+  ],
+  "generated_at": "2026-04-04T11:25:24.276619+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": "POST",
+    "path": "/generated_app",
+    "service_name": "tetris_game"
+  },
+  "module_boundaries": {
+    "generated_app": {
+      "change_type": "minimal_change",
+      "dependencies": [],
+      "responsibilities": [
+        "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+      ]
+    },
+    "tetris_game": {
+      "change_type": "new_module",
+      "dependencies": [],
+      "responsibilities": [
+        "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7684\u6838\u5fc3\u903b\u8f91",
+        "\u7ba1\u7406\u6e38\u620f\u72b6\u6001\uff08\u5f00\u59cb\u3001\u6682\u505c\u3001\u7ed3\u675f\uff09",
+        "\u5904\u7406\u65b9\u5757\u751f\u6210\u3001\u79fb\u52a8\u3001\u65cb\u8f6c\u548c\u78b0\u649e\u68c0\u6d4b",
+        "\u5b9e\u73b0\u884c\u6d88\u9664\u903b\u8f91\u548c\u8ba1\u5206\u7cfb\u7edf",
+        "\u6e32\u67d3\u6e38\u620f\u753b\u9762\u548c\u7528\u6237\u754c\u9762"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "\u6839\u636e\u610f\u56fe\u521b\u5efa\u5168\u65b0\u7684\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6a21\u5757\uff0c\u4e0d\u6d89\u53ca\u73b0\u6709\u67b6\u6784\u51b2\u7a81\u3002",
+    "conflict_with_existing_arch": false,
+    "key_design_decisions": [
+      "\u91c7\u7528 Pygame \u5e93\u5b9e\u73b0\u56fe\u5f62\u754c\u9762\u548c\u4e8b\u4ef6\u5904\u7406",
+      "\u6e38\u620f\u903b\u8f91\u4e0e\u6e32\u67d3\u903b\u8f91\u5206\u79bb\uff0c\u4fbf\u4e8e\u6d4b\u8bd5\u548c\u7ef4\u62a4"
+    ],
+    "main_tradeoffs": [
+      "\u4f7f\u7528 Pygame \u7b80\u5316\u5f00\u53d1\uff0c\u4f46\u589e\u52a0\u4e86\u56fe\u5f62\u754c\u9762\u4f9d\u8d56"
+    ],
+    "new_modified_unchanged_markers": {
+      "generated_app": "modified",
+      "tetris_game": "new"
+    },
+    "recommended_review_focus": [
+      "\u6e38\u620f\u5faa\u73af\u903b\u8f91\u7684\u6b63\u786e\u6027",
+      "\u78b0\u649e\u68c0\u6d4b\u8fb9\u754c\u6761\u4ef6",
+      "\u884c\u6d88\u9664\u7b97\u6cd5\u7684\u5b8c\u6574\u6027"
+    ],
+    "sha256": "e3f1d282069f3fab687368d8cee0bf7f25d8c7384a53fe57def3a4319634317d"
+  },
+  "sha256": "0c7d820a3d83cfec44c1c4d42904470aededd8975912416417c2ea903f88135f",
+  "startup_instructions": "python -m tetris_game",
+  "testing_strategy": {
+    "mock_config": {
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "fake",
+    "sha256": "68ce9de0e75faa2f2ed44355189e01ff6f57aa81e05e84db14c528a8d2a46154",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest",
+      "pygame"
+    ],
+    "test_framework": "pytest"
+  }
+}

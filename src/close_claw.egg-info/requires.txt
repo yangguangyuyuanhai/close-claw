@@ -1,0 +1,6 @@
+textual>=0.79
+pydantic>=2.8
+
+[dev]
+hypothesis>=6.112
+pytest>=8.2

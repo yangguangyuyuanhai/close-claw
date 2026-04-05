@@ -1,0 +1,152 @@
+{
+  "actual_token_count": 783,
+  "artifact_refs": [
+    "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/contract_pack.json",
+    "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/test_pack.json",
+    "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/intent.md"
+  ],
+  "compression_ratio": 0.8465,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T11:28:46.969725+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_pack_summary": {
+      "declared_external_interactions": [],
+      "dependency_requirements": [
+        "pytest"
+      ],
+      "intent_version_id": "v-1",
+      "interface_constraints": {
+        "entry_function": "main",
+        "method": "GET",
+        "path": "/status",
+        "service_name": "hello_status_service"
+      },
+      "module_boundaries": {
+        "build_hello_status_service": {
+          "change_type": "minimal_change",
+          "dependencies": [],
+          "responsibilities": [
+            "Build hello status service"
+          ]
+        },
+        "hello_status_service": {
+          "change_type": "create",
+          "dependencies": [],
+          "responsibilities": [
+            "Provide hello status service"
+          ]
+        }
+      },
+      "testing_strategy": {
+        "mock_config": {
+          "network_policy": "deny_by_default"
+        },
+        "mock_strategy": "stub",
+        "sha256": "fc11913bec9caf9f1673a8ff72b778d973dfca868ed7275e97e1f9f493ec3027",
+        "test_command": "pytest tests/",
+        "test_dependencies": [
+          "pytest"
+        ],
+        "test_framework": "pytest"
+      }
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "network integrations"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "python only",
+        "docker validation only"
+      ],
+      "success_criteria": [
+        "tests pass",
+        "entry point prints the expected message"
+      ],
+      "task_goal": "Build hello status service"
+    },
+    "test_pack": {
+      "contract_test_pack": {
+        "expected_coverage": 0.8,
+        "health_check_rules": [],
+        "sha256": "dd4a9789fc17b3d424db8db0ea717d43887c89c01e3c61fcbbfe662382121731",
+        "test_commands": [
+          "pytest tests/"
+        ],
+        "test_files": [
+          "tests/test_hello_status_service.py"
+        ]
+      },
+      "generated_at": "2026-03-30T11:28:29.807257+00:00",
+      "intent_judge_pack": {
+        "evidence_collection_requirements": [
+          "stdout",
+          "stderr",
+          "api_probe_samples",
+          "basic_test_results"
+        ],
+        "judge_rubric_checklist": [
+          {
+            "description": "tests pass",
+            "item_id": "blocker-1",
+            "severity": "BLOCKER",
+            "sha256": "28e1cd6d858ad282643e78cbaa1ab9173ffa504e876f1dbbcc37077833aa2c2f",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "entry point prints the expected message",
+            "item_id": "blocker-2",
+            "severity": "BLOCKER",
+            "sha256": "af46487f5c5ca129522fb329d241e6a66bc81cefd38ce8c8c900f9ae958d4d4f",
+            "validation_method": "evidence"
+          },
+          {
+            "description": "network integrations",
+            "item_id": "advisory-1",
+            "severity": "ADVISORY",
+            "sha256": "4b461c68d130a5410cf7319499e99833adf0eaeb3649c3e9919ede8b606572ad",
+            "validation_method": "inspection"
+          }
+        ],
+        "sha256": "c6c11170d1a622590967eaddb1429fdf57749229783ffc4b7b02e9f0d3b33612"
+      },
+      "intent_version_id": "v-1",
+      "review_metadata": {
+        "change_necessity_explanation": "Existing architecture can absorb the change with minimal structural impact.",
+        "conflict_with_existing_arch": null,
+        "key_design_decisions": [
+          "Use the contract test command from testing_strategy",
+          "Favor intent-driven boundary `build_hello_status_service`"
+        ],
+        "main_tradeoffs": [
+          "Bias toward executable tests and explicit rubrics",
+          "Prefer minimal change unless intent conflicts with current architecture"
+        ],
+        "new_modified_unchanged_markers": {
+          "build_hello_status_service": "modified",
+          "tests": "new"
+        },
+        "recommended_review_focus": [
+          "coverage threshold",
+          "rubric severities",
+          "probe targets",
+          "API path",
+          "data mapping",
+          "mock boundaries"
+        ],
+        "sha256": "c33b5dfbc2b061967e8f4063a95c0e9748196b6b0760c4ba09482ff8cf983efb"
+      },
+      "sha256": "93f5b8f856b4bcba634ae78e4be20d5f7eed5ef6689933242d965e1c25b2fc8c"
+    }
+  },
+  "sha256": "766d642ac974ad77b2689fd50a5662b7302f318ea861a49635b4281fa6c541d9",
+  "summary_blocks": [],
+  "target_agent_role": "executor",
+  "token_budget": 10240,
+  "traceback_refs": {
+    "contract_pack_summary": "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/contract_pack.json",
+    "intent_version_summary": "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/intent.md",
+    "test_pack": "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/attempts/1/test_pack.json"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "combined_stderr": "",
+  "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_ ERROR collecting runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py _\nImportError while importing test module '/app/runtime/manual_ui/.sandbox_cache/environments/31715f58c7ff/workspace/tests/test_tetris_game.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests/test_tetris_game.py:4: in <module>\n    from src.tetris_game import TetrisGame, GRID_WIDTH, GRID_HEIGHT\nsrc/tetris_game.py:6: in <module>\n    import pygame\nE   ModuleNotFoundError: No module named 'pygame'\n=========================== short test summary info ============================\nERROR tests/test_tetris_game.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n=============================== 1 error in 1.02s ===============================\n",
+  "commands": [
+    {
+      "command": "pytest tests/",
+      "duration_ms": 2083,
+      "exit_code": 2,
+      "timed_out": false
+    }
+  ],
+  "passed": false,
+  "timed_out": false
+}

@@ -1,0 +1,94 @@
+{
+  "detail": "expected an object, received int",
+  "failure_fingerprint": "b6e76c9542517f90",
+  "missing_fields": [
+    "patches"
+  ],
+  "normalization_applied": false,
+  "normalization_notes": [],
+  "normalized_payload": {
+    "": "n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u7c7b\"\"\"\n\n    def __init__(self",
+    "else": "n                y -= 1\n        self.lines_cleared += lines\n        self.score += lines * 100\n        return lines\n\n    def go_space(self):\n        \"\"\"\u65b9\u5757\u76f4\u63a5\u843d\u5230\u5e95\u90e8\"\"\"\n        while not self.intersects():\n            self.figure.y += 1\n        self.figure.y -= 1\n        self.freeze()\n        self.break_lines()\n        self.new_figure()\n        if self.intersects():\n            self.state = \"gameover\"\n\n    def go_down(self):\\",
+    "enumerate(row)": "n                if cell:\n                    x = self.figure.x + j\n                    y = self.figure.y + i\n                    if 0 <= y < self.height and 0 <= x < self.width:\n                        self.field[y][x] = self.figure.color\n\n    def break_lines(self):\n        \"\"\"\u6d88\u9664\u586b\u6ee1\u7684\u884c\u5e76\u8ba1\u5206\"\"\"\n        lines = 0\n        y = self.height - 1\n        while y >= 0:\n            if all(self.field[y]):\n                del self.field[y]\n                self.field.insert(0",
+    "enumerate(self.figure.image())": "n            for j",
+    "final_assertions": [
+      "\u5fc5\u987b\u5305\u542b main() \u51fd\u6570\u4f5c\u4e3a\u5165\u53e3\u70b9",
+      "\u4f7f\u7528 pygame \u5b9e\u73b0\u6e38\u620f\u7a97\u53e3\u6e32\u67d3\u548c\u4e8b\u4ef6\u5faa\u73af",
+      "\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u6838\u5fc3\u903b\u8f91\uff1a\u65b9\u5757\u751f\u6210\u3001\u79fb\u52a8\u3001\u65cb\u8f6c\u3001\u4e0b\u843d",
+      "\u5b9e\u73b0\u6d88\u884c\u903b\u8f91\uff1a\u5f53\u4e00\u884c\u586b\u6ee1\u65f6\u6d88\u9664\u8be5\u884c\u5e76\u8ba1\u5206",
+      "\u5b9e\u73b0\u6e38\u620f\u5931\u8d25\u5224\u5b9a\uff1a\u5f53\u65b9\u5757\u5806\u79ef\u89e6\u53ca\u9876\u90e8\u65f6\u6e38\u620f\u7ed3\u675f",
+      "\u5904\u7406\u7528\u6237\u8f93\u5165\uff1a\u65b9\u5411\u952e\u63a7\u5236\u65b9\u5757\u79fb\u52a8\u548c\u65cb\u8f6c",
+      "\u7ba1\u7406\u6e38\u620f\u72b6\u6001\uff1a\u5f00\u59cb\u3001\u6682\u505c\u3001\u7ed3\u675f\u72b6\u6001\u5207\u6362",
+      "\u4ec5\u4f9d\u8d56 pygame \u5e93\uff0c\u4e0d\u5f15\u5165\u591a\u4f59\u6846\u67b6"
+    ],
+    "intersects(self)": "n        \"\"\"\u68c0\u6d4b\u65b9\u5757\u662f\u5426\u4e0e\u8fb9\u754c\u6216\u5176\u4ed6\u65b9\u5757\u78b0\u649e\"\"\"\n        if self.figure is None:\n            return False\n        for i",
+    "operation": "add",
+    "patches": [
+      {
+        "0),": "n\n# \u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\nSHAPES = [\n    [[1",
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u6a21\u5757\"\"\"\nimport random\nimport pygame\n\n# \u521d\u59cb\u5316pygame\npygame.init()\n\n# \u6e38\u620f\u5e38\u91cf\u5b9a\u4e49\nBLOCK_SIZE = 30\nGRID_WIDTH = 10\nGRID_HEIGHT = 20\nSCREEN_WIDTH = BLOCK_SIZE * GRID_WIDTH + 200\nSCREEN_HEIGHT = BLOCK_SIZE * GRID_HEIGHT\n\n# \u989c\u8272\u5b9a\u4e49\nCOLORS = [\n    (0",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "rationale": "Patch protocol normalized `src/generated_app.py` using `replace_entire` to satisfy `\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5b9e\u73b0\u5168\u90e8\u6e38\u620f\u903b\u8f91` without broadening the approved implementation scope.",
+        "replace_all": false,
+        "target_snippet": ""
+      },
+      1,
+      1,
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/generated_app.py",
+    "purpose": "\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5b9e\u73b0\u5168\u90e8\u6e38\u620f\u903b\u8f91",
+    "row[": "for row in SHAPES[self.shape_index]]\n        self.color = self.shape_index + 1\n        self.rotation = 0\n\n    def image(self):\n        \"\"\"\u83b7\u53d6\u65b9\u5757\u5f62\u72b6\"\"\"\n        return self.shape\n\n    def rotate(self):\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\"\"\"\n        rows = len(self.shape)\n        cols = len(self.shape[0])\n        rotated = [[self.shape[rows - 1 - j][i] for j in range(rows)] for i in range(cols)]\n        return rotated\n\n\nclass Tetris:\n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7c7b\"\"\"\n\n    def __init__(self",
+    "width)": "n        self.height = height\n        self.width = width\n        self.field = [[0 for _ in range(width)] for _ in range(height)]\n        self.score = 0\n        self.state = \"start\"\n        self.figure = None\n        self.lines_cleared = 0\n\n    def new_figure(self):\n        \"\"\"\u751f\u6210\u65b0\u65b9\u5757\"\"\"\n        self.figure = Tetromino(self.width // 2 - 1",
+    "y)": "n        self.x = x\n        self.y = y\n        self.shape_index = random.randint(0"
+  },
+  "patch_index": 1,
+  "path": "src/generated_app.py",
+  "raw_payload": {
+    "": "n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u7c7b\"\"\"\n\n    def __init__(self",
+    "else": "n                y -= 1\n        self.lines_cleared += lines\n        self.score += lines * 100\n        return lines\n\n    def go_space(self):\n        \"\"\"\u65b9\u5757\u76f4\u63a5\u843d\u5230\u5e95\u90e8\"\"\"\n        while not self.intersects():\n            self.figure.y += 1\n        self.figure.y -= 1\n        self.freeze()\n        self.break_lines()\n        self.new_figure()\n        if self.intersects():\n            self.state = \"gameover\"\n\n    def go_down(self):\\",
+    "enumerate(row)": "n                if cell:\n                    x = self.figure.x + j\n                    y = self.figure.y + i\n                    if 0 <= y < self.height and 0 <= x < self.width:\n                        self.field[y][x] = self.figure.color\n\n    def break_lines(self):\n        \"\"\"\u6d88\u9664\u586b\u6ee1\u7684\u884c\u5e76\u8ba1\u5206\"\"\"\n        lines = 0\n        y = self.height - 1\n        while y >= 0:\n            if all(self.field[y]):\n                del self.field[y]\n                self.field.insert(0",
+    "enumerate(self.figure.image())": "n            for j",
+    "intersects(self)": "n        \"\"\"\u68c0\u6d4b\u65b9\u5757\u662f\u5426\u4e0e\u8fb9\u754c\u6216\u5176\u4ed6\u65b9\u5757\u78b0\u649e\"\"\"\n        if self.figure is None:\n            return False\n        for i",
+    "operation": "add",
+    "patches": [
+      {
+        "0),": "n\n# \u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\nSHAPES = [\n    [[1",
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u6a21\u5757\"\"\"\nimport random\nimport pygame\n\n# \u521d\u59cb\u5316pygame\npygame.init()\n\n# \u6e38\u620f\u5e38\u91cf\u5b9a\u4e49\nBLOCK_SIZE = 30\nGRID_WIDTH = 10\nGRID_HEIGHT = 20\nSCREEN_WIDTH = BLOCK_SIZE * GRID_WIDTH + 200\nSCREEN_HEIGHT = BLOCK_SIZE * GRID_HEIGHT\n\n# \u989c\u8272\u5b9a\u4e49\nCOLORS = [\n    (0",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "target_snippet": ""
+      },
+      1,
+      1,
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/generated_app.py",
+    "purpose": "\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5b9e\u73b0\u5168\u90e8\u6e38\u620f\u903b\u8f91",
+    "row[": "for row in SHAPES[self.shape_index]]\n        self.color = self.shape_index + 1\n        self.rotation = 0\n\n    def image(self):\n        \"\"\"\u83b7\u53d6\u65b9\u5757\u5f62\u72b6\"\"\"\n        return self.shape\n\n    def rotate(self):\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\"\"\"\n        rows = len(self.shape)\n        cols = len(self.shape[0])\n        rotated = [[self.shape[rows - 1 - j][i] for j in range(rows)] for i in range(cols)]\n        return rotated\n\n\nclass Tetris:\n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u7c7b\"\"\"\n\n    def __init__(self",
+    "width)": "n        self.height = height\n        self.width = width\n        self.field = [[0 for _ in range(width)] for _ in range(height)]\n        self.score = 0\n        self.state = \"start\"\n        self.figure = None\n        self.lines_cleared = 0\n\n    def new_figure(self):\n        \"\"\"\u751f\u6210\u65b0\u65b9\u5757\"\"\"\n        self.figure = Tetromino(self.width // 2 - 1",
+    "y)": "n        self.x = x\n        self.y = y\n        self.shape_index = random.randint(0"
+  },
+  "shape_failure_repeat": false
+}

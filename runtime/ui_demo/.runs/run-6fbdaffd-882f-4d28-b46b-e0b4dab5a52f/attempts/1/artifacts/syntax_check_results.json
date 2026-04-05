@@ -1,0 +1,9 @@
+{
+  "checked_files": [
+    "/app/runtime/ui_demo/.sandbox_cache/environments/f49d820da2e0/workspace/src/__init__.py",
+    "/app/runtime/ui_demo/.sandbox_cache/environments/f49d820da2e0/workspace/src/build_hello_status_service.py",
+    "/app/runtime/ui_demo/.sandbox_cache/environments/f49d820da2e0/workspace/tests/test_build_hello_status_service.py"
+  ],
+  "failures": [],
+  "passed": true
+}

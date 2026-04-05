@@ -1,0 +1,86 @@
+{
+  "actual_token_count": 743,
+  "artifact_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/execution_report.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md"
+  ],
+  "compression_ratio": 0.9933,
+  "excerpt_blocks": [],
+  "generated_at": "2026-04-04T13:30:59.505993+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_test_results_summary": {
+      "combined_stderr": "",
+      "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 0 items\n\n============================ no tests ran in 0.98s =============================\n",
+      "commands": [
+        {
+          "command": "pytest tests/",
+          "duration_ms": 2146,
+          "exit_code": 5,
+          "timed_out": false
+        }
+      ],
+      "passed": false,
+      "timed_out": false
+    },
+    "evidence_summary": {
+      "error_fingerprints": {},
+      "exception_types": [],
+      "exit_codes": [
+        0
+      ],
+      "key_error_contexts": [
+        "RAW_HEAD:============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 0 items\n\n============================ no tests ran in 0.98s =============================\n",
+        "RAW_TAIL:============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 0 items\n\n============================ no tests ran in 0.98s =============================\n"
+      ],
+      "probe_failures": [],
+      "sha256": "6c8a225e978c5471e4a0a68b72273a981047bd1a298d64997dce6a624e944acb",
+      "stack_traces": [],
+      "startup_failures": []
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "\u6682\u65e0"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "\u4f7f\u7528python"
+      ],
+      "success_criteria": [
+        "\u65b9\u5757\u5806\u6210\u4e00\u6392\u65f6\u5219\u6d88\u9664\uff0c\u89e6\u9876\u5219\u6e38\u620f\u7ed3\u675f"
+      ],
+      "task_goal": "\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f"
+    },
+    "judge_rubric_checklist": [
+      {
+        "description": "\u9a8c\u8bc1\u6838\u5fc3\u6e38\u620f\u903b\u8f91\uff1a\u5f53\u65b9\u5757\u5806\u6ee1\u4e00\u6392\u65f6\u5fc5\u987b\u80fd\u591f\u6d88\u9664\uff1b\u5f53\u65b9\u5757\u5806\u53e0\u89e6\u9876\u65f6\uff0c\u6e38\u620f\u5fc5\u987b\u7ed3\u675f\u3002",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "cb55a4e524fe364ea3ea732e9b965646f6f6331bd7c8ac3407ee5716d546c9e0",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "\u9a8c\u8bc1\u5f00\u53d1\u8bed\u8a00\u7ea6\u675f\uff1a\u5b9e\u73b0\u4ee3\u7801\u5fc5\u987b\u4f7f\u7528 Python \u7f16\u5199\u3002",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "d4498f7c9028999bb3c76099112f10233de914686e5ea61543ea333d4715afdf",
+        "validation_method": "inspection"
+      }
+    ],
+    "stderr_summary": "",
+    "stdout_summary": "RAW_HEAD:\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 0 items\n\n============================ no tests ran in 0.98s =============================\n\n\nRAW_TAIL:"
+  },
+  "sha256": "8f49f7a780a3499a59c3802a7ec4dca63db4be6aeb6bd4b873d934395146c803",
+  "summary_blocks": [],
+  "target_agent_role": "judge",
+  "token_budget": 4096,
+  "traceback_refs": {
+    "contract_test_results_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/execution_report.json",
+    "evidence_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/execution_report.json",
+    "intent_version_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+    "judge_rubric_checklist": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/test_pack.json",
+    "stderr_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/execution_report.json",
+    "stdout_summary": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/execution_report.json"
+  }
+}

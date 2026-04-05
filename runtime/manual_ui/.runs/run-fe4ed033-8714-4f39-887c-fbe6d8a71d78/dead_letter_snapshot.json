@@ -1,0 +1,141 @@
+{
+  "attempt_no": 5,
+  "created_at": "2026-04-04T11:29:13.196370+00:00",
+  "current_phase": "architect",
+  "failure_fingerprint": null,
+  "intent_version_id": "v-1",
+  "key_log_summary": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "last_failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "loop_trace": [
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.",
+      "phase": "tester_skill_outcome",
+      "sha256": "752a004680d7b7d182cf507a8d81b50229c306a3fc976937e632c6394d872366",
+      "timestamp": "2026-04-04T11:26:09.088298+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.",
+      "phase": "tester_rework_feedback",
+      "sha256": "6287d52b724fb844d54c8f073ef846350c6f4f83584c9bb567aac41afc410800",
+      "timestamp": "2026-04-04T11:26:09.111113+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.",
+      "phase": "tester",
+      "sha256": "e8e8e2aae41439aee6bb8f93ccf79faa5b458c61461e53f3a29de0567b16b202",
+      "timestamp": "2026-04-04T11:26:09.126412+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "Remote end closed connection without response",
+      "phase": "executor_skill_outcome",
+      "sha256": "d2917213223a216020f76dc21b6e2002bc3a28c85ba804bfac535fc51a61e34c",
+      "timestamp": "2026-04-04T11:28:23.172589+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "Remote end closed connection without response",
+      "phase": "executor",
+      "sha256": "315134db3e6fb93ddad76ddd24846a19119ecfd05d4a6c4ced79e7eb150c5ed3",
+      "timestamp": "2026-04-04T11:28:23.215389+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "Remote end closed connection without response",
+      "phase": "executor_intervention_briefing",
+      "sha256": "590d489e94991f9acb232f394b9d030e965adbfab19c7ca99d878fa38fe870e7",
+      "timestamp": "2026-04-04T11:28:23.240698+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "Remote end closed connection without response",
+      "phase": "memory_incident_recorded",
+      "sha256": "347d95353b5717ade1a2804fa8bda5e4497ba5d04a2de487897139e5e8017568",
+      "timestamp": "2026-04-04T11:28:23.264714+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "Remote end closed connection without response",
+      "phase": "executor_rework_feedback",
+      "sha256": "1cb02cc2c3a82f4f191bf238ff4be57ba6372db2214533d3b83bab44d63847fa",
+      "timestamp": "2026-04-04T11:28:51.034901+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "Remote end closed connection without response",
+      "phase": "human_intervention_resolution",
+      "sha256": "5ca7cfea2093e3a667e358bd4292e614b8cb19fd13373a48aef60f9302760a22",
+      "timestamp": "2026-04-04T11:28:51.123255+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "953788205d8e09adf1b70d19bab8efb45937aa88e651ccad8e5972540fec5484",
+      "timestamp": "2026-04-04T11:29:10.973185+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "b80a7bf60fffce65ead103a740871dbc2e6e66cde5e10fdf64b068b1ef1fcf5b",
+      "timestamp": "2026-04-04T11:29:10.998878+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "14f72e421a3ed7866d3e7df9fc22e5abd9d41450d33fd498bd576920e746c156",
+      "timestamp": "2026-04-04T11:29:11.017303+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "babbde15288dc10f222ac0b73ac1c12cc21628d98d3a8ff71bfe40abd6ddf0c3",
+      "timestamp": "2026-04-04T11:29:12.057674+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "a88e88b8714cb0161734d9ea5d27141d77a18e11fb0388f4721867ca2762053a",
+      "timestamp": "2026-04-04T11:29:12.081922+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "81add3a831a8ade6e9260c1f2883459c61c13c9abde3ceaed6091514af1d3c75",
+      "timestamp": "2026-04-04T11:29:12.099264+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "518940775c7eaf63bd5872ba773867760d8e765355dc7c7b9718908ca0b6d095",
+      "timestamp": "2026-04-04T11:29:13.127099+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "71bdc09f114f46a4ac3bd36941e735e3c3d508da1c281f329f4e2682dc97c594",
+      "timestamp": "2026-04-04T11:29:13.143959+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "ca5c141d44016c4fb39efbb0c3925f023545d8c53773e4367b99461997cf7758",
+      "timestamp": "2026-04-04T11:29:13.155063+00:00"
+    }
+  ],
+  "recommended_intervention_point": "architect",
+  "retry_count": 18,
+  "run_id": "run-fe4ed033-8714-4f39-887c-fbe6d8a71d78",
+  "sha256": "c1253ded370d6388d23241fbe4fedfedfa44069aec11dab7a1b296ca271d3b3c"
+}

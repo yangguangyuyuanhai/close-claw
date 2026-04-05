@@ -1,0 +1,4 @@
+# file: /app/src/close_claw/intervention_layer.py
+# hypothesis_version: 6.151.9
+
+[', ', 'ContractPack', 'ModuleNotFoundError', 'RemoteDisconnected', 'architect', 'connection reset', 'contract mismatch', 'contract surface', 'en', 'execution_report', 'executor', 'key_constraints', 'no framework', 'python only', 'remote disconnected', 'retry history', 'runtime dependency', 'runtime error', 'runtime failure', 'runtime_failure', 'startup assumptions', 'startup_instructions', 'steward', 'task scope', 'timed out', 'timeout', 'transport', 'transport failure', 'transport_failure', 'validator', 'validator_report', 'zh', '不增加', '不要增加', '仅使用python', '使用 python', '回到 Architect 缩减范围', '回到契约层修订运行假设', '根据执行证据修复运行时缺陷', '由 Executor 修复运行时错误', '缩小范围后重试 Executor', '重写实现以避免未声明依赖']

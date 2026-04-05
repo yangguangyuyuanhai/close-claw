@@ -1,0 +1,18 @@
+{
+  "attempt_no": 4,
+  "change_request": "请重新生成 `executor` 工件，并确保它完整满足持久化 schema。失败详情：Remote end closed connection without response",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/3/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/4/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/4/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/intent.md",
+    "/app/runtime/manual_ui/.runs/run-baac5a59-3331-4d11-8fed-f157c341fb7e/attempts/4/artifacts/executor_generation_exception.txt"
+  ],
+  "failure_reason": "Remote end closed connection without response",
+  "generated_at": "2026-04-03T02:34:49.933459+00:00",
+  "generated_by": "steward",
+  "source_phase": "executor",
+  "summary": "Steward 回流摘要：`executor` 产出的 `executor` 工件无效。必须重新生成，原因是：Remote end closed connection without response",
+  "target_role": "executor",
+  "token_budget_override": null
+}

@@ -1,0 +1,37 @@
+{
+  "actual_token_count": 112,
+  "artifact_refs": [
+    "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/intent.md"
+  ],
+  "compression_ratio": 0.9333,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T11:27:59.479248+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "intent_version": {
+      "explicit_non_goals": [
+        "network integrations"
+      ],
+      "generated_at": "2026-03-30T11:27:59.273208+00:00",
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "python only",
+        "docker validation only"
+      ],
+      "sha256": "5efc9003d8d4fd9cae57c36f9c1a0b876b73522e2e71698427c8732a9799c703",
+      "success_criteria": [
+        "tests pass",
+        "entry point prints the expected message"
+      ],
+      "task_goal": "Build hello status service",
+      "version_source": "human_confirmed"
+    }
+  },
+  "sha256": "e1e845977b643cc193faecfd62734302e60830f5cc9070d6c0fe88c3e6c5533c",
+  "summary_blocks": [],
+  "target_agent_role": "architect",
+  "token_budget": 8192,
+  "traceback_refs": {
+    "intent_version": "/app/runtime/glm5_live/.runs/run-8355d41c-3e43-4ae3-905f-4943fbd303d4/intent.md"
+  }
+}

@@ -1,0 +1,4 @@
+当前问题：Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.
+停止原因：系统检测到恢复链路开始重复循环，因此在再次重放前停止。
+建议路由：executor
+建议变更请求：请只重生成形状不合法的工件 payload 切片，必须补齐所有 schema 必填字段，不要扩大实现范围。

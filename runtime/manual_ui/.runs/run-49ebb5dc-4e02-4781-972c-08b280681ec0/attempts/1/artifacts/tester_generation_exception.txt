@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/app/src/close_claw/pipeline.py", line 366, in _run_tester_flow
+    test_pack = self.tester.generate_tests(context_pack)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 532, in generate_tests
+    return self._generate_tests_with_backend(context_pack, baseline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 622, in _generate_tests_with_backend
+    return from_dict(TestPack, merged_payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 123, in from_dict
+    kwargs[field_info.name] = _convert_value(
+                              ^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 111, in _convert_value
+    return from_dict(expected_type, value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 123, in from_dict
+    kwargs[field_info.name] = _convert_value(
+                              ^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 86, in _convert_value
+    return [_convert_value(inner_type, item) for item in value]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 111, in _convert_value
+    return from_dict(expected_type, value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/serialization.py", line 127, in from_dict
+    return cls(**kwargs)
+           ^^^^^^^^^^^^^
+TypeError: HealthCheckRule.__init__() missing 4 required positional arguments: 'name', 'check_type', 'target', and 'expectation'

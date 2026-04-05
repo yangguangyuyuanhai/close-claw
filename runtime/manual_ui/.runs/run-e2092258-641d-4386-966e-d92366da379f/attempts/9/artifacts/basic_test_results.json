@@ -1,0 +1,14 @@
+{
+  "combined_stderr": "",
+  "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 1 item\n\ntests/test_generated_app.py F                                            [100%]\n\n=================================== FAILURES ===================================\n_________________________ test_main_returns_task_goal __________________________\n\n    def test_main_returns_task_goal() -> None:\n>       assert main() == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE       AssertionError: assert '\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210' == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\nE         \nE         - \u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\nE         + \u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210\n\ntests/test_generated_app.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::test_main_returns_task_goal - AssertionEr...\n============================== 1 failed in 1.10s ===============================\n",
+  "commands": [
+    {
+      "command": "pytest tests/",
+      "duration_ms": 2241,
+      "exit_code": 1,
+      "timed_out": false
+    }
+  ],
+  "passed": false,
+  "timed_out": false
+}

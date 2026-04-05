@@ -1,0 +1,9 @@
+The small scope is intentional for three reasons:
+
+1. **Minimal change principle** — The existing architecture can absorb this change without structural impact, so we avoid over-engineering.
+
+2. **Clear boundaries** — One responsibility ("Build dashboard status service"), no external dependencies, and a single entry point reduce implementation risk.
+
+3. **Faster validation cycle** — Python-only with pytest and docker validation means quicker test feedback and fewer integration points to verify.
+
+This lets the reviewer focus on what matters: API path, data mapping, and mock boundaries (per `recommended_review_focus`).

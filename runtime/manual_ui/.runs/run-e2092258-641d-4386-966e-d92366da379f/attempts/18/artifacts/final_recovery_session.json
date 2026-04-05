@@ -1,0 +1,16 @@
+{
+  "attempt_no": 18,
+  "command_history": [
+    "/approve approved from full-screen tui"
+  ],
+  "created_at": "2026-04-04T13:44:48.049830+00:00",
+  "last_agent_response_ref": null,
+  "question_answer_log": [],
+  "report_ref": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/18/artifacts/final_recovery_report.json",
+  "resolved_by": "human",
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "sha256": "61ae3f2400777fdb19f17750f8131486fb0e7a6750435d1284693ad05e44809a",
+  "status": "approved",
+  "supported_commands": [],
+  "updated_at": "2026-04-04T13:46:52.379192+00:00"
+}

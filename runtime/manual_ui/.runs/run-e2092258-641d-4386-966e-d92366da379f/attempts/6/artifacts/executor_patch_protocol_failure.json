@@ -1,0 +1,121 @@
+{
+  "detail": "expected an object, received int",
+  "failure_fingerprint": "b6e76c9542517f90",
+  "missing_fields": [
+    "patches"
+  ],
+  "normalization_applied": false,
+  "normalization_notes": [],
+  "normalized_payload": {
+    "": "n            self.game_over = True\n\n    def is_valid_position(self",
+    "0)": "n            self.lock_piece()\n            self.clear_lines()\n            self.spawn_piece()\n            return False\n        return True\n\n    def lock_piece(self):\n        \"\"\"\u9501\u5b9a\u65b9\u5757\u5230\u6e38\u620f\u677f\u3002\"\"\"\n        for r",
+    "1)": "n            if all(self.board[r][c] is not None for c in range(COLS)):\n                del self.board[r]\n                self.board.insert(0",
+    "COLS": "n                        return False\n                    if self.board[new_r][new_c] is not None:\n                        return False\n        return True\n\n    def move(self",
+    "TetrisApp": "n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u754c\u9762\u7c7b\u3002\"\"\"\n\n    def __init__(self",
+    "dc)": "n        \"\"\"\u79fb\u52a8\u65b9\u5757\u3002\"\"\"\n        new_pos = [self.current_pos[0] + dr",
+    "e": "self.game.rotate())\n        self.score_label = tk.Label(root",
+    "enumerate(piece)": "n            for c",
+    "enumerate(row)": "n                if cell:\n                    self.board[self.current_pos[0] + r][self.current_pos[1] + c] = self.current_color\n\n    def clear_lines(self):\n        \"\"\"\u6d88\u9664\u5df2\u586b\u6ee1\u7684\u884c\u5e76\u8ba1\u5206\u3002\"\"\"\n        lines_cleared = 0\n        for r in range(ROWS - 1",
+    "enumerate(self.current_piece)": "n            for c",
+    "final_assertions": [
+      "\u4f7f\u7528 Python \u6807\u51c6\u5e93\u5b9e\u73b0\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\uff08\u5982 tkinter \u6216 curses\uff09\u3002",
+      "\u5b9e\u73b0\u6838\u5fc3\u6e38\u620f\u903b\u8f91\uff1a\u65b9\u5757\u4e0b\u843d\u3001\u5de6\u53f3\u79fb\u52a8\u3001\u65cb\u8f6c\u3002",
+      "\u5173\u952e\u89c4\u5219\u5b9e\u73b0\uff1a\u5f53\u65b9\u5757\u5806\u6ee1\u4e00\u6574\u884c\u65f6\u81ea\u52a8\u6d88\u9664\u8be5\u884c\u5e76\u8ba1\u5206\uff1b\u5f53\u65b9\u5757\u5806\u53e0\u89e6\u9876\u65f6\u6e38\u620f\u7ed3\u675f\u3002",
+      "\u4ec5\u4f9d\u8d56 ContractPack.dependency_requirements \u4e2d\u58f0\u660e\u7684\u4f9d\u8d56\uff08\u5f53\u524d\u4e3a\u7a7a\uff0c\u6545\u4ec5\u4f7f\u7528\u6807\u51c6\u5e93\uff09\u3002",
+      "\u5165\u53e3\u51fd\u6570 main() \u5e94\u521d\u59cb\u5316\u5e76\u542f\u52a8\u6e38\u620f\u4e3b\u5faa\u73af\u3002"
+    ],
+    "new_pos)": "n            self.current_pos = new_pos\n            return True\n        return False\n\n    def rotate(self):\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\u3002\"\"\"\n        rotated = [[self.current_piece[r][c] for r in range(len(self.current_piece) - 1",
+    "operation": "add",
+    "patches": [
+      {
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5305\u542b\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u4e0e\u754c\u9762\u3002\"\"\"\nimport tkinter as tk\nimport random\n\n# \u6e38\u620f\u5e38\u91cf\nROWS = 20\nCOLS = 10\nCELL_SIZE = 30\n\n# \u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\nSHAPES = [\n    [[1",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "rationale": "Patch protocol normalized `src/generated_app.py` using `replace_entire` to satisfy `\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5305\u542b\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u4e0e\u754c\u9762\u3002` without broadening the approved implementation scope.",
+        "replace_all": false,
+        "target_snippet": ""
+      },
+      1,
+      1,
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/generated_app.py",
+    "pos)": "n        \"\"\"\u68c0\u67e5\u65b9\u5757\u4f4d\u7f6e\u662f\u5426\u6709\u6548\u3002\"\"\"\n        for r",
+    "purpose": "\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5305\u542b\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u4e0e\u754c\u9762\u3002",
+    "root)": "n        self.root = root\n        self.root.title(\"\u4fc4\u7f57\u65af\u65b9\u5757\")\n        self.game = TetrisGame()\n        self.canvas = tk.Canvas(root",
+    "row[": "for row in SHAPES[idx]]\n        self.current_color = COLORS[idx]\n        self.current_pos = [0",
+    "self.current_pos)": "n            self.current_piece = rotated\n            return True\n        return False\n\n    def drop(self):\n        \"\"\"\u65b9\u5757\u4e0b\u843d\u3002\"\"\"\n        if not self.move(1",
+    "text=f\"\u5206\u6570": {
+      "draw(self)": "n        \"\"\"\u7ed8\u5236\u6e38\u620f\u754c\u9762\u3002\"\"\"\n        self.canvas.delete('all')\n        for r in range(ROWS):\n            for c in range(COLS):\n                if self.game.board[r][c]:\n                    self.canvas.create_rectangle(\n                        c * CELL_SIZE",
+      "enumerate(row)": "n                    if cell:\n                        self.canvas.create_rectangle(\n                            (self.game.current_pos[1] + c) * CELL_SIZE",
+      "enumerate(self.game.current_piece)": "n                for c",
+      "self.game.current_piece": "n            for r",
+      "self.score_label.config(text=f\"\u5206\u6570": {
+        "update(self)": "n        \"\"\"\u6e38\u620f\u4e3b\u5faa\u73af\u66f4\u65b0\u3002\"\"\"\n        if not self.game.game_over:\n            self.game.drop()\n            self.draw()\n            self.root"
+      }
+    }
+  },
+  "patch_index": 1,
+  "path": "src/generated_app.py",
+  "raw_payload": {
+    "": "n            self.game_over = True\n\n    def is_valid_position(self",
+    "0)": "n            self.lock_piece()\n            self.clear_lines()\n            self.spawn_piece()\n            return False\n        return True\n\n    def lock_piece(self):\n        \"\"\"\u9501\u5b9a\u65b9\u5757\u5230\u6e38\u620f\u677f\u3002\"\"\"\n        for r",
+    "1)": "n            if all(self.board[r][c] is not None for c in range(COLS)):\n                del self.board[r]\n                self.board.insert(0",
+    "COLS": "n                        return False\n                    if self.board[new_r][new_c] is not None:\n                        return False\n        return True\n\n    def move(self",
+    "TetrisApp": "n    \"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u754c\u9762\u7c7b\u3002\"\"\"\n\n    def __init__(self",
+    "dc)": "n        \"\"\"\u79fb\u52a8\u65b9\u5757\u3002\"\"\"\n        new_pos = [self.current_pos[0] + dr",
+    "e": "self.game.rotate())\n        self.score_label = tk.Label(root",
+    "enumerate(piece)": "n            for c",
+    "enumerate(row)": "n                if cell:\n                    self.board[self.current_pos[0] + r][self.current_pos[1] + c] = self.current_color\n\n    def clear_lines(self):\n        \"\"\"\u6d88\u9664\u5df2\u586b\u6ee1\u7684\u884c\u5e76\u8ba1\u5206\u3002\"\"\"\n        lines_cleared = 0\n        for r in range(ROWS - 1",
+    "enumerate(self.current_piece)": "n            for c",
+    "new_pos)": "n            self.current_pos = new_pos\n            return True\n        return False\n\n    def rotate(self):\n        \"\"\"\u65cb\u8f6c\u65b9\u5757\u3002\"\"\"\n        rotated = [[self.current_piece[r][c] for r in range(len(self.current_piece) - 1",
+    "operation": "add",
+    "patches": [
+      {
+        "1": "",
+        "new_snippet": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5305\u542b\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u4e0e\u754c\u9762\u3002\"\"\"\nimport tkinter as tk\nimport random\n\n# \u6e38\u620f\u5e38\u91cf\nROWS = 20\nCOLS = 10\nCELL_SIZE = 30\n\n# \u65b9\u5757\u5f62\u72b6\u5b9a\u4e49\nSHAPES = [\n    [[1",
+        "patch_id": "patch-1",
+        "patch_type": "replace_entire",
+        "target_snippet": ""
+      },
+      1,
+      1,
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "path": "src/generated_app.py",
+    "pos)": "n        \"\"\"\u68c0\u67e5\u65b9\u5757\u4f4d\u7f6e\u662f\u5426\u6709\u6548\u3002\"\"\"\n        for r",
+    "purpose": "\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u4e3b\u7a0b\u5e8f\u5165\u53e3\uff0c\u5305\u542b\u6e38\u620f\u6838\u5fc3\u903b\u8f91\u4e0e\u754c\u9762\u3002",
+    "root)": "n        self.root = root\n        self.root.title(\"\u4fc4\u7f57\u65af\u65b9\u5757\")\n        self.game = TetrisGame()\n        self.canvas = tk.Canvas(root",
+    "row[": "for row in SHAPES[idx]]\n        self.current_color = COLORS[idx]\n        self.current_pos = [0",
+    "self.current_pos)": "n            self.current_piece = rotated\n            return True\n        return False\n\n    def drop(self):\n        \"\"\"\u65b9\u5757\u4e0b\u843d\u3002\"\"\"\n        if not self.move(1",
+    "text=f\"\u5206\u6570": {
+      "draw(self)": "n        \"\"\"\u7ed8\u5236\u6e38\u620f\u754c\u9762\u3002\"\"\"\n        self.canvas.delete('all')\n        for r in range(ROWS):\n            for c in range(COLS):\n                if self.game.board[r][c]:\n                    self.canvas.create_rectangle(\n                        c * CELL_SIZE",
+      "enumerate(row)": "n                    if cell:\n                        self.canvas.create_rectangle(\n                            (self.game.current_pos[1] + c) * CELL_SIZE",
+      "enumerate(self.game.current_piece)": "n                for c",
+      "self.game.current_piece": "n            for r",
+      "self.score_label.config(text=f\"\u5206\u6570": {
+        "update(self)": "n        \"\"\"\u6e38\u620f\u4e3b\u5faa\u73af\u66f4\u65b0\u3002\"\"\"\n        if not self.game.game_over:\n            self.game.drop()\n            self.draw()\n            self.root"
+      }
+    }
+  },
+  "shape_failure_repeat": false
+}

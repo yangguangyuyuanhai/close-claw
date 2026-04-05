@@ -1,0 +1,19 @@
+{
+  "attempt_no": 4,
+  "change_request": "请重新生成 `architect` 工件，并确保它完整满足持久化 schema。失败详情：LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "diagnostics": {},
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/3/artifacts/rework_feedback/architect.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/4/artifacts/skill_selection_plans/architect.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/intent.md",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/4/artifacts/architect_generation_exception.txt"
+  ],
+  "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "generated_at": "2026-04-04T11:29:12.064403+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "architect",
+  "summary": "Steward 回流摘要：`architect` 产出的 `architect` 工件无效。必须重新生成，原因是：LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "target_role": "architect",
+  "token_budget_override": null
+}

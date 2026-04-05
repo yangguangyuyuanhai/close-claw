@@ -1,0 +1,9 @@
+{
+  "checked_files": [
+    "/app/runtime/.sandbox_cache/environments/d5cf775db676/workspace/src/__init__.py",
+    "/app/runtime/.sandbox_cache/environments/d5cf775db676/workspace/src/build_payment_service.py",
+    "/app/runtime/.sandbox_cache/environments/d5cf775db676/workspace/tests/test_build_payment_service.py"
+  ],
+  "failures": [],
+  "passed": true
+}

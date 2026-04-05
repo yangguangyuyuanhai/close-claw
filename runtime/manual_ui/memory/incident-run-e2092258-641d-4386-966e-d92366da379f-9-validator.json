@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-04-04T13:33:49.188411+00:00",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/merge_candidate/manifest.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/execution_report.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/9/validator_report.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json"
+  ],
+  "keywords": [
+    "executor",
+    "implementation_defect"
+  ],
+  "linked_skill_ids": [],
+  "memory_id": "incident-run-e2092258-641d-4386-966e-d92366da379f-9-validator",
+  "memory_type": "incident",
+  "outcome": "human_intervention_required",
+  "problem_pattern": "implementation_defect",
+  "resolution_summary": "Human review required. See intervention options for bounded remediation paths.",
+  "sha256": "152131dee489345d55a3553ead06649cbe43859178d570e1849e884f668e6852",
+  "source_attempt_no": 9,
+  "source_phase": "validator",
+  "source_run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "summary": "\u672c\u6b21\u8fd0\u884c\u51fa\u73b0\u4e86\u81ea\u52a8\u5316\u65e0\u6cd5\u5b89\u5168\u95ed\u73af\u7684\u8fd0\u884c\u65f6/\u9a8c\u8bc1\u5931\u8d25\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u76f4\u63a5\u4fee\u590d\u5b9e\u73b0\uff0c\u8fd8\u662f\u56de\u5230\u4e0a\u6e38\u5951\u7ea6\u91cd\u65b0\u7ea6\u675f\u8fd0\u884c\u5047\u8bbe\u3002",
+  "target_roles": [
+    "architect",
+    "executor"
+  ]
+}

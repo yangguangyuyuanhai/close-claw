@@ -1,0 +1,61 @@
+{
+  "data_constraints": {
+    "required_inputs": [],
+    "success_criteria": [
+      "\u6d4b\u8bd5\u901a\u8fc7",
+      "\u5165\u53e3\u6253\u5370\u9884\u671f\u6d88\u606f"
+    ]
+  },
+  "declared_external_interactions": [],
+  "dependency_requirements": [],
+  "generated_at": "2026-03-30T12:07:56.304866+00:00",
+  "intent_version_id": "v-1",
+  "interface_constraints": {
+    "entry_function": "main",
+    "method": null,
+    "path": null,
+    "service_name": "generated_app"
+  },
+  "module_boundaries": {
+    "generated_app": {
+      "change_type": "minimal_change",
+      "dependencies": [],
+      "responsibilities": [
+        "\u6784\u5efa\u95ee\u5019\u72b6\u6001\u670d\u52a1"
+      ]
+    }
+  },
+  "review_metadata": {
+    "change_necessity_explanation": "Adjusted interface constraints to align with 'explicit_non_goals: \u7f51\u7edc\u96c6\u6210' and 'key_constraints: \u4ec5 Docker \u9a8c\u8bc1'. Removed network-related interface definitions.",
+    "conflict_with_existing_arch": null,
+    "key_design_decisions": [
+      "Removed HTTP method/path to enforce non-network constraint.",
+      "Cleaned dependencies to focus on Python-only logic."
+    ],
+    "main_tradeoffs": [
+      "Prefer minimal change unless intent conflicts with current architecture"
+    ],
+    "new_modified_unchanged_markers": {
+      "generated_app": "modified"
+    },
+    "recommended_review_focus": [
+      "Entry point logic",
+      "State handling correctness"
+    ],
+    "sha256": "71792584ea69069f7e79e1b72b1d5c9e0ef2a1fe7c406b65c17465602f5fc53b"
+  },
+  "sha256": "35fa789d527e7c1541ff51bc1fecab6e8a002fd4685bab48005d0c8e502a1128",
+  "startup_instructions": "python src/generated_app.py",
+  "testing_strategy": {
+    "mock_config": {
+      "network_policy": "deny_by_default"
+    },
+    "mock_strategy": "stub",
+    "sha256": "fc11913bec9caf9f1673a8ff72b778d973dfca868ed7275e97e1f9f493ec3027",
+    "test_command": "pytest tests/",
+    "test_dependencies": [
+      "pytest"
+    ],
+    "test_framework": "pytest"
+  }
+}

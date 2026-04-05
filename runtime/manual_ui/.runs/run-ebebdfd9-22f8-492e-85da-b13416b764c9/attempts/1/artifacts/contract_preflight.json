@@ -1,0 +1,9 @@
+{
+  "failures": [],
+  "generated_at": "2026-04-03T04:22:58.570310+00:00",
+  "passed": true,
+  "sha256": "09b4f1d552fd038a0cc5da2f53c052c7b4e67e9b7d4e798b079c3a5f91ef316f",
+  "warnings": [
+    "\u672a\u58f0\u660e\u5916\u90e8\u4ea4\u4e92\uff1b\u6267\u884c\u6c99\u7bb1\u5c06\u62d2\u7edd\u6240\u6709\u51fa\u7ad9\u6d41\u91cf"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "apply_success": true,
+  "attempt_no": 1,
+  "baseline_check_pass": true,
+  "conflict_detected": false,
+  "conflict_summary": null,
+  "dry_run_result": {
+    "passed": true,
+    "planned_changes": [
+      "src/__init__.py",
+      "src/build_payment_service.py",
+      "tests/test_build_payment_service.py"
+    ]
+  },
+  "generated_at": "2026-03-20T13:46:15.676357+00:00",
+  "next_state": "completed",
+  "post_apply_validation": {
+    "passed": true,
+    "snapshot_ref": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/architecture_snapshots/v-1.json",
+    "snapshot_version": "v-1"
+  },
+  "rollback_success": null,
+  "rollback_triggered": false,
+  "sha256": "5a21d931b11c52878b14c15967ab50c983221b2e109aa0c44dfdef4e5e015927",
+  "side_effect_markers_ref": "/app/runtime/.runs/run-82115bcc-4149-409f-a4ef-c85c81eef5fd/side_effect_markers.json"
+}

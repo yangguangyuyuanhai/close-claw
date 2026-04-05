@@ -1,0 +1,26 @@
+{
+  "attempt_no": 26,
+  "change_request": "请把契约修订为更小、更清晰的实现切片，以便下游生成稳定满足 schema 约束。 已按操作员要求修订：改为回到 architect 继续缩减范围。不要再要求完整俄罗斯方块实现。新的最小切片只保留纯 Python 逻辑：棋盘初始化、单个方块生成、单步下落、触底停止、单行检测与消除、触顶结束。不要引入 pygame，不要做图形界面，不要做网络接口，不要做计分，不要做下一个方块预览，不要做复杂游戏循环，不要扩大文件数量。契约必须明确状态结构与每一步输入输出，方便后续 Tester 和 Executor 以最小 patch 集稳定生成。",
+  "diagnostics": {},
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/artifacts/resolution_decision.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/25/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/intent.md",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/executor_patch_protocol_failure.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/26/artifacts/final_recovery_decision.json"
+  ],
+  "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+  "generated_at": "2026-04-04T14:13:24.125760+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "executor",
+  "summary": "最终恢复报告已获批准，系统将沿 `architect` 继续执行。",
+  "target_role": "architect",
+  "token_budget_override": null
+}

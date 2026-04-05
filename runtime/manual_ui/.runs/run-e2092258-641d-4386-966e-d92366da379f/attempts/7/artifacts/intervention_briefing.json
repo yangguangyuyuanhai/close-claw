@@ -1,0 +1,77 @@
+{
+  "approval_required": true,
+  "attempt_no": 7,
+  "auto_scope_reduction_applied": false,
+  "consecutive_transport_failures": 0,
+  "diagnosis_summary": "\u672c\u6b21\u8fd0\u884c\u51fa\u73b0\u4e86\u81ea\u52a8\u5316\u65e0\u6cd5\u5b89\u5168\u95ed\u73af\u7684\u8fd0\u884c\u65f6/\u9a8c\u8bc1\u5931\u8d25\u3002\u9700\u8981\u7531\u4eba\u5de5\u51b3\u5b9a\uff1a\u662f\u76f4\u63a5\u4fee\u590d\u5b9e\u73b0\uff0c\u8fd8\u662f\u56de\u5230\u4e0a\u6e38\u5951\u7ea6\u91cd\u65b0\u7ea6\u675f\u8fd0\u884c\u5047\u8bbe\u3002",
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/merge_candidate/manifest.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/execution_report.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/7/validator_report.json",
+    "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/dead_letter_snapshot.json"
+  ],
+  "failure_fingerprint": null,
+  "failure_focus_missing_fields": [],
+  "failure_focus_patch_index": null,
+  "failure_focus_path": null,
+  "failure_reason": "implementation_defect",
+  "generated_at": "2026-04-04T13:30:59.717505+00:00",
+  "generated_by": "steward",
+  "issue_type": "runtime_failure",
+  "normalization_applied": null,
+  "options": [
+    {
+      "change_request": "\u8bf7\u91cd\u751f\u6210\u5b9e\u73b0\u5e76\u4fee\u590d\u4ee5\u4e0b\u8fd0\u884c\u65f6\u5931\u8d25\uff1a",
+      "evidence_focus": [
+        "execution_report",
+        "validator_report",
+        "implementation_defect"
+      ],
+      "option_id": "repair_runtime_failure_via_executor",
+      "rationale": "\u5f53\u5951\u7ea6\u4ecd\u7136\u6210\u7acb\u3001\u53ea\u662f\u5b9e\u73b0\u672c\u8eab\u6709\u7f3a\u9677\u65f6\uff0c\u5e94\u4f18\u5148\u9009\u62e9\u8fd9\u4e00\u8def\u5f84\u3002",
+      "route_target": "executor",
+      "sha256": "e982b7e6ca22b5896ed347af8905a8ccede6f8b401f113427ff8d0fc14e94a7f",
+      "skill_seed": {
+        "match_terms": [
+          "runtime error",
+          "validator",
+          "execution_report"
+        ],
+        "problem_pattern": "\u6c99\u7bb1\u6267\u884c\u6216 Validator \u8bc1\u636e\u66b4\u9732\u4e86\u5b9e\u73b0\u5c42\u9762\u7684\u8fd0\u884c\u65f6\u7f3a\u9677\u3002",
+        "resolution_pattern": "\u4ec5\u91cd\u751f\u6210\u4fee\u590d\u5f53\u524d\u8fd0\u884c\u65f6\u7f3a\u9677\u6240\u9700\u7684\u5b9e\u73b0\u5207\u7247\uff0c\u540c\u65f6\u4fdd\u6301\u5df2\u6279\u51c6\u5951\u7ea6\u548c\u6d4b\u8bd5\u4e0d\u53d8\u3002",
+        "sha256": "b62f67168c173236038efc45f5d3b371a0897c61c8b7a5c21fd646b5b4588948",
+        "skill_type": "runtime_defect_repair",
+        "success_signals": [
+          "sandbox execution passed",
+          "validator machine gate passed"
+        ],
+        "target_roles": [
+          "executor"
+        ],
+        "title": "\u6839\u636e\u6267\u884c\u8bc1\u636e\u4fee\u590d\u8fd0\u884c\u65f6\u7f3a\u9677"
+      },
+      "summary": "\u4fdd\u6301\u5df2\u6279\u51c6\u7684\u4e0a\u6e38\u5de5\u4ef6\u4e0d\u53d8\uff0c\u76f4\u63a5\u8981\u6c42 Executor \u4fee\u590d\u5f53\u524d\u8fd0\u884c\u65f6\u7f3a\u9677\u3002",
+      "title": "\u7531 Executor \u4fee\u590d\u8fd0\u884c\u65f6\u9519\u8bef"
+    },
+    {
+      "change_request": "\u8bf7\u6839\u636e\u5f53\u524d\u8fd0\u884c\u65f6\u5931\u8d25\u4fee\u8ba2\u5951\u7ea6\u548c\u542f\u52a8\u5047\u8bbe\uff1aimplementation_defect",
+      "evidence_focus": [
+        "startup assumptions",
+        "runtime failure",
+        "contract mismatch"
+      ],
+      "option_id": "revise_contract_after_runtime_failure",
+      "rationale": "\u5f53\u5931\u8d25\u66b4\u9732\u7684\u662f\u4e0a\u6e38\u8bbe\u8ba1\u9519\u4f4d\u800c\u975e\u5355\u7eaf\u7f16\u7801\u95ee\u9898\u65f6\uff0c\u5e94\u9009\u62e9\u8fd9\u4e00\u8def\u5f84\u3002",
+      "route_target": "architect",
+      "sha256": "4ab7dab4116741b8a99d8beb57741b8ceb5e0bf84e43455fb08b3412b1238599",
+      "skill_seed": null,
+      "summary": "\u5982\u679c\u8fd0\u884c\u65f6\u5931\u8d25\u8bf4\u660e\u5951\u7ea6\u6216\u542f\u52a8\u5047\u8bbe\u672c\u8eab\u4e0d\u5b8c\u6574\uff0c\u5c31\u56de\u5230 Architect \u4fee\u8ba2\u4e0a\u6e38\u7ea6\u675f\u3002",
+      "title": "\u56de\u5230\u5951\u7ea6\u5c42\u4fee\u8ba2\u8fd0\u884c\u5047\u8bbe"
+    }
+  ],
+  "recommended_option_id": "repair_runtime_failure_via_executor",
+  "repair_stage": true,
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "sha256": "af587c4d9947b5b135a86080597d35adb9dbfd18cfe9e8f3bd495ab1756cd638",
+  "source_phase": "validator"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt_no": 2,
+  "change_request": "请把契约修订为更小的交付切片，确保下游实现生成保持稳定。",
+  "diagnostics": {
+    "approval_required": true,
+    "auto_scope_reduction_applied": false,
+    "consecutive_transport_failures": 1,
+    "failure_fingerprint": null,
+    "missing_fields": [],
+    "normalization_applied": null,
+    "patch_index": null,
+    "path": null,
+    "repair_stage": true
+  },
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/intent.md",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/artifacts/llm_calls/executor_context_failed.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/dead_letter_snapshot.json",
+    "/app/runtime/manual_ui/.runs/run-fe4ed033-8714-4f39-887c-fbe6d8a71d78/attempts/2/artifacts/resolution_decision.json"
+  ],
+  "failure_reason": "Remote end closed connection without response",
+  "generated_at": "2026-04-04T11:28:51.014297+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "executor",
+  "summary": "Steward 已记录人工选择的干预方案 `reduce_scope_via_architect`，目标角色为 `architect`。",
+  "target_role": "architect",
+  "token_budget_override": null
+}

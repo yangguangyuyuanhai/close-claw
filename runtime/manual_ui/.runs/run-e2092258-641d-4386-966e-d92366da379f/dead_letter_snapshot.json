@@ -1,0 +1,1226 @@
+{
+  "attempt_no": 30,
+  "created_at": "2026-04-04T14:18:13.832821+00:00",
+  "current_phase": "tester",
+  "failure_fingerprint": null,
+  "intent_version_id": "v-1",
+  "key_log_summary": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "last_failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "loop_trace": [
+    {
+      "attempt_no": 1,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "84db4f39914d0bae4fad90ff3be634efb3dc05126bb7b2e80a7112cb12532cf6",
+      "timestamp": "2026-04-04T13:24:58.473337+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "078ae900056bcd875120183a61376fdb95672838a02f62b76855940279bf0bbb",
+      "timestamp": "2026-04-04T13:24:58.499991+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "853f9d9d81f6db3a9f7eaaf2d710cba6217bd316d88c90f0850a243083ee08cc",
+      "timestamp": "2026-04-04T13:24:58.515368+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "8a976ad671668c84f58f10ae7ff632fa99da8f7db04ac6f152a0c08ea36d6f22",
+      "timestamp": "2026-04-04T13:24:59.005202+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "a0cfe06441c31298d6038d2f882f51b97aefe0ae04dc54f56639d2fd9343c717",
+      "timestamp": "2026-04-04T13:24:59.026556+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "6ee23bfb7ef9bd311ed33f2cc7305b38bcf90b46dfb4c64881c96e5a49374593",
+      "timestamp": "2026-04-04T13:24:59.038300+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "55057687ca72e6c852c3adc123dd8f2104d4879dd8a0936183fe76125a4723a8",
+      "timestamp": "2026-04-04T13:24:59.546645+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "53c6869ea8af4f6399c58a469aa8f61f1946c66d9d1be237bbe7c73310163aee",
+      "timestamp": "2026-04-04T13:24:59.568605+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "04a3e10468861ff7736288a5f580c29ad3098df41bef1da050acf8e3fa2d907a",
+      "timestamp": "2026-04-04T13:24:59.579396+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "e648fe5166e41636a0a6333318fcf4cd9ea765fd8adf62898103ad4a1e0d546e",
+      "timestamp": "2026-04-04T13:24:59.634249+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "final_recovery_report",
+      "sha256": "9baa2c9cc8e6f5ceaca4ccb3f6fea3b7178b3b7de73efa7fac1d9f9db824d10c",
+      "timestamp": "2026-04-04T13:24:59.712108+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "f793d866abd8f715e74cca54523d72cccbd3467ed2c8ebb425a6bfade435eda7",
+      "timestamp": "2026-04-04T13:25:12.141225+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "fd6a7126a84b52f8f8203b048f74224decace65631fbc0b0b44af4e317b9d8d4",
+      "timestamp": "2026-04-04T13:25:15.787546+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "227749f0a35625cf8605cef41c6863662e31a3bc9049b516e882ec14d36e15e7",
+      "timestamp": "2026-04-04T13:25:15.807369+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "08ae4b6bec74b077d7bbe5ac9e7076fc1610003b5cce025c951237f82e0bb2a8",
+      "timestamp": "2026-04-04T13:25:15.819274+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "43b743c0bb9710c4c91ed834bfa504502288a5a63ff7fca6e8af0fbedefbb090",
+      "timestamp": "2026-04-04T13:25:15.864452+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "final_recovery_report",
+      "sha256": "e530d64719750a824c7898e96a13d32935275e430156c9fe6d113d6f448f697e",
+      "timestamp": "2026-04-04T13:25:15.942711+00:00"
+    },
+    {
+      "attempt_no": 4,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "bcd40ab5daab388c65ea43d0bd10105c5f55df1d475cb905e2494d8602d7e5d4",
+      "timestamp": "2026-04-04T13:25:31.734471+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_skill_outcome",
+      "sha256": "d0bf0635baa4f41c981753ba6136897299fed5e76535049f404b3f41f478be1d",
+      "timestamp": "2026-04-04T13:25:34.347931+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "ffdcca7596c01f5dbd48fadb0119b3a9ed28dba1545ffb8c57d066259d2f4d3c",
+      "timestamp": "2026-04-04T13:25:34.367718+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "898f18e34ec6de167be4fc14573bc25cc1e21a95a87e7ec094b2ffe6113c976a",
+      "timestamp": "2026-04-04T13:25:34.378960+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect",
+      "sha256": "609de63b9daef97153637466572a1131955b174a039301539864310f7a8bee11",
+      "timestamp": "2026-04-04T13:25:34.428415+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "final_recovery_report",
+      "sha256": "5ae587a71a42894330d5d3477e57949372dd47f7f83f4525f7aebbc806f09f97",
+      "timestamp": "2026-04-04T13:25:34.513178+00:00"
+    },
+    {
+      "attempt_no": 5,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "architect_rework_feedback",
+      "sha256": "12f90303616ba0da963c167bb1f2b56c3985fc95c5d29c90d4d9241cfe4a12dc",
+      "timestamp": "2026-04-04T13:27:37.720325+00:00"
+    },
+    {
+      "attempt_no": 6,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_skill_outcome",
+      "sha256": "3cdfe55f814da1e04c003c285c2a34c113de4eab308c6d4efa0e911ccfdd9179",
+      "timestamp": "2026-04-04T13:29:32.079374+00:00"
+    },
+    {
+      "attempt_no": 6,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor",
+      "sha256": "d532190a298ac6ff5c0374ece1f3f6240c3d03e94d49020afeed33c1c6e49385",
+      "timestamp": "2026-04-04T13:29:32.145892+00:00"
+    },
+    {
+      "attempt_no": 6,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_intervention_briefing",
+      "sha256": "18d3a0a7b466003b729a019180898e1d5c8b49a97c38835f0beef07dfcea2f86",
+      "timestamp": "2026-04-04T13:29:32.180208+00:00"
+    },
+    {
+      "attempt_no": 6,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "memory_incident_recorded",
+      "sha256": "b8a8a22b6bd5429d5fdf40f214cfcfbf20fb5688f456da110261fe4c246547cd",
+      "timestamp": "2026-04-04T13:29:32.214027+00:00"
+    },
+    {
+      "attempt_no": 6,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_rework_feedback",
+      "sha256": "4b5962b4ca28b685bc829e02106ba4ca827ef50dcc5feb5df89342bd96d02f84",
+      "timestamp": "2026-04-04T13:29:32.335263+00:00"
+    },
+    {
+      "attempt_no": 6,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "human_intervention_resolution",
+      "sha256": "818762ecfdbd55531c382699da02985e18c9bfef0f7a6e8f4c1b8c438afab170",
+      "timestamp": "2026-04-04T13:29:32.426673+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context",
+      "sha256": "57d5a4d7866122972b29280d808201bcc245bbe139a1790f7e4530303bad51bd",
+      "timestamp": "2026-04-04T13:30:56.296991+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "sandbox execution failed",
+      "phase": "executor_harness",
+      "sha256": "ce059caa10636549b434556c67ff27e1367c5ae983ffaecdd49e02bd60e50f7f",
+      "timestamp": "2026-04-04T13:30:59.419142+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "implementation_defect",
+      "phase": "validator",
+      "sha256": "6f76de560ee99fed4eb3244700e13d320f8ca737e10114ba829718e6ecf36e0a",
+      "timestamp": "2026-04-04T13:30:59.608867+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "implementation_defect",
+      "phase": "executor_skill_outcome",
+      "sha256": "9cec66af915bd9160865ca63f6ba3bef72582530beac054ae279e49aa92217a0",
+      "timestamp": "2026-04-04T13:30:59.646470+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "implementation_defect",
+      "phase": "validator",
+      "sha256": "bc3d1e26a759d284150383b77671ffda98a3e126ce4f701e35884db4e994d86a",
+      "timestamp": "2026-04-04T13:30:59.704793+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "implementation_defect",
+      "phase": "validator_intervention_briefing",
+      "sha256": "3579aeb412ecaf10d5ea5c11f1d9a7f539b944d8a6cebd2a578df9adad035951",
+      "timestamp": "2026-04-04T13:30:59.732339+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "implementation_defect",
+      "phase": "memory_incident_recorded",
+      "sha256": "68e920120d46291d24ebc21037418d8799d4eb95bd8ba708d5277dbb42b360ca",
+      "timestamp": "2026-04-04T13:30:59.752939+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "implementation_defect",
+      "phase": "validator_rework_feedback",
+      "sha256": "3fd5c128b34cd0b4fdea15664371bb8e612eb6d553278f01d5b9c67d24059082",
+      "timestamp": "2026-04-04T13:30:59.866380+00:00"
+    },
+    {
+      "attempt_no": 7,
+      "failure_reason": "implementation_defect",
+      "phase": "human_intervention_resolution",
+      "sha256": "f78aed6e1e7c8718e3d7fb6222aa013fb29d5bd8754714c9e5bf19bb7b675d34",
+      "timestamp": "2026-04-04T13:30:59.972721+00:00"
+    },
+    {
+      "attempt_no": 8,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "224a9252119cbe3d8e72c10b682efa94aa16b9d24ff6d76a48dc76b12408ef9d",
+      "timestamp": "2026-04-04T13:33:00.897945+00:00"
+    },
+    {
+      "attempt_no": 8,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "executor_skill_outcome",
+      "sha256": "9efaf2658c07f9706f30dfb6e2373a4eb6bc5e5794a18fb07c53bbaa93e6f2ad",
+      "timestamp": "2026-04-04T13:33:01.013606+00:00"
+    },
+    {
+      "attempt_no": 8,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "executor",
+      "sha256": "cf61885d91e47a6ac13188b08ce83ceb949c04187b57f8afa4684acb4e10b7cb",
+      "timestamp": "2026-04-04T13:33:01.078191+00:00"
+    },
+    {
+      "attempt_no": 8,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "executor_intervention_briefing",
+      "sha256": "2c076fa58457a7eabeb16a75f3fb1c45dda5e6f032940963ba4d9c7e3b9ba841",
+      "timestamp": "2026-04-04T13:33:01.110371+00:00"
+    },
+    {
+      "attempt_no": 8,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "memory_incident_recorded",
+      "sha256": "38ac721e6ba4a9a3d08909df99c709336138dada65ced352796b80b5f4e112a2",
+      "timestamp": "2026-04-04T13:33:01.135760+00:00"
+    },
+    {
+      "attempt_no": 8,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "executor_rework_feedback",
+      "sha256": "7be939d38b238f3a639b92042ef01db4342250fcb1fdedaa44e655285d2f67a9",
+      "timestamp": "2026-04-04T13:33:01.241326+00:00"
+    },
+    {
+      "attempt_no": 8,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "human_intervention_resolution",
+      "sha256": "e102f19c6f34efce94569f255f3493741a6ee827930174681842293c6c8f1e9b",
+      "timestamp": "2026-04-04T13:33:01.335678+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context",
+      "sha256": "ac813f16e3468c55b3e02dcce27db6ea998e2f42d223bb3348718b4974c0aa04",
+      "timestamp": "2026-04-04T13:33:45.643184+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "sandbox execution failed",
+      "phase": "executor_harness",
+      "sha256": "0fda4c61f9c50f1014368538619ed6c1eca1f47508c126c3fb39e56a3998fa67",
+      "timestamp": "2026-04-04T13:33:48.791251+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "implementation_defect",
+      "phase": "validator",
+      "sha256": "eac72f5034e43074d9e719ad6aeaea892455d86340a23c34cad39d4c813285e8",
+      "timestamp": "2026-04-04T13:33:48.988584+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "implementation_defect",
+      "phase": "executor_skill_outcome",
+      "sha256": "2a3ce700d6e26b5243bb6dda5e73ac361710f17a34579b850e28878142bc11eb",
+      "timestamp": "2026-04-04T13:33:49.076334+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "implementation_defect",
+      "phase": "validator",
+      "sha256": "2023e04ea5226aa2e6b95bc8524113859bf4555ddfd635d7a110e52be5820c31",
+      "timestamp": "2026-04-04T13:33:49.146177+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "implementation_defect",
+      "phase": "validator_intervention_briefing",
+      "sha256": "7121a1381bda3c578fb6a15342c7734e87a84ef70aba77877cd3bada68bf4880",
+      "timestamp": "2026-04-04T13:33:49.183359+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "implementation_defect",
+      "phase": "memory_incident_recorded",
+      "sha256": "b516cfe09f20248894979a904b04a3efddc9b914d067b69a051788e86607ae9d",
+      "timestamp": "2026-04-04T13:33:49.201914+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "implementation_defect",
+      "phase": "validator_rework_feedback",
+      "sha256": "0dc2d95d343437eb2ff17bdf80c1c9fd5c6424b49681c4d53dadd0f9aa3d1237",
+      "timestamp": "2026-04-04T13:33:49.320802+00:00"
+    },
+    {
+      "attempt_no": 9,
+      "failure_reason": "implementation_defect",
+      "phase": "human_intervention_resolution",
+      "sha256": "d63466c6e55b69b0e43aff422ebbde423287a3b24546473bbd0a8de5a4286319",
+      "timestamp": "2026-04-04T13:33:49.415500+00:00"
+    },
+    {
+      "attempt_no": 10,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_skill_outcome",
+      "sha256": "1e71daa70e4e87a7f245bf29d569ee2a41de7538d901e757e9e69597936511ea",
+      "timestamp": "2026-04-04T13:34:44.594486+00:00"
+    },
+    {
+      "attempt_no": 10,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor",
+      "sha256": "2f5671934d6c1d1321fc8b999944309c089b08a6c13879bbd719d18f89314b33",
+      "timestamp": "2026-04-04T13:34:44.664079+00:00"
+    },
+    {
+      "attempt_no": 10,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_intervention_briefing",
+      "sha256": "2efc8c5ba116b05de4e2778caeb9d449f20c3cc5277493ff64dae3e34720e412",
+      "timestamp": "2026-04-04T13:34:44.693882+00:00"
+    },
+    {
+      "attempt_no": 10,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "memory_incident_recorded",
+      "sha256": "b98ba136396717042b185bc5a5562143dd3c0a1a3a6916b287500ad491893cec",
+      "timestamp": "2026-04-04T13:34:44.715986+00:00"
+    },
+    {
+      "attempt_no": 10,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_rework_feedback",
+      "sha256": "688ec9af349110c917c07924c486a6f4835bd2c1faf0662469994f68968f6b02",
+      "timestamp": "2026-04-04T13:34:44.858217+00:00"
+    },
+    {
+      "attempt_no": 10,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "human_intervention_resolution",
+      "sha256": "44c554d63d927e44281509bebdeba81756040b6b3371c4b615460973f4d39ced",
+      "timestamp": "2026-04-04T13:34:44.950509+00:00"
+    },
+    {
+      "attempt_no": 11,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_skill_outcome",
+      "sha256": "3d3cb3efbbceb9236c5e4169ee3ea7de9269a309b33a072c98a0be014006238a",
+      "timestamp": "2026-04-04T13:36:01.352992+00:00"
+    },
+    {
+      "attempt_no": 11,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor",
+      "sha256": "b472ce589b3329858a0d45134365c561d8652a01eb3bb8422eadc57d55d3b693",
+      "timestamp": "2026-04-04T13:36:01.430490+00:00"
+    },
+    {
+      "attempt_no": 11,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_intervention_briefing",
+      "sha256": "d137c7b6e38799045c123067db5dd051dfb41dfe21e9620882a29df7cc25cf34",
+      "timestamp": "2026-04-04T13:36:01.466326+00:00"
+    },
+    {
+      "attempt_no": 11,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "memory_incident_recorded",
+      "sha256": "6425d8c71aa9c08b1371affcb64a560618703d730a4ffeb25927740386a95283",
+      "timestamp": "2026-04-04T13:36:01.488779+00:00"
+    },
+    {
+      "attempt_no": 11,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "final_recovery_report",
+      "sha256": "a18556c3c4e13060285dda069b36644c83df91120c75c51afab4faa2e3a1aa7a",
+      "timestamp": "2026-04-04T13:36:01.584762+00:00"
+    },
+    {
+      "attempt_no": 11,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_rework_feedback",
+      "sha256": "dd5c308885b73013e1c37923091391d27b69ce19f66f643a1e374dd3958fe153",
+      "timestamp": "2026-04-04T13:36:36.737519+00:00"
+    },
+    {
+      "attempt_no": 12,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "505431d19f1ac7bcc48bbbed1f8251d93754ba43c4300cc89f2b3c965ce2f825",
+      "timestamp": "2026-04-04T13:37:36.257273+00:00"
+    },
+    {
+      "attempt_no": 12,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `operation`. detail=expected `add` but received `modify`. failure_fingerprint=3e33337212e176a5",
+      "phase": "executor_skill_outcome",
+      "sha256": "7b31988bf5e13f284207005f52c372073fe591f6336194e42c90d35b7cd8dc3a",
+      "timestamp": "2026-04-04T13:37:36.368850+00:00"
+    },
+    {
+      "attempt_no": 12,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `operation`. detail=expected `add` but received `modify`. failure_fingerprint=3e33337212e176a5",
+      "phase": "executor",
+      "sha256": "8b4721b991c5a74b7c092700300bce56f932e0bd16375272161fedfecc4531fd",
+      "timestamp": "2026-04-04T13:37:36.449195+00:00"
+    },
+    {
+      "attempt_no": 12,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `operation`. detail=expected `add` but received `modify`. failure_fingerprint=3e33337212e176a5",
+      "phase": "executor_intervention_briefing",
+      "sha256": "0f2f2072db3e754ba5bd65aa8cad461187a9729ad69cbf3e08647cdd54028287",
+      "timestamp": "2026-04-04T13:37:36.491316+00:00"
+    },
+    {
+      "attempt_no": 12,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `operation`. detail=expected `add` but received `modify`. failure_fingerprint=3e33337212e176a5",
+      "phase": "memory_incident_recorded",
+      "sha256": "c9459a35c0646f3aa1ef9a98ea3a7a94b859dc68fc9a6e57090e7eab6d6a531d",
+      "timestamp": "2026-04-04T13:37:36.517648+00:00"
+    },
+    {
+      "attempt_no": 12,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `operation`. detail=expected `add` but received `modify`. failure_fingerprint=3e33337212e176a5",
+      "phase": "executor_rework_feedback",
+      "sha256": "0c44b6c67728385de0fbc07ecf139c7654d21b135a73e221dc3a5392632cccb4",
+      "timestamp": "2026-04-04T13:37:36.627496+00:00"
+    },
+    {
+      "attempt_no": 12,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `operation`. detail=expected `add` but received `modify`. failure_fingerprint=3e33337212e176a5",
+      "phase": "human_intervention_resolution",
+      "sha256": "1f780584348228e6d3e2e6b44fb22a03c745864a457cf619ed51aff35bf5675a",
+      "timestamp": "2026-04-04T13:37:36.711529+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context",
+      "sha256": "6ef6ce44d1eb70e7459a44d486f845ffbf58278f22591d8373ae477e864842af",
+      "timestamp": "2026-04-04T13:39:04.355169+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "sandbox execution failed",
+      "phase": "executor_harness",
+      "sha256": "bfdb0097cce4ea6f84765e70799191d790477338f45348104c871bb73784daaa",
+      "timestamp": "2026-04-04T13:39:08.299664+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "implementation_defect",
+      "phase": "validator",
+      "sha256": "9247e404befa1c3961f2f07fd07c29c13749505b25a314f3c1f69da882a06f49",
+      "timestamp": "2026-04-04T13:39:08.491360+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "implementation_defect",
+      "phase": "executor_skill_outcome",
+      "sha256": "192a0db27c2003558233a28bdb4bd0be8003595d2acb9e1f3eda2cf91780950b",
+      "timestamp": "2026-04-04T13:39:08.531681+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "implementation_defect",
+      "phase": "validator",
+      "sha256": "aec521d15fb0b20379c0b08f939aedfc38ead29b64dd2e9b3250eae16489a84c",
+      "timestamp": "2026-04-04T13:39:08.604105+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "implementation_defect",
+      "phase": "validator_intervention_briefing",
+      "sha256": "76f056cd471bba20d53c0218095ac75d9925c5f577c8caeb5ba2de9ea03a3be7",
+      "timestamp": "2026-04-04T13:39:08.641743+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "implementation_defect",
+      "phase": "memory_incident_recorded",
+      "sha256": "9d1b4066b3d08873432940afd47d45f150bd507b2151ca44656341a0beb4b3f1",
+      "timestamp": "2026-04-04T13:39:08.668103+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "implementation_defect",
+      "phase": "validator_rework_feedback",
+      "sha256": "ba4a9cbc57151567ec459e00f33bccc21a237966d136bdee06c9731b244cce83",
+      "timestamp": "2026-04-04T13:39:08.788181+00:00"
+    },
+    {
+      "attempt_no": 13,
+      "failure_reason": "implementation_defect",
+      "phase": "human_intervention_resolution",
+      "sha256": "d54c8874e7569fd820ea8a15821a0dd5e8a16e2f5964454d0c51f9878c9042f4",
+      "timestamp": "2026-04-04T13:39:08.884315+00:00"
+    },
+    {
+      "attempt_no": 14,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=16c5818fb7f3106d",
+      "phase": "executor_skill_outcome",
+      "sha256": "4eecaee2a55c5a102df40ab6efa089ca44414867fcb450c8ddfac6c3b8212767",
+      "timestamp": "2026-04-04T13:40:00.461568+00:00"
+    },
+    {
+      "attempt_no": 14,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=16c5818fb7f3106d",
+      "phase": "executor",
+      "sha256": "1b9009a10f2968f9d350bd6f467456457354aa99b1a8455c4864e16119663ca6",
+      "timestamp": "2026-04-04T13:40:00.545324+00:00"
+    },
+    {
+      "attempt_no": 14,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=16c5818fb7f3106d",
+      "phase": "executor_intervention_briefing",
+      "sha256": "ecf82bcb939a4a351fb07529b26369c0fbf15618dc25fbb7288bf27ee1051253",
+      "timestamp": "2026-04-04T13:40:00.576870+00:00"
+    },
+    {
+      "attempt_no": 14,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=16c5818fb7f3106d",
+      "phase": "memory_incident_recorded",
+      "sha256": "a5e0be8fa17ae71afb640381974fcc6b5910d1dcbd4fae13165fe41a18624c66",
+      "timestamp": "2026-04-04T13:40:00.605903+00:00"
+    },
+    {
+      "attempt_no": 14,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=16c5818fb7f3106d",
+      "phase": "executor_rework_feedback",
+      "sha256": "ecb447ad48f4f773060194b7d401ce503a96136c943fb4d65a72f217940627ba",
+      "timestamp": "2026-04-04T13:40:00.722102+00:00"
+    },
+    {
+      "attempt_no": 14,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=16c5818fb7f3106d",
+      "phase": "human_intervention_resolution",
+      "sha256": "9e2aa4f39cbdcf6d41693dc794804c7a1858b77ccc4b573655afb6f1223e33f8",
+      "timestamp": "2026-04-04T13:40:00.826932+00:00"
+    },
+    {
+      "attempt_no": 15,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_skill_outcome",
+      "sha256": "fcac8a06533dedde16912a407676946c6eedc2cf5478828556555567c0653124",
+      "timestamp": "2026-04-04T13:41:03.406879+00:00"
+    },
+    {
+      "attempt_no": 15,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor",
+      "sha256": "73ad3484a2ff740c28993bd05a391b1194e862050a1340efb3c2cea9983926e6",
+      "timestamp": "2026-04-04T13:41:03.484438+00:00"
+    },
+    {
+      "attempt_no": 15,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_intervention_briefing",
+      "sha256": "241b0751888576a9363ed1cb4793d8eb5aadf23e5c2a007d588eab7f82e04efc",
+      "timestamp": "2026-04-04T13:41:03.508488+00:00"
+    },
+    {
+      "attempt_no": 15,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "memory_incident_recorded",
+      "sha256": "0230777671875d33886c88b5c491f7866ee2a8536ac465246997f4d9f3d61a9d",
+      "timestamp": "2026-04-04T13:41:03.522391+00:00"
+    },
+    {
+      "attempt_no": 15,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "final_recovery_report",
+      "sha256": "f81bbcde51d9942e48e7d8974982a11dcb259dfb6b48f4b2a5f881c47f19eb0f",
+      "timestamp": "2026-04-04T13:41:03.584616+00:00"
+    },
+    {
+      "attempt_no": 15,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_rework_feedback",
+      "sha256": "570e7a1201544bef9d1134e4dbdd42d1411e3ab5bc98f9d74dd7a8a1b7440ee9",
+      "timestamp": "2026-04-04T13:42:20.959997+00:00"
+    },
+    {
+      "attempt_no": 16,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor_skill_outcome",
+      "sha256": "b8af9f1492b0664e439bc2d26a713c33f9ce3376ad6e5ef7361f11975e098c66",
+      "timestamp": "2026-04-04T13:42:22.946033+00:00"
+    },
+    {
+      "attempt_no": 16,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor",
+      "sha256": "e22f60d906f216be5ba9bf674316e9eb730b63d9cb2468487fd55cfe90bef46d",
+      "timestamp": "2026-04-04T13:42:23.031148+00:00"
+    },
+    {
+      "attempt_no": 16,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor_intervention_briefing",
+      "sha256": "b718ebf84afff95df7f016325d1d1d2261f1ab021c5303d8ce1696e435026ff1",
+      "timestamp": "2026-04-04T13:42:23.057456+00:00"
+    },
+    {
+      "attempt_no": 16,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "memory_incident_recorded",
+      "sha256": "694ab3d3be2a08cc3f16dcfdcbd937d6f39c05807d11fbee8725b65aaf32a162",
+      "timestamp": "2026-04-04T13:42:23.079836+00:00"
+    },
+    {
+      "attempt_no": 16,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "executor_rework_feedback",
+      "sha256": "0d720b95b5cf29d44e5295fdf565cfb94f65d7645401b742553707d08896b5e7",
+      "timestamp": "2026-04-04T13:42:23.223195+00:00"
+    },
+    {
+      "attempt_no": 16,
+      "failure_reason": "GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "human_intervention_resolution",
+      "sha256": "9a6c27702fff193c13b5a3a08e657fd341159b3c87c7da68f47fe90da889cd0f",
+      "timestamp": "2026-04-04T13:42:23.309097+00:00"
+    },
+    {
+      "attempt_no": 17,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "a3387432b86746431f0938311fcc9c6dccea5b81d2be8ae2413576e0a3a5f510",
+      "timestamp": "2026-04-04T13:43:15.558947+00:00"
+    },
+    {
+      "attempt_no": 17,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_skill_outcome",
+      "sha256": "4c2f83aba71c18f893ba148db5b50b42073838ee2f70e541f0b471f35ced099d",
+      "timestamp": "2026-04-04T13:43:15.679638+00:00"
+    },
+    {
+      "attempt_no": 17,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor",
+      "sha256": "c9b8cf8e450571eb9e6dfef83089768f30e21eebac3cc3cafa1b5d47201fde7b",
+      "timestamp": "2026-04-04T13:43:15.772543+00:00"
+    },
+    {
+      "attempt_no": 17,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_intervention_briefing",
+      "sha256": "6f3f115d555bc6b6078977d325eb765bb792eb78cdacc14e7c96ff6724a2cf89",
+      "timestamp": "2026-04-04T13:43:15.810937+00:00"
+    },
+    {
+      "attempt_no": 17,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "memory_incident_recorded",
+      "sha256": "f3a543a4c9a609c266e8d30c35cc5529551c5fb4575d9d530f4a45dec722e4a8",
+      "timestamp": "2026-04-04T13:43:15.843808+00:00"
+    },
+    {
+      "attempt_no": 17,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_rework_feedback",
+      "sha256": "50c2159e2ce9ad0347606a22b7e5acecb796f8f5230972bf70747be234ba5ef3",
+      "timestamp": "2026-04-04T13:43:15.955152+00:00"
+    },
+    {
+      "attempt_no": 17,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "human_intervention_resolution",
+      "sha256": "9faa3fe4f3d7961f2e12cfe39e5574b34202c08d6528614c88133e069aaf9633",
+      "timestamp": "2026-04-04T13:43:16.049720+00:00"
+    },
+    {
+      "attempt_no": 18,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "e2f9442219173e329e09e17c23aff37fe946b3a83dfd946acb9df8bd2e865601",
+      "timestamp": "2026-04-04T13:44:47.739944+00:00"
+    },
+    {
+      "attempt_no": 18,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_skill_outcome",
+      "sha256": "5c51c046af26c02818709f7be0edd42ef083fb5dc15d90a0a56ffd8a73d6392c",
+      "timestamp": "2026-04-04T13:44:47.865175+00:00"
+    },
+    {
+      "attempt_no": 18,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor",
+      "sha256": "41fd8770ce9f94fe29c990a97425a84fa83b701ff4591b62ae651f86f3fc25d3",
+      "timestamp": "2026-04-04T13:44:47.952307+00:00"
+    },
+    {
+      "attempt_no": 18,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_intervention_briefing",
+      "sha256": "b79e3680d57105f5762daca606f70b61c88904511934d7ddca2fb8dce91cc01f",
+      "timestamp": "2026-04-04T13:44:47.989564+00:00"
+    },
+    {
+      "attempt_no": 18,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "memory_incident_recorded",
+      "sha256": "33c4bed25b3c269f1b173df1f9fbd1b4a86475b0b402ee948fb8393ae7aeefa3",
+      "timestamp": "2026-04-04T13:44:48.013419+00:00"
+    },
+    {
+      "attempt_no": 18,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "final_recovery_report",
+      "sha256": "dd878c61089c23ecc1c657304bd49e0c35463cb100e513bdc6fd057c961f0882",
+      "timestamp": "2026-04-04T13:44:48.071448+00:00"
+    },
+    {
+      "attempt_no": 18,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=b6e76c9542517f90",
+      "phase": "executor_rework_feedback",
+      "sha256": "a9b70ef6e4a2f66f9098aa6302b2fafafc6ffb210ecf29d81f0a01eb315c37ec",
+      "timestamp": "2026-04-04T13:46:52.486741+00:00"
+    },
+    {
+      "attempt_no": 19,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_skill_outcome",
+      "sha256": "ce483e40d1951aad7da8ddbd90b5bc6aabca762c1eb8223571230f1e6b6b1899",
+      "timestamp": "2026-04-04T13:48:23.185750+00:00"
+    },
+    {
+      "attempt_no": 19,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_rework_feedback",
+      "sha256": "4ef1e51d0e12d555f474a0c0fbe61834db580dff0d92e49b9fe625663c2a0b23",
+      "timestamp": "2026-04-04T13:48:23.206487+00:00"
+    },
+    {
+      "attempt_no": 19,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester",
+      "sha256": "7982e5ebf4a32235806c47ed297b10fe83ae7d5a791805fc2694afbaf643b0c2",
+      "timestamp": "2026-04-04T13:48:23.215486+00:00"
+    },
+    {
+      "attempt_no": 20,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_skill_outcome",
+      "sha256": "146f99ea1dc0bd2697b96137510d51ba2c9a963cf9f86a85e82baa742b44c9ab",
+      "timestamp": "2026-04-04T13:53:15.918813+00:00"
+    },
+    {
+      "attempt_no": 20,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor",
+      "sha256": "087eb84b764afe14c4724f92870b75c3b9479e507dee462da575936acb56befc",
+      "timestamp": "2026-04-04T13:53:16.005457+00:00"
+    },
+    {
+      "attempt_no": 20,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_intervention_briefing",
+      "sha256": "9916b8d11b9842a08faf5aad65858eee873100e969c685be3d38381565d0566a",
+      "timestamp": "2026-04-04T13:53:16.036534+00:00"
+    },
+    {
+      "attempt_no": 20,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "memory_incident_recorded",
+      "sha256": "0e2622c40c2f34f70e610396fe2b16ab4f60e37d864a256c10d8d7f5f689631c",
+      "timestamp": "2026-04-04T13:53:16.059951+00:00"
+    },
+    {
+      "attempt_no": 20,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "final_recovery_report",
+      "sha256": "5d9dcdd23c094cd176a399cd06cb2150d546c4ea6f9808556d245fc80985ba26",
+      "timestamp": "2026-04-04T13:53:16.164423+00:00"
+    },
+    {
+      "attempt_no": 20,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_rework_feedback",
+      "sha256": "03e057d25cb7e24d86c02f80f318ffd2747c4aa81a50dbbc3fd89c82f52e247a",
+      "timestamp": "2026-04-04T13:54:46.871784+00:00"
+    },
+    {
+      "attempt_no": 21,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "e54d438de6c10814abbab13356ca5eee48497a62e20da91f47dbec28631fe49d",
+      "timestamp": "2026-04-04T13:56:30.694220+00:00"
+    },
+    {
+      "attempt_no": 21,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "executor_skill_outcome",
+      "sha256": "9996e0b54e2e2bc4be8779823cfb52b1bdea39e1107f2d3500f39c8d61ff405a",
+      "timestamp": "2026-04-04T13:56:30.816617+00:00"
+    },
+    {
+      "attempt_no": 21,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "executor",
+      "sha256": "ffe54bad44bedceb0c852114077d0a08d582b5d715fc849abe58a22dcce200f5",
+      "timestamp": "2026-04-04T13:56:30.915398+00:00"
+    },
+    {
+      "attempt_no": 21,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "executor_intervention_briefing",
+      "sha256": "8b7fc1e39d46e25486a3b6da95e37ff453a330d69dd3f6722478f96daf2b3c55",
+      "timestamp": "2026-04-04T13:56:30.946807+00:00"
+    },
+    {
+      "attempt_no": 21,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "memory_incident_recorded",
+      "sha256": "c994ab70a59381da7226b91402cebcdc0368e42495246b3aa3f4961f0b52ae5e",
+      "timestamp": "2026-04-04T13:56:30.969777+00:00"
+    },
+    {
+      "attempt_no": 21,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "executor_rework_feedback",
+      "sha256": "560a7030b5e5e46ce83e08480027db06af5a086db543e6a748061026e1f44824",
+      "timestamp": "2026-04-04T13:56:31.110707+00:00"
+    },
+    {
+      "attempt_no": 21,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received str. failure_fingerprint=4e75585d3e3a5450",
+      "phase": "human_intervention_resolution",
+      "sha256": "6287bf578539019b1e136901beb3d221eb62d871efd056c30b5a2a3990b06923",
+      "timestamp": "2026-04-04T13:56:31.219326+00:00"
+    },
+    {
+      "attempt_no": 22,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_skill_outcome",
+      "sha256": "f2c25a372920547027d1d0ae64999c8f8b648ca45bd6e7827b6bbb11c02a32b1",
+      "timestamp": "2026-04-04T13:57:17.452132+00:00"
+    },
+    {
+      "attempt_no": 22,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor",
+      "sha256": "08924e1742188bef49e02cd1f020dd41ae4b437b3445b594b65abb3b2ae00537",
+      "timestamp": "2026-04-04T13:57:17.544738+00:00"
+    },
+    {
+      "attempt_no": 22,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_intervention_briefing",
+      "sha256": "692365bc0836a7b72664fca0aa42880129a797d80489370f5244958a11a88218",
+      "timestamp": "2026-04-04T13:57:17.589118+00:00"
+    },
+    {
+      "attempt_no": 22,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "memory_incident_recorded",
+      "sha256": "250dfbb09e4b6a0ed2a3dec00b4dbe5a8afcd47925429880e84fa979b7f54b84",
+      "timestamp": "2026-04-04T13:57:17.614704+00:00"
+    },
+    {
+      "attempt_no": 22,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "final_recovery_report",
+      "sha256": "f9295207e8d60e1b21367e716ffe438eddef49eef09d7bad6855ab75b4166fc7",
+      "timestamp": "2026-04-04T13:57:17.699972+00:00"
+    },
+    {
+      "attempt_no": 22,
+      "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+      "phase": "executor_rework_feedback",
+      "sha256": "d8802880f5ac2b850620a146b4dfb1e8830f4fb4ecf6ccc500adea4561d5b447",
+      "timestamp": "2026-04-04T14:00:07.631332+00:00"
+    },
+    {
+      "attempt_no": 23,
+      "failure_reason": "\u9700\u8981\u518d\u6b21\u4fee\u8ba2",
+      "phase": "architect_gate",
+      "sha256": "c8ba1075f181ce37a40035f62825ecd94cbf2744cc55ea5e56353c36c66ab447",
+      "timestamp": "2026-04-04T14:02:02.236372+00:00"
+    },
+    {
+      "attempt_no": 23,
+      "failure_reason": "architect gate rejected for regeneration",
+      "phase": "architect_skill_outcome",
+      "sha256": "bd4de6ab03384fd0d2b1053fa4686acdfee48d389985fa0a164dcb41431a1eb8",
+      "timestamp": "2026-04-04T14:02:02.284356+00:00"
+    },
+    {
+      "attempt_no": 24,
+      "failure_reason": "\u5f53\u524d\u5951\u7ea6\u4ecd\u7136\u4e0d\u591f\u6536\u655b\u3002\u4e0d\u8981\u5f15\u5165 pygame\uff0c\u4e0d\u8981\u5148\u505a\u56fe\u5f62\u754c\u9762\u3002\u8bf7\u6536\u655b\u5230\u7eaf Python \u7684\u6700\u5c0f\u4fc4\u7f57\u65af\u65b9\u5757\u903b\u8f91\u6a21\u5757\uff1a\u4ec5\u4fdd\u7559\u68cb\u76d8\u72b6\u6001\u3001\u5f53\u524d\u65b9\u5757\u3001\u751f\u6210\u3001\u4e0b\u843d\u3001\u5de6\u53f3\u79fb\u52a8\u3001\u65cb\u8f6c\u3001\u5355\u884c\u6d88\u9664\u3001\u89e6\u9876\u7ed3\u675f\u3002\u6a21\u5757\u8fb9\u754c\u4e5f\u8981\u6e05\u7406\u4e3a\u5355\u4e00\u6e38\u620f\u903b\u8f91\u57df\uff0c\u4e0d\u8981\u4fdd\u7559 generated_app \u8fd9\u7c7b\u65e7\u6b8b\u7559\u6a21\u5757\u540d\u3002\u542f\u52a8\u65b9\u5f0f\u5e94\u670d\u52a1\u4e8e\u7eaf\u903b\u8f91\u9a8c\u8bc1\u4e0e\u6d4b\u8bd5\uff0c\u800c\u4e0d\u662f\u56fe\u5f62\u754c\u9762\u8fd0\u884c\u3002",
+      "phase": "architect_gate",
+      "sha256": "0d3303bd1e2a5bde9512c91c76a02d0cfc13201d0a746fd01c2c2c59c8098d3f",
+      "timestamp": "2026-04-04T14:04:23.155758+00:00"
+    },
+    {
+      "attempt_no": 24,
+      "failure_reason": "architect gate rejected for regeneration",
+      "phase": "architect_skill_outcome",
+      "sha256": "1497d79ee382d5239256c31e81d4ca755733f07fcb33ae385c69c29d115c0318",
+      "timestamp": "2026-04-04T14:04:23.201617+00:00"
+    },
+    {
+      "attempt_no": 25,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "4d8ee7845f71d82ddeba7222aa20305f433387882ada33776fc6e142c08b6f97",
+      "timestamp": "2026-04-04T14:08:33.842264+00:00"
+    },
+    {
+      "attempt_no": 25,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "executor_skill_outcome",
+      "sha256": "f56b164cf260cf5707af2000f7a11c5b3f8c3c91d76744f53015a47fb9a4c38b",
+      "timestamp": "2026-04-04T14:08:33.988158+00:00"
+    },
+    {
+      "attempt_no": 25,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "executor",
+      "sha256": "3a34fef9c7e5ae736256b5f05f40323990c777d9cd712b3a8c69e0d06453d404",
+      "timestamp": "2026-04-04T14:08:34.099104+00:00"
+    },
+    {
+      "attempt_no": 25,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "executor_intervention_briefing",
+      "sha256": "f9465ad1303d0b350d14bb6d5385872f793e3b5d7c22fab84a44b3b467c2b868",
+      "timestamp": "2026-04-04T14:08:34.128100+00:00"
+    },
+    {
+      "attempt_no": 25,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "memory_incident_recorded",
+      "sha256": "23178b93be6a6c3e686adcb1f3543d59c441da889c8a41d6676bc5ef1c33b56f",
+      "timestamp": "2026-04-04T14:08:34.156536+00:00"
+    },
+    {
+      "attempt_no": 25,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "executor_rework_feedback",
+      "sha256": "037e11b87bc7e7f7fee1eb574c87234ff77a7819ed7ff89c20f51706198b2e67",
+      "timestamp": "2026-04-04T14:08:34.314020+00:00"
+    },
+    {
+      "attempt_no": 25,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "human_intervention_resolution",
+      "sha256": "bded15d71b2261deb614c5febd38cdf121a2c942ec8b4935f9271f18d2e8ad26",
+      "timestamp": "2026-04-04T14:08:34.403533+00:00"
+    },
+    {
+      "attempt_no": 26,
+      "failure_reason": "token_budget_warning",
+      "phase": "executor_context_failed",
+      "sha256": "026afd5c6558ad97f9d7594c9b74722f0075bfeea0c6824e28b6f7199bc59c7e",
+      "timestamp": "2026-04-04T14:09:39.173253+00:00"
+    },
+    {
+      "attempt_no": 26,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "executor_skill_outcome",
+      "sha256": "b20a306c93f0331011e91fc2f0642b2c262b1b8197c429713ff6cedbf5c68357",
+      "timestamp": "2026-04-04T14:09:39.279978+00:00"
+    },
+    {
+      "attempt_no": 26,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "executor",
+      "sha256": "fa328ca12c3a7f0442d8838014be57c7ede8f0101b9cc68d0bce7fc76ed77aaf",
+      "timestamp": "2026-04-04T14:09:39.385158+00:00"
+    },
+    {
+      "attempt_no": 26,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "executor_intervention_briefing",
+      "sha256": "6d73de82fef1575221ecd90afb607440358390a9f754102322ceabc4409d8e47",
+      "timestamp": "2026-04-04T14:09:39.417663+00:00"
+    },
+    {
+      "attempt_no": 26,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "memory_incident_recorded",
+      "sha256": "6e9ffc76ac3975794e41932df17ebbdd9aac38fd11f7f115f32e96f937172755",
+      "timestamp": "2026-04-04T14:09:39.441284+00:00"
+    },
+    {
+      "attempt_no": 26,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "final_recovery_report",
+      "sha256": "f78839f0ad51c91ebd2bf09d56c448ba5f8602ec36d9e206cb92446d01b619ed",
+      "timestamp": "2026-04-04T14:09:39.588174+00:00"
+    },
+    {
+      "attempt_no": 26,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[1]` item. Each FilePatch must define `patches`. detail=expected an object, received int. failure_fingerprint=cb3fbfe338e006be",
+      "phase": "executor_rework_feedback",
+      "sha256": "7d13573f9566b729f7238c6fc2f3c584d65ff63e3db91c2cf36843bf3693ed90",
+      "timestamp": "2026-04-04T14:13:24.144848+00:00"
+    },
+    {
+      "attempt_no": 27,
+      "failure_reason": "LLMBackendError: GLM backend HTTP 500: {\"error\":{\"code\":\"1234\",\"message\":\"\u7f51\u7edc\u9519\u8bef\uff0c\u9519\u8befid\uff1a2026040422134683462516b1184d74\uff0c\u8bf7\u8054\u7cfb\u5ba2\u670d\u3002\"}}",
+      "phase": "architect_skill_outcome",
+      "sha256": "0091621ea203356a401ee81690f2031b70540765b70001a093bbbe290c19abc7",
+      "timestamp": "2026-04-04T14:14:17.029648+00:00"
+    },
+    {
+      "attempt_no": 27,
+      "failure_reason": "LLMBackendError: GLM backend HTTP 500: {\"error\":{\"code\":\"1234\",\"message\":\"\u7f51\u7edc\u9519\u8bef\uff0c\u9519\u8befid\uff1a2026040422134683462516b1184d74\uff0c\u8bf7\u8054\u7cfb\u5ba2\u670d\u3002\"}}",
+      "phase": "architect_rework_feedback",
+      "sha256": "92ca68bb5a81a8d5160f8df3eec09e02ba51d315ede01e10c37e98f53deb1452",
+      "timestamp": "2026-04-04T14:14:17.049974+00:00"
+    },
+    {
+      "attempt_no": 27,
+      "failure_reason": "LLMBackendError: GLM backend HTTP 500: {\"error\":{\"code\":\"1234\",\"message\":\"\u7f51\u7edc\u9519\u8bef\uff0c\u9519\u8befid\uff1a2026040422134683462516b1184d74\uff0c\u8bf7\u8054\u7cfb\u5ba2\u670d\u3002\"}}",
+      "phase": "architect",
+      "sha256": "65f840c19934b528ac53b351dd3d28bca95402f54c955b9cdf89a6a0f9360f0f",
+      "timestamp": "2026-04-04T14:14:17.060581+00:00"
+    },
+    {
+      "attempt_no": 27,
+      "failure_reason": "LLMBackendError: GLM backend HTTP 500: {\"error\":{\"code\":\"1234\",\"message\":\"\u7f51\u7edc\u9519\u8bef\uff0c\u9519\u8befid\uff1a2026040422134683462516b1184d74\uff0c\u8bf7\u8054\u7cfb\u5ba2\u670d\u3002\"}}",
+      "phase": "architect",
+      "sha256": "93b8783c54e11fd499f3b0a383aa34396656a49d803159a3eba98625751d868b",
+      "timestamp": "2026-04-04T14:14:17.155184+00:00"
+    },
+    {
+      "attempt_no": 27,
+      "failure_reason": "LLMBackendError: GLM backend HTTP 500: {\"error\":{\"code\":\"1234\",\"message\":\"\u7f51\u7edc\u9519\u8bef\uff0c\u9519\u8befid\uff1a2026040422134683462516b1184d74\uff0c\u8bf7\u8054\u7cfb\u5ba2\u670d\u3002\"}}",
+      "phase": "final_recovery_report",
+      "sha256": "7a1a3709e488219a410fd432047e9f9947d7bed79e3c65521669d28f6388a7dc",
+      "timestamp": "2026-04-04T14:14:17.234314+00:00"
+    },
+    {
+      "attempt_no": 27,
+      "failure_reason": "LLMBackendError: GLM backend HTTP 500: {\"error\":{\"code\":\"1234\",\"message\":\"\u7f51\u7edc\u9519\u8bef\uff0c\u9519\u8befid\uff1a2026040422134683462516b1184d74\uff0c\u8bf7\u8054\u7cfb\u5ba2\u670d\u3002\"}}",
+      "phase": "architect_rework_feedback",
+      "sha256": "dcd7550c3c408a00c0572aacf1bee97063c85ef840ed1d7b1e451240d3d4359b",
+      "timestamp": "2026-04-04T14:15:54.214647+00:00"
+    },
+    {
+      "attempt_no": 28,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_skill_outcome",
+      "sha256": "524780a6f07cb7dd7a25e8e170b18326faaa943acbb3aec433fd4d8be88bedca",
+      "timestamp": "2026-04-04T14:17:29.395378+00:00"
+    },
+    {
+      "attempt_no": 28,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_rework_feedback",
+      "sha256": "3041f99329f375b97bd99681fc3c4e845fc9fc94b345502bdcf1a8ce79411a49",
+      "timestamp": "2026-04-04T14:17:29.421902+00:00"
+    },
+    {
+      "attempt_no": 28,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester",
+      "sha256": "945506efaf938141a2aeba3b45791bdf1d71f56170bdaabd70737a6da346ffb9",
+      "timestamp": "2026-04-04T14:17:29.434251+00:00"
+    },
+    {
+      "attempt_no": 29,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_skill_outcome",
+      "sha256": "c0ac377c6cdffc08f231d6718fe38fc658585c366ea273e0dc8be36b18f45247",
+      "timestamp": "2026-04-04T14:17:31.131207+00:00"
+    },
+    {
+      "attempt_no": 29,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_rework_feedback",
+      "sha256": "619758bbfcf427f0ee9de1024fefc7f9225e58dcbe5a1b32767a54ee42337a4d",
+      "timestamp": "2026-04-04T14:17:31.162011+00:00"
+    },
+    {
+      "attempt_no": 29,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester",
+      "sha256": "93140c9bbde8d15ac920aa8b34486c370953ddfb6601d13f765b82df9a9e5556",
+      "timestamp": "2026-04-04T14:17:31.172111+00:00"
+    },
+    {
+      "attempt_no": 29,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester",
+      "sha256": "94d041c228fae3f9e704cf1cac98c91d9862369c6922b8d0c403f8f50600c096",
+      "timestamp": "2026-04-04T14:17:31.283749+00:00"
+    },
+    {
+      "attempt_no": 29,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "final_recovery_report",
+      "sha256": "d5a0ad979aa4a17b030f35e4dae05a97330be2925e95ec1c541b4e1067dd7ee8",
+      "timestamp": "2026-04-04T14:17:31.354016+00:00"
+    },
+    {
+      "attempt_no": 29,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_rework_feedback",
+      "sha256": "ba8e54bc329fe72011bb886fceb76a390886c0624c54da78bf0c7a926996b546",
+      "timestamp": "2026-04-04T14:18:12.962020+00:00"
+    },
+    {
+      "attempt_no": 30,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_skill_outcome",
+      "sha256": "b7c0180d767425bfb08df66f94ca63fb515b8692b13b1dc9ab426cc789411c24",
+      "timestamp": "2026-04-04T14:18:13.718505+00:00"
+    },
+    {
+      "attempt_no": 30,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester_rework_feedback",
+      "sha256": "4fa3bab0eaf79a61885665dd2ad399c30703fe8d1d865764da3085e4a765427b",
+      "timestamp": "2026-04-04T14:18:13.738442+00:00"
+    },
+    {
+      "attempt_no": 30,
+      "failure_reason": "LLMBackendError: GLM backend connection failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "phase": "tester",
+      "sha256": "f3e03cd54449d449c72782de0260d918e37939563851fb88bc9ff71b2bcf118e",
+      "timestamp": "2026-04-04T14:18:13.758399+00:00"
+    }
+  ],
+  "recommended_intervention_point": "tester",
+  "retry_count": 173,
+  "run_id": "run-e2092258-641d-4386-966e-d92366da379f",
+  "sha256": "0f1a89baa455f7655543c8910c3c88a7a21461bc1c37b63a39ee027bdf5b5944"
+}

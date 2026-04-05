@@ -1,0 +1,77 @@
+{
+  "attempt_no": 3,
+  "created_at": "2026-04-04T09:06:27.743432+00:00",
+  "current_phase": "executor",
+  "intent_version_id": "v-1",
+  "key_log_summary": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+  "last_failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+  "loop_trace": [
+    {
+      "attempt_no": 1,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_skill_outcome",
+      "sha256": "9c5064d0d35a9d942e1e06d6ea1c4d06b54b130f6f07ce7a3d1229d9049ae988",
+      "timestamp": "2026-04-04T09:04:40.014925+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_rework_feedback",
+      "sha256": "1c7328eb5402a527ed9b2e8d416695b21b4fc0105506e70bb2b42e98d902f7ca",
+      "timestamp": "2026-04-04T09:04:40.045219+00:00"
+    },
+    {
+      "attempt_no": 1,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor",
+      "sha256": "825c0b44208146b8956e7f220b77a908fe4a6c5b9167df826467acd4fa8154d8",
+      "timestamp": "2026-04-04T09:04:40.058906+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_skill_outcome",
+      "sha256": "02fed39ff8ce7ee8ef04d5c5af8e681622a89f5b6d41b631461104f1d5bd580b",
+      "timestamp": "2026-04-04T09:05:27.455648+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_rework_feedback",
+      "sha256": "65b1a200e1dc0c5d3df127dffb49e01661807d61f950003a71a1575881e3440a",
+      "timestamp": "2026-04-04T09:05:27.480404+00:00"
+    },
+    {
+      "attempt_no": 2,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor",
+      "sha256": "0e2d6a092c86529c86fa8457ca7658d82c5152d33b88fe9d8e8a8680c01e232c",
+      "timestamp": "2026-04-04T09:05:27.495768+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_skill_outcome",
+      "sha256": "c9052d1e74ef8de4cae5c98edbc605acfd1ae5d21fb8aaa47f1bffa6c18e7528",
+      "timestamp": "2026-04-04T09:06:27.659352+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor_rework_feedback",
+      "sha256": "84e294c6fccb36c86d84ea2ff3524ae11a0aa855b4247314abc95db4368e6b97",
+      "timestamp": "2026-04-04T09:06:27.681667+00:00"
+    },
+    {
+      "attempt_no": 3,
+      "failure_reason": "ChangedFilePatchPlan contains an incomplete `patches[0]` item. Each FilePatch must define `replace_all`, `rationale`.",
+      "phase": "executor",
+      "sha256": "8e5eacebe244df084bea5ddae6e226219f2edab8c51e37de21eb3f9a443d5216",
+      "timestamp": "2026-04-04T09:06:27.695506+00:00"
+    }
+  ],
+  "recommended_intervention_point": "executor",
+  "retry_count": 9,
+  "run_id": "run-33c3b16c-34e6-4bc8-b82f-b1f13bac03a7",
+  "sha256": "523d8e51876be5679ea10a94999c75544286b45f7601ac0a6ab57db425e22e62"
+}

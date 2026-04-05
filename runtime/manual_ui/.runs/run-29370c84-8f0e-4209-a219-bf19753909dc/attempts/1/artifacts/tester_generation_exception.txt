@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/app/src/close_claw/pipeline.py", line 501, in _run_tester_flow
+    test_pack = self.tester.generate_tests(context_pack)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 854, in generate_tests
+    return self._generate_tests_with_backend(context_pack, baseline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/close_claw/execution_layer.py", line 948, in _generate_tests_with_backend
+    _validate_test_payload_shape(merged_payload)
+  File "/app/src/close_claw/execution_layer.py", line 200, in _validate_test_payload_shape
+    _validate_required_object_list(
+  File "/app/src/close_claw/execution_layer.py", line 178, in _validate_required_object_list
+    raise ArtifactShapeError(
+close_claw.execution_layer.ArtifactShapeError: TestPack contains an incomplete `contract_test_pack.health_check_rules[0]` item. Each HealthCheckRule must define `name`, `check_type`, `target`, `expectation`.

@@ -1,0 +1,95 @@
+{
+  "actual_token_count": 810,
+  "artifact_refs": [
+    "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/attempts/1/execution_report.json",
+    "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/attempts/1/test_pack.json",
+    "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/intent.md"
+  ],
+  "compression_ratio": 0.9854,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T11:39:14.009957+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "contract_test_results_summary": {
+      "combined_stderr": "",
+      "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 4 items\n\ntests/test_build_hello_status_service.py ....                            [100%]\n\n============================== 4 passed in 1.07s ===============================\n",
+      "commands": [
+        {
+          "command": "pytest tests/",
+          "duration_ms": 2302,
+          "exit_code": 0,
+          "timed_out": false
+        }
+      ],
+      "passed": true,
+      "timed_out": false
+    },
+    "evidence_summary": {
+      "error_fingerprints": {},
+      "exception_types": [],
+      "exit_codes": [
+        0
+      ],
+      "key_error_contexts": [
+        "RAW_HEAD:Build hello status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 4 items\n\ntests/test_build_hello_status_service.py ....                            [100%]\n\n============================== 4 passed in 1.07s ===============================\n",
+        "RAW_TAIL:Build hello status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 4 items\n\ntests/test_build_hello_status_service.py ....                            [100%]\n\n============================== 4 passed in 1.07s ===============================\n"
+      ],
+      "probe_failures": [],
+      "sha256": "3aed9ac2f51498d1951c2769494533c9a55cd316799ee9b1f75f5e17599542c2",
+      "stack_traces": [],
+      "startup_failures": []
+    },
+    "intent_version_summary": {
+      "explicit_non_goals": [
+        "network integrations"
+      ],
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "python only",
+        "docker validation only"
+      ],
+      "success_criteria": [
+        "tests pass",
+        "entry point prints the expected message"
+      ],
+      "task_goal": "Build hello status service"
+    },
+    "judge_rubric_checklist": [
+      {
+        "description": "tests pass",
+        "item_id": "blocker-1",
+        "severity": "BLOCKER",
+        "sha256": "28e1cd6d858ad282643e78cbaa1ab9173ffa504e876f1dbbcc37077833aa2c2f",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "entry point prints the expected message",
+        "item_id": "blocker-2",
+        "severity": "BLOCKER",
+        "sha256": "af46487f5c5ca129522fb329d241e6a66bc81cefd38ce8c8c900f9ae958d4d4f",
+        "validation_method": "evidence"
+      },
+      {
+        "description": "Verify no network integrations are implemented (explicit non-goal)",
+        "item_id": "advisory-1",
+        "severity": "ADVISORY",
+        "sha256": "bf9e22bb9cc4c164154bd1b254e97a6f4ba11cfe2201d38afe8d8c4faaa9c757",
+        "validation_method": "inspection"
+      }
+    ],
+    "stderr_summary": "",
+    "stdout_summary": "RAW_HEAD:\nBuild hello status service\n\n============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.9\ncollected 4 items\n\ntests/test_build_hello_status_service.py ....                            [100%]\n\n============================== 4 passed in 1.07s ===============================\n\n\nRAW_TAIL:"
+  },
+  "sha256": "b70e22619835c481767cb93b6d8b8a8ead02f8b2c7f7babbcea02c60216c0b7c",
+  "summary_blocks": [],
+  "target_agent_role": "judge",
+  "token_budget": 4096,
+  "traceback_refs": {
+    "contract_test_results_summary": "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/attempts/1/execution_report.json",
+    "evidence_summary": "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/attempts/1/execution_report.json",
+    "intent_version_summary": "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/intent.md",
+    "judge_rubric_checklist": "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/attempts/1/test_pack.json",
+    "stderr_summary": "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/attempts/1/execution_report.json",
+    "stdout_summary": "/app/runtime/ui_demo/.runs/run-6fbdaffd-882f-4d28-b46b-e0b4dab5a52f/attempts/1/execution_report.json"
+  }
+}

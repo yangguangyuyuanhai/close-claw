@@ -1,0 +1,34 @@
+{
+  "base_revision": "workspace-no-git",
+  "base_tree_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "change_summary": "Generate implementation scaffold for generated_app",
+  "changed_files": [
+    {
+      "content": "\"\"\"Generated runtime package.\"\"\"\n",
+      "diff": null,
+      "operation": "add",
+      "path": "src/__init__.py",
+      "sha256": "f724bd0cca5ef386d748e56866e1e2ccbecad3d3556709cab29c50c88b75ac8c"
+    },
+    {
+      "content": "\"\"\"\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5b9e\u73b0\"\"\"\nimport random\nimport sys\n\nclass Tetris:\n    def __init__(self, width=10, height=20):\n        self.width = width\n        self.height = height\n        self.board = [[0 for _ in range(width)] for _ in range(height)]\n        self.current_piece = None\n        self.current_x = 0\n        self.current_y = 0\n        self.game_over = False\n        self.score = 0\n        self.pieces = [\n            [[1, 1, 1, 1]],\n            [[1, 1], [1, 1]],\n            [[0, 1, 0], [1, 1, 1]],\n            [[1, 0, 0], [1, 1, 1]],\n            [[0, 0, 1], [1, 1, 1]],\n            [[1, 1, 0], [0, 1, 1]],\n            [[0, 1, 1], [1, 1, 0]]\n        ]\n\n    def spawn_piece(self):\n        self.current_piece = random.choice(self.pieces)\n        self.current_x = self.width // 2 - len(self.current_piece[0]) // 2\n        self.current_y = 0\n        if not self.is_valid_position(self.current_x, self.current_y, self.current_piece):\n            self.game_over = True\n\n    def is_valid_position(self, x, y, piece):\n        for row_idx, row in enumerate(piece):\n            for col_idx, cell in enumerate(row):\n                if cell:\n                    new_x = x + col_idx\n                    new_y = y + row_idx\n                    if new_x < 0 or new_x >= self.width or new_y >= self.height:\n                        return False\n                    if new_y >= 0 and self.board[new_y][new_x]:\n                        return False\n        return True\n\n    def rotate_piece(self):\n        rotated = [[self.current_piece[y][x] for y in range(len(self.current_piece))] for x in range(len(self.current_piece[0]) - 1, -1, -1)]\n        if self.is_valid_position(self.current_x, self.current_y, rotated):\n            self.current_piece = rotated\n\n    def move(self, dx, dy):\n        if self.is_valid_position(self.current_x + dx, self.current_y + dy, self.current_piece):\n            self.current_x += dx\n            self.current_y += dy\n            return True\n        return False\n\n    def lock_piece(self):\n        for row_idx, row in enumerate(self.current_piece):\n            for col_idx, cell in enumerate(row):\n                if cell:\n                    self.board[self.current_y + row_idx][self.current_x + col_idx] = 1\n        self.clear_lines()\n        self.spawn_piece()\n\n    def clear_lines(self):\n        lines_cleared = 0\n        for y in range(self.height - 1, -1, -1):\n            if all(self.board[y]):\n                del self.board[y]\n                self.board.insert(0, [0 for _ in range(self.width)])\n                lines_cleared += 1\n        self.score += lines_cleared * 100\n\n    def step(self):\n        if self.game_over:\n            return False\n        if not self.move(0, 1):\n            self.lock_piece()\n        return not self.game_over\n\ndef main() -> str:\n    game = Tetris()\n    game.spawn_piece()\n    return '\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f\u5df2\u521d\u59cb\u5316\uff0c\u6e38\u620f\u903b\u8f91\u5b9e\u73b0\u5b8c\u6210'\n\nif __name__ == '__main__':\n    print(main())\n",
+      "diff": null,
+      "operation": "add",
+      "path": "src/generated_app.py",
+      "sha256": "211f6737a8a8e11287e02b303b15845367c95b908ba07a9774b4e9d38c39de60"
+    },
+    {
+      "content": "\"\"\"Generated tests for generated_app.\"\"\"\n\nfrom src.generated_app import main\n\ndef test_main_returns_task_goal() -> None:\n    assert main() == '\u5e2e\u6211\u5199\u4e00\u4e2a\u4fc4\u7f57\u65af\u65b9\u5757\u6e38\u620f'\n",
+      "diff": null,
+      "operation": "add",
+      "path": "tests/test_generated_app.py",
+      "sha256": "b823fc601d89c1e89bf234edc3b82ad28213f1374d8a835440dd69b6e62275a7"
+    }
+  ],
+  "contract_version_ref": "contract_pack.json",
+  "entry_point": "src/generated_app.py",
+  "generated_at": "2026-04-04T13:33:45.374615+00:00",
+  "intent_version_id": "v-1",
+  "run_command": "python src/generated_app.py",
+  "sha256": "3f2ec991b998c191a0dcfae8d38d315440d44485e9a24b6cb2ad398ff84558c8"
+}

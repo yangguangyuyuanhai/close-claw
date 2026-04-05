@@ -1,0 +1,22 @@
+{
+  "attempt_no": 3,
+  "change_request": "请将 `MergeCandidate` 重新生成为一个完整的 JSON 对象。不要输出半截文件内容，也不要在文件中途停止。每次响应都必须保留 `changed_files`、`entry_point`、`run_command`、`base_revision` 和 `base_tree_fingerprint`。",
+  "diagnostics": {},
+  "evidence_refs": [
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/2/artifacts/rework_feedback/executor.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/3/artifacts/skill_selection_plans/executor.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/3/contract_pack.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/3/test_pack.json",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/intent.md",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/3/artifacts/executor_generation_exception.txt",
+    "/app/runtime/manual_ui/.runs/run-29370c84-8f0e-4209-a219-bf19753909dc/attempts/3/artifacts/llm_calls/executor_context_failed.json"
+  ],
+  "failure_reason": "Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+  "generated_at": "2026-04-04T10:17:17.984291+00:00",
+  "generated_by": "steward",
+  "selected_skills": [],
+  "source_phase": "executor",
+  "summary": "Steward 回流摘要：`executor` 产出的 `executor` 工件无效。必须重新生成，原因是：Executor returned a truncated or invalid MergeCandidate JSON payload. Regenerate the implementation as one complete JSON object, preserving required MergeCandidate fields such as changed_files, entry_point, run_command, base_revision, and base_tree_fingerprint.",
+  "target_role": "executor",
+  "token_budget_override": null
+}

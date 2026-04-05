@@ -1,0 +1,36 @@
+{
+  "actual_token_count": 85,
+  "artifact_refs": [
+    "/app/runtime/manual_ui_zh/.runs/run-71bb3b64-ccc4-4930-9e7d-365bbb0e5526/intent.md"
+  ],
+  "compression_ratio": 0.9341,
+  "excerpt_blocks": [],
+  "generated_at": "2026-03-30T12:16:44.893615+00:00",
+  "omitted_sections": [],
+  "selected_fields": {
+    "intent_version": {
+      "explicit_non_goals": [
+        "www"
+      ],
+      "generated_at": "2026-03-30T12:16:44.659283+00:00",
+      "intent_version_id": "v-1",
+      "key_constraints": [
+        "ceshi"
+      ],
+      "sha256": "429394de7506e5ad55284bb1151aada057b4d878f85ddc7cbf1ae165f8951c10",
+      "success_criteria": [
+        "/approve",
+        "/"
+      ],
+      "task_goal": "/diff",
+      "version_source": "human_confirmed"
+    }
+  },
+  "sha256": "0497a2a306835e4e5e4fba1b812576f7228a7cba6be9fc9592be0275dec53267",
+  "summary_blocks": [],
+  "target_agent_role": "architect",
+  "token_budget": 8192,
+  "traceback_refs": {
+    "intent_version": "/app/runtime/manual_ui_zh/.runs/run-71bb3b64-ccc4-4930-9e7d-365bbb0e5526/intent.md"
+  }
+}

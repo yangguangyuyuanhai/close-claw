@@ -1,0 +1,79 @@
+{
+  "api_probe_samples": [],
+  "artifact_index": {
+    "api_probe_samples": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/artifacts/api_probe_samples.json",
+    "basic_test_results": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/artifacts/basic_test_results.json",
+    "sandbox_manifest": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/artifacts/sandbox_manifest.json",
+    "stderr_log": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/artifacts/stderr.log",
+    "stdout_log": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/artifacts/stdout.log",
+    "syntax_check_results": "/app/runtime/manual_ui/.runs/run-e2092258-641d-4386-966e-d92366da379f/attempts/13/artifacts/syntax_check_results.json"
+  },
+  "attempt_no": 13,
+  "basic_test_results": {
+    "combined_stderr": "",
+    "combined_stdout": "============================= test session starts ==============================\nplatform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0\nrootdir: /app\nconfigfile: pyproject.toml\nplugins: hypothesis-6.151.10\ncollected 9 items\n\ntests/test_generated_app.py FFFFFFFFF                                    [100%]\n\n=================================== FAILURES ===================================\n_________________ TestTetrisGameCore.test_game_initialization __________________\n\nself = <test_generated_app.TestTetrisGameCore object at 0x7548ab35b1a0>\n\n    def test_game_initialization(self):\n        \"\"\"\u6d4b\u8bd5\u6e38\u620f\u521d\u59cb\u5316\u72b6\u6001\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:12: ImportError\n___________________ TestTetrisGameCore.test_piece_moves_down ___________________\n\nself = <test_generated_app.TestTetrisGameCore object at 0x7548ab2ab380>\n\n    def test_piece_moves_down(self):\n        \"\"\"\u6d4b\u8bd5\u65b9\u5757\u53ef\u4ee5\u5411\u4e0b\u79fb\u52a8\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:20: ImportError\n________________ TestTetrisGameCore.test_piece_moves_left_right ________________\n\nself = <test_generated_app.TestTetrisGameCore object at 0x7548ab2a99a0>\n\n    def test_piece_moves_left_right(self):\n        \"\"\"\u6d4b\u8bd5\u65b9\u5757\u53ef\u4ee5\u5de6\u53f3\u79fb\u52a8\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:28: ImportError\n______________ TestTetrisGameCore.test_line_clear_when_row_filled ______________\n\nself = <test_generated_app.TestTetrisGameCore object at 0x7548ab2aa810>\n\n    def test_line_clear_when_row_filled(self):\n        \"\"\"\u6d4b\u8bd5\u5f53\u4e00\u884c\u586b\u6ee1\u65f6\u6d88\u9664\u8be5\u884c\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:38: ImportError\n___________ TestTetrisGameCore.test_game_over_when_piece_reaches_top ___________\n\nself = <test_generated_app.TestTetrisGameCore object at 0x7548ab2cab40>\n\n    def test_game_over_when_piece_reaches_top(self):\n        \"\"\"\u6d4b\u8bd5\u5f53\u65b9\u5757\u89e6\u9876\u65f6\u6e38\u620f\u7ed3\u675f\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:50: ImportError\n_______________________ TestTetrisGameCore.test_rotation _______________________\n\nself = <test_generated_app.TestTetrisGameCore object at 0x7548ab2aa240>\n\n    def test_rotation(self):\n        \"\"\"\u6d4b\u8bd5\u65b9\u5757\u65cb\u8f6c\u529f\u80fd\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:60: ImportError\n________________ TestTetrisGameCore.test_piece_x_position_valid ________________\n\nself = <test_generated_app.TestTetrisGameCore object at 0x7548ab2a8170>\n\n    @given(st.integers(min_value=0, max_value=9))\n>   def test_piece_x_position_valid(self, x_offset):\n               ^^^^^^^\n\ntests/test_generated_app.py:68: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <test_generated_app.TestTetrisGameCore object at 0x7548ab2a8170>\nx_offset = 0\n\n    @given(st.integers(min_value=0, max_value=9))\n    def test_piece_x_position_valid(self, x_offset):\n        \"\"\"\u4f7f\u7528Hypothesis\u6d4b\u8bd5\u65b9\u5757X\u4f4d\u7f6e\u59cb\u7ec8\u5728\u6709\u6548\u8303\u56f4\u5185\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\nE       Falsifying example: test_piece_x_position_valid(\nE           self=<test_generated_app.TestTetrisGameCore object at 0x7548ab2a8170>,\nE           x_offset=0,\nE       )\n\ntests/test_generated_app.py:70: ImportError\n________________ TestTetrisGameIntegration.test_full_game_cycle ________________\n\nself = <test_generated_app.TestTetrisGameIntegration object at 0x7548ab2a8200>\n\n    def test_full_game_cycle(self):\n        \"\"\"\u6d4b\u8bd5\u5b8c\u6574\u7684\u6e38\u620f\u5468\u671f\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:82: ImportError\n_________ TestTetrisGameIntegration.test_score_increases_on_line_clear _________\n\nself = <test_generated_app.TestTetrisGameIntegration object at 0x7548ab2a8740>\n\n    def test_score_increases_on_line_clear(self):\n        \"\"\"\u6d4b\u8bd5\u6d88\u9664\u884c\u540e\u5206\u6570\u589e\u52a0\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:96: ImportError\n=========================== short test summary info ============================\nFAILED tests/test_generated_app.py::TestTetrisGameCore::test_game_initialization\nFAILED tests/test_generated_app.py::TestTetrisGameCore::test_piece_moves_down\nFAILED tests/test_generated_app.py::TestTetrisGameCore::test_piece_moves_left_right\nFAILED tests/test_generated_app.py::TestTetrisGameCore::test_line_clear_when_row_filled\nFAILED tests/test_generated_app.py::TestTetrisGameCore::test_game_over_when_piece_reaches_top\nFAILED tests/test_generated_app.py::TestTetrisGameCore::test_rotation - Impor...\nFAILED tests/test_generated_app.py::TestTetrisGameCore::test_piece_x_position_valid\nFAILED tests/test_generated_app.py::TestTetrisGameIntegration::test_full_game_cycle\nFAILED tests/test_generated_app.py::TestTetrisGameIntegration::test_score_increases_on_line_clear\n============================== 9 failed in 1.75s ===============================\n",
+    "commands": [
+      {
+        "command": "pytest tests/",
+        "duration_ms": 2952,
+        "exit_code": 1,
+        "timed_out": false
+      }
+    ],
+    "passed": false,
+    "timed_out": false
+  },
+  "cache_hit": true,
+  "cold_start_ms": 93,
+  "evidence_summary": {
+    "error_fingerprints": {
+      "0364a5a3a5b8": 1,
+      "0c4bc17bb838": 1,
+      "22401fd5148a": 1,
+      "3831270a66a0": 1,
+      "4aa469a4cc55": 1,
+      "57dd507e0856": 1,
+      "626b794cc054": 9,
+      "75ca047011b1": 9,
+      "7a19fd6bf0b8": 1,
+      "7b46a7fd4cb1": 1,
+      "7b58d7189857": 1,
+      "b7e32d857db1": 1
+    },
+    "exception_types": [
+      "ImportError"
+    ],
+    "exit_codes": [
+      0
+    ],
+    "key_error_contexts": [
+      "tests/test_generated_app.py FFFFFFFFF                                    [100%]\n\n=================================== FAILURES ===================================\n_________________ TestTetrisGameCore.test_game_initialization __________________",
+      "\"\"\"\u6d4b\u8bd5\u6e38\u620f\u521d\u59cb\u5316\u72b6\u6001\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:12: ImportError",
+      "E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:12: ImportError\n___________________ TestTetrisGameCore.test_piece_moves_down ___________________",
+      "\"\"\"\u6d4b\u8bd5\u65b9\u5757\u53ef\u4ee5\u5411\u4e0b\u79fb\u52a8\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:20: ImportError",
+      "E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:20: ImportError\n________________ TestTetrisGameCore.test_piece_moves_left_right ________________",
+      "\"\"\"\u6d4b\u8bd5\u65b9\u5757\u53ef\u4ee5\u5de6\u53f3\u79fb\u52a8\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:28: ImportError",
+      "E       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:28: ImportError\n______________ TestTetrisGameCore.test_line_clear_when_row_filled ______________",
+      "\"\"\"\u6d4b\u8bd5\u5f53\u4e00\u884c\u586b\u6ee1\u65f6\u6d88\u9664\u8be5\u884c\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:38: ImportError"
+    ],
+    "probe_failures": [],
+    "sha256": "0f159ec09e9644fcb2b66712b711682549b5a201eb29780b20b5fefec65bb8f1",
+    "stack_traces": [],
+    "startup_failures": []
+  },
+  "generated_at": "2026-04-04T13:39:08.261648+00:00",
+  "health_check_pass": false,
+  "sha256": "f81e11bb0a5bdc25b5f40783f66462fdee1719a89f6ffc8ca21fe24e0a6e3ae8",
+  "startup_success": true,
+  "stderr_summary": "",
+  "stdout_summary": "tests/test_generated_app.py FFFFFFFFF                                    [100%]\n\n=================================== FAILURES ===================================\n_________________ TestTetrisGameCore.test_game_initialization __________________\n\n\"\"\"\u6d4b\u8bd5\u6e38\u620f\u521d\u59cb\u5316\u72b6\u6001\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:12: ImportError\n\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:12: ImportError\n___________________ TestTetrisGameCore.test_piece_moves_down ___________________\n\n\"\"\"\u6d4b\u8bd5\u65b9\u5757\u53ef\u4ee5\u5411\u4e0b\u79fb\u52a8\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:20: ImportError\n\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:20: ImportError\n________________ TestTetrisGameCore.test_piece_moves_left_right ________________\n\n\"\"\"\u6d4b\u8bd5\u65b9\u5757\u53ef\u4ee5\u5de6\u53f3\u79fb\u52a8\u3002\"\"\"\n>       from src.generated_app import TetrisGame\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:28: ImportError\n\nE       ImportError: cannot import name 'TetrisGame' from 'src.generated_app' (/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py)\n\ntests/test_generated_app.py:28: ImportError\n______________ TestTetrisGameCore.test_line_clear_when_row_filled ______________\n\n\"\"\"\u6d4b\u8bd5\u5f53\u4e00\u884c\u586b\u6ee1\u65f6\u6d88\u9664\u8be5\u884c\u3002\"\"\"\n>       from sr",
+  "syntax_check_results": {
+    "checked_files": [
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/__init__.py",
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/src/generated_app.py",
+      "/app/runtime/manual_ui/.sandbox_cache/environments/495bf0c6c63e/workspace/tests/test_generated_app.py"
+    ],
+    "failures": [],
+    "passed": true
+  }
+}
